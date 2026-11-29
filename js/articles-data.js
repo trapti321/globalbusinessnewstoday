@@ -1,6 +1,386 @@
 // Sample Business News Data for Global Business News Today
 const ARTICLES = [
   {
+    id: "deshoptec-com-review",
+    title: "Deshoptec.com Review: What De Shop Tec Is, and Why Its Posts Predate Its Domain",
+    excerpt: "What is deshoptec com? We checked its 2023 domain, 48 posts dated back to 2021, its single Adoosylinks byline and its missing About and Contact pages.",
+    category: "Website Reviews",
+    categorySlug: "reviews",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-11-29T12:00:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Engineer typing on a laptop at a workbench surrounded by cables and electronic test equipment",
+    isTrending: false,
+    categoryInUrl: true,
+    views: 0,
+    tags: ["Deshoptec.com", "Website Reviews", "Is It Legit", "Guest Posting", "SEO"],
+    content: `
+      <p class="lead">Deshoptec.com, often searched as "deshoptec com", is a small multi-topic WordPress blog called "De Shop Tec". It is not a shop and not a technology company. Every one of its 48 posts carries the same byline, "Adoosylinks", it has no About or Contact page, and its oldest post is dated almost two years before the domain was registered. We checked the site, its domain record and its archive history on November 29, 2026.</p>
+
+      <blockquote>
+        <p><strong>Deshoptec.com at a glance:</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> a general blog titled "De Shop Tec", with sections for business, education, finance, health, lifestyle, real estate, technology and travel.</li>
+          <li><strong>Posts:</strong> 48 in its public WordPress data. The newest is dated December 22, 2025.</li>
+          <li><strong>Domain:</strong> registered March 18, 2023, through Wild West Domains.</li>
+          <li><strong>Oldest post date:</strong> May 16, 2021, before the domain existed in its current registration.</li>
+          <li><strong>Author:</strong> one byline, "Adoosylinks", with no biography.</li>
+          <li><strong>Verdict:</strong> a dormant content blog with no stated owner. Treat it as a low-trust source.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is Deshoptec.com?</h2>
+      <p>The homepage of <a href="https://www.deshoptec.com/" target="_blank" rel="nofollow noopener">deshoptec.com</a> is titled simply "De Shop Tec". Despite the name, there is no shop, product catalogue, cart or technical service on the site. It is a list of blog posts across eight broad categories.</p>
+      <p>Recent headlines show how wide the mix is: a guide to Stellest lenses for children's myopia, choosing a home in the Houston area, a first-timer's guide to visiting a cannabis dispensary, the cost of hiring Angular developers in 2026, a list of RBI-registered loan companies in India and renting an apartment in Singapore. None of the posts relates to a single audience or location.</p>
+
+      <h2>When Was Deshoptec.com Created?</h2>
+      <p>The <a href="https://rdap.verisign.com/com/v1/domain/deshoptec.com" target="_blank" rel="noopener">Verisign registry record</a> shows deshoptec.com was registered on March 18, 2023, and is paid up until March 18, 2030. The <a href="https://web.archive.org/web/2023*/deshoptec.com" target="_blank" rel="noopener">Wayback Machine</a> first captured the site on December 4, 2023.</p>
+      <p>The site's own WordPress data, however, lists its oldest post as published on May 16, 2021. That is almost two years before the current registration. Either the domain was registered before and dropped, or older articles were imported with their original dates. Either way, the dates on the site should not be taken as proof of how long De Shop Tec has been publishing.</p>
+
+      <h2>Who Runs Deshoptec.com?</h2>
+      <p>The site does not say. Its public WordPress user list contains one account, "Adoosylinks", which is the byline on every post we sampled. It is a handle rather than a person's name, and it has no biography or profile.</p>
+      <p>We also looked for the pages a credible publication normally has. The addresses /about-us/, /contact-us/ and /write-for-us/ all returned "page not found" on November 29, 2026, and we found no company name, editor, postal address or email on the homepage.</p>
+
+      <h2>Is Deshoptec.com Still Active?</h2>
+      <p>Barely. The newest post on the homepage is dated December 22, 2025, so the site had published nothing for more than eleven months when we checked. December 2025 itself was busy, with posts on December 11, 18 (two), 20 and 22, after which publishing stopped.</p>
+
+      <h2>Is Deshoptec.com Legit or Safe?</h2>
+      <table>
+        <thead><tr><th>What a credible site shows</th><th>What we found on deshoptec.com</th></tr></thead>
+        <tbody>
+          <tr><td>A named owner or company</td><td>None stated</td></tr>
+          <tr><td>Named authors with expertise</td><td>One handle, "Adoosylinks", no bio</td></tr>
+          <tr><td>About and Contact pages</td><td>Both return "page not found"</td></tr>
+          <tr><td>Reliable publication dates</td><td>Oldest post predates the domain by almost two years</td></tr>
+          <tr><td>Regular, current publishing</td><td>Nothing new since December 22, 2025</td></tr>
+        </tbody>
+      </table>
+      <p>We found no malware warnings or scam reports about deshoptec.com, and it does not ask visitors for payment or personal details. It is safe to read in the ordinary sense. But with no named owner, no contact details and a single anonymous byline, it is not a source to rely on for health, money or legal decisions, which are several of the topics it covers.</p>
+      <p>If you are considering buying a post or link on the site, Google's <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">spam policies</a> treat paid links that pass ranking credit as link spam. For how we assess blogs like this, see our reviews of <a href="/articles/magazinepanda-com-review/">MagazinePanda.com</a> and <a href="/articles/quikconsole-com-review/">QuikConsole.com</a>.</p>
+
+      <h2>Deshoptec.com FAQs</h2>
+      <h3>What is deshoptec com?</h3>
+      <p>A multi-topic WordPress blog called "De Shop Tec", registered in 2023, with 48 posts by a single byline.</p>
+      <h3>Is De Shop Tec an online store?</h3>
+      <p>No. We found no products, prices, cart or checkout on the site.</p>
+      <h3>Who owns deshoptec.com?</h3>
+      <p>The site does not name an owner, and its About and Contact pages do not exist.</p>
+      <h3>Why do some posts look older than the site?</h3>
+      <p>Its oldest post is dated May 16, 2021, but the domain's current registration began on March 18, 2023. Post dates on the site are not a reliable guide to its history.</p>
+      <h3>Is deshoptec.com still updated?</h3>
+      <p>Not recently. The newest post is dated December 22, 2025.</p>
+
+      <p><em>Information was checked on November 29, 2026, using the Verisign registry record, the Wayback Machine and the site's own pages and public WordPress data. We will update this review if deshoptec.com responds or changes.</em></p>
+    `
+  },
+  {
+    id: "5starsstocks-com-materials",
+    title: "5StarsStocks.com Materials: What Its Materials Stocks Guide Covers, and What It Leaves Out",
+    excerpt: "We read the 5StarsStocks.com materials guide in full: about 2,000 words, no named stocks, no star ratings and no disclaimer. Plus who runs the site.",
+    category: "Website Reviews",
+    categorySlug: "reviews",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-11-29T12:05:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Worker cutting a steel post with an angle grinder, throwing off a shower of orange sparks",
+    isTrending: false,
+    categoryInUrl: true,
+    views: 0,
+    tags: ["5StarsStocks.com", "Materials Stocks", "Website Reviews", "Investing", "Is It Legit"],
+    content: `
+      <p class="lead">People searching "5starsstocks.com materials" are usually looking for the site's picks in the materials sector: miners, chemical makers and construction-materials companies. We read its materials guide in full. It runs to about 2,000 words, but it does not name a single materials stock, gives no star ratings and carries no investment disclaimer. Here is what the page and the site behind it actually offer, checked on November 29, 2026.</p>
+
+      <blockquote>
+        <p><strong>5StarsStocks.com materials, the short answer:</strong></p>
+        <ul>
+          <li><strong>The page:</strong> "5StarsStocks.com Materials Stocks: A Complete Guide to Investing in the Basic Materials Sector", published August 31, 2026.</li>
+          <li><strong>Named stocks or tickers:</strong> none.</li>
+          <li><strong>Star ratings:</strong> none, despite the site's name.</li>
+          <li><strong>Disclaimer:</strong> none on the article, and the site's "Disclaimer" and "About Us" links lead to "page not found".</li>
+          <li><strong>Verdict:</strong> a general explainer on how the materials sector works. Useful background at best. It is not research you can act on.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is 5StarsStocks.com?</h2>
+      <p><a href="https://5starsstocks.com/" target="_blank" rel="nofollow noopener">5StarsStocks.com</a> describes itself as a place to "find 5-star stocks rated" across AI, healthcare, defense, blue chip, lithium, materials, nickel, cannabis, military and consumer staples. In practice it is a WordPress blog. Its public WordPress data lists 405 posts, the oldest dated January 19, 2024, and every post we checked carries the byline "Anthony Walker". The site does not give his background or any qualifications.</p>
+      <p>The domain was registered on January 18, 2024, through NameCheap, according to the <a href="https://rdap.verisign.com/com/v1/domain/5starsstocks.com" target="_blank" rel="noopener">Verisign registry record</a>. The <a href="https://web.archive.org/web/2024*/5starsstocks.com" target="_blank" rel="noopener">Wayback Machine</a> first captured it in March 2024.</p>
+
+      <h2>What the Materials Guide Covers</h2>
+      <p>The guide is organised as an introduction to the sector. Its sections cover what makes up the materials sector, why it can diversify a portfolio, its cyclical nature, commodity price sensitivity and timing within the economic cycle. It then lists four things "5StarsStocks.com" says it looks at: a company's cost position, balance sheet strength and debt, diversification of production assets, and exposure to long-term trends such as electrification and infrastructure.</p>
+      <p>It goes on to describe four sub-sectors (metals and mining, chemicals, construction materials, and paper and packaging), four risks (commodity prices, regulation and environment, geopolitics and currency) and some common investor mistakes. The content is broadly accurate as a general primer.</p>
+
+      <h2>What the Guide Leaves Out</h2>
+      <p>For a page that ranks for "materials" on a site named after five-star stocks, the omissions matter:</p>
+      <ul>
+        <li><strong>No stocks.</strong> The article does not name one company or ticker, so there is nothing to rate or compare.</li>
+        <li><strong>No method you can check.</strong> The four evaluation points are general principles. There are no scores, thresholds, data sources or dates.</li>
+        <li><strong>No performance record.</strong> We found no track record of past picks or ratings on the site.</li>
+        <li><strong>No disclaimer.</strong> The article does not say it is not financial advice. The "Disclaimer" link in the site's header returned "page not found" on November 29, 2026, as did "About Us".</li>
+      </ul>
+      <p>The site's own "Basic Materials" category held just two posts when we checked. Its recent output has focused on blue chip stocks, with posts on November 19, 20 and 21, 2026.</p>
+
+      <h2>Is 5StarsStocks.com Legit?</h2>
+      <p>We found no scam reports, and the site does not ask for money or account details. But it is a two-year-old blog run under one byline with no stated credentials, no working About or Disclaimer page and no published methodology. It is not registered research, and its "five-star" branding is not backed by ratings on the materials page.</p>
+      <p>If you want to research materials stocks, start with primary sources: company filings on the SEC's <a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">EDGAR database</a> and the investor-education material at <a href="https://www.investor.gov/" target="_blank" rel="noopener">Investor.gov</a>. A sector fund's holdings list, published by the fund manager, is also a quick way to see which companies make up the sector.</p>
+      <p><em>This article is for information only and is not investment advice.</em></p>
+
+      <h2>5StarsStocks.com Materials FAQs</h2>
+      <h3>What does 5starsstocks.com say about materials stocks?</h3>
+      <p>It publishes a general guide to the materials sector, covering how it works, its risks and what to look for. It does not name or rate any stocks.</p>
+      <h3>Does 5StarsStocks.com give star ratings?</h3>
+      <p>Not on its materials page. We found no star ratings in the guide.</p>
+      <h3>Who runs 5StarsStocks.com?</h3>
+      <p>Posts are bylined "Anthony Walker". The site gives no biography, company name or credentials, and its About Us page returns "page not found".</p>
+      <h3>When was 5starsstocks.com created?</h3>
+      <p>The domain was registered on January 18, 2024.</p>
+      <h3>Should I buy stocks based on 5StarsStocks.com?</h3>
+      <p>No site should be your only source. The materials guide offers no specific picks, data or disclaimer, so check company filings and speak to a licensed adviser before investing.</p>
+
+      <p><em>Information was checked on November 29, 2026, using the Verisign registry record, the Wayback Machine and the site's own pages and public WordPress data. We will update this article if 5StarsStocks.com responds or changes.</em></p>
+    `
+  },
+  {
+    id: "ttweakairline-discount-codes-traveltweaks",
+    title: "TTweakAirline Discount Codes by TravelTweaks: We Checked 8 Posts and Found No Codes",
+    excerpt: "Discount codes TTweakAirline by TravelTweaks checked: 8 posts, no codes, and a 2025 site that fails browser security checks. How to find real fare deals.",
+    category: "Website Reviews",
+    categorySlug: "reviews",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-11-29T12:10:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "View from a passenger window of an airliner wing above sunlit clouds",
+    isTrending: false,
+    categoryInUrl: true,
+    views: 0,
+    tags: ["TTweakAirline", "TravelTweaks", "Discount Codes", "Cheap Flights", "Website Reviews"],
+    content: `
+      <p class="lead">"Discount codes TTweakAirline by TravelTweaks" is a popular search, and TravelTweaks.com has published at least eight posts about it. We read all eight on November 29, 2026. None of them contains a single discount code. Instead they send readers to ttweakairline.com, a site registered in 2025 that currently shows a security warning in browsers. Here is what we found, and how to find genuine airfare discounts instead.</p>
+
+      <blockquote>
+        <p><strong>TTweakAirline discount codes, the short answer:</strong></p>
+        <ul>
+          <li><strong>Codes found:</strong> none, in eight TravelTweaks posts or on the archived ttweakairline.com homepage.</li>
+          <li><strong>TravelTweaks.com:</strong> a long-running travel blog, registered in 2010, with more than 8,300 posts.</li>
+          <li><strong>Ttweakairline.com:</strong> registered August 21, 2025. Its security certificate does not match its name, so browsers warn before opening it.</li>
+          <li><strong>Is TTweakAirline an airline?</strong> No. It is a blog, not a carrier or booking agent we could verify.</li>
+          <li><strong>Verdict:</strong> do not expect working codes. Use airlines' own sales and fare alerts instead.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is TravelTweaks?</h2>
+      <p><a href="https://traveltweaks.com/" target="_blank" rel="nofollow noopener">TravelTweaks.com</a> calls itself a guide to "Destinations, Airlines, &amp; Resorts". The domain was registered on July 18, 2010, according to the <a href="https://rdap.verisign.com/com/v1/domain/traveltweaks.com" target="_blank" rel="noopener">Verisign registry record</a>, and its public WordPress data lists more than 8,300 posts. Its recent posts range from travel insurance for students to London safety during protests and a profile of a Melbourne keynote speaker.</p>
+
+      <h2>The Eight "TTweakAirline" Posts</h2>
+      <p>A search of TravelTweaks' own post data for "ttweakairline" returned eight posts, published between December 4, 2025 and August 10, 2026. Several are near-duplicates with almost the same headline:</p>
+      <ul>
+        <li>"Discount Codes TTweakAirline by TravelTweaks" (December 4, 2025)</li>
+        <li>"How To Use TTweakAirline Discount Codes From TravelTweaks (2026)" (May 19, 2026)</li>
+        <li>"Save More With TtweakAirline: How To Use TravelTweaks Discount Codes (2026 Guide)" (June 23, 2026)</li>
+        <li>"How To Use TravelTweaks' TTweakAirline Discount Codes To Save On Flights In 2026" (August 10, 2026)</li>
+      </ul>
+      <p>The other four are a contact page, two hotel-tips posts and a maps guide that mention the name in passing. We scanned the text of all eight for anything that looks like a promo code. There were none. What the posts do contain is links to ttweakairline.com: six in the August 10 post, five in the December 2025 post and four each in the May and June posts.</p>
+      <p>The same pattern appears with "TTweakMaps": TravelTweaks published four posts on that name within minutes of each other on August 15, 2026. Repeating near-identical articles around one phrase is a common way to target a search term, and it is not a sign of a real deals programme.</p>
+
+      <h2>What Is Ttweakairline.com?</h2>
+      <p>The domain ttweakairline.com was registered on August 21, 2025, through NameCheap, per the <a href="https://rdap.verisign.com/com/v1/domain/ttweakairline.com" target="_blank" rel="noopener">registry record</a>. When we tried to open it on November 29, 2026, the server presented a security certificate issued for "*.web-hosting.com", not for ttweakairline.com. Browsers treat that mismatch as unsafe and show a warning.</p>
+      <p>The <a href="https://web.archive.org/web/20260716161031/https://ttweakairline.com/" target="_blank" rel="noopener">Wayback Machine's copy from July 16, 2026</a> shows a WordPress blog titled "TtweakAirline: Redefining Flight, the ttweakairline Way", with menus for travel, lifestyle and education. Its homepage was itself a long article about "TTweakAirline discount codes by TravelTweaks", and it too listed no codes. The article describes TtweakAirline as an online service for comparing fares. Yet the archived homepage had no flight search box or booking form, and no travel-agent licence, IATA number or customer-service phone number to support that.</p>
+
+      <h2>Is It Safe to Use TTweakAirline?</h2>
+      <p>We would not enter payment or passport details on ttweakairline.com while its certificate does not match its name. A mismatched certificate means your browser cannot confirm you are connected to the site you typed. There is also no evidence it sells tickets at all.</p>
+      <p>The US Department of Transportation's <a href="https://www.transportation.gov/airconsumer" target="_blank" rel="noopener">aviation consumer protection pages</a> explain your rights when booking flights. They are a useful check on any unfamiliar booking site.</p>
+
+      <h2>How to Find Real Airfare Discounts</h2>
+      <ul>
+        <li><strong>Book direct and join the airline's email list.</strong> Real promo codes are usually announced by airlines themselves, often for specific routes and dates.</li>
+        <li><strong>Set fare alerts</strong> on a well-known flight search engine and book when the price drops.</li>
+        <li><strong>Be flexible.</strong> Shifting by a day or flying midweek often saves more than any code.</li>
+        <li><strong>Check student, senior and military fares</strong> directly on airline websites.</li>
+        <li><strong>Pay by credit card</strong> with an established booking site, so you can dispute charges if something goes wrong.</li>
+      </ul>
+
+      <h2>TTweakAirline Discount Code FAQs</h2>
+      <h3>Are there real TTweakAirline discount codes from TravelTweaks?</h3>
+      <p>We found none. Eight TravelTweaks posts and the archived ttweakairline.com homepage describe the codes but do not list any.</p>
+      <h3>Is TTweakAirline a real airline?</h3>
+      <p>No. Ttweakairline.com is a blog registered in 2025. We found no evidence that it operates flights or sells tickets.</p>
+      <h3>Why does ttweakairline.com show a security warning?</h3>
+      <p>On November 29, 2026, its server presented a certificate for a different name ("*.web-hosting.com"), so browsers could not verify the site.</p>
+      <h3>Who runs TravelTweaks?</h3>
+      <p>TravelTweaks.com is a travel blog registered in 2010. Its relationship with ttweakairline.com is not explained on either site beyond the repeated links.</p>
+
+      <p><em>Information was checked on November 29, 2026, using Verisign registry records, the Wayback Machine and the two sites' own pages and public WordPress data. We will update this article if either site responds or publishes working codes.</em></p>
+    `
+  },
+  {
+    id: "glorvix-seo-agency-usa-review",
+    title: "Glorvix USA Review: An SEO Agency With No Store, No Prices and Casino Posts on Its Blog",
+    excerpt: "Is there a Glorvix USA sale? No. We checked glorvix.com: no store or prices, no US address, a Gmail contact and casino posts on the agency's blog.",
+    category: "Website Reviews",
+    categorySlug: "reviews",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-11-29T12:15:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Customer paying with a smartphone at a shop counter while a smiling cashier uses a card terminal",
+    isTrending: false,
+    categoryInUrl: true,
+    views: 0,
+    tags: ["Glorvix", "SEO Agency", "Website Reviews", "Is It Legit", "Digital Marketing"],
+    content: `
+      <p class="lead">Glorvix.com presents itself as a US-based SEO and digital marketing agency, and it also says it operates "an online shopping platform". People searching "glorvix usa sale" are usually looking for that store or for a deal on its services. We checked on November 29, 2026: there is no store, no prices and no sale on the site. What we found instead is a two-year-old agency website with no US address, a personal Gmail contact and online casino posts on its blog.</p>
+
+      <blockquote>
+        <p><strong>Glorvix at a glance:</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> a WordPress site offering SEO, Google Ads, social media, content writing, graphic design and Shopify services, plus a blog with 224 posts.</li>
+          <li><strong>Store or sale:</strong> none found. /shop/, /store/, /products/ and /cart/ all return "page not found".</li>
+          <li><strong>Prices:</strong> none published.</li>
+          <li><strong>"Based in the USA":</strong> stated on its About page, with no address, phone number or company registration.</li>
+          <li><strong>Domain:</strong> registered July 17, 2024.</li>
+          <li><strong>Verdict:</strong> an unverified agency site that also runs a mixed-topic blog. Ask for a company name and address before paying for anything.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is Glorvix?</h2>
+      <p>The homepage of <a href="https://glorvix.com/" target="_blank" rel="nofollow noopener">glorvix.com</a> is titled "Glorvix - Grow Your Business With Us". It says Glorvix helps businesses "grow online" with SEO, digital marketing and web development, and its menu lists separate service pages for SEO, content writing, social media marketing, Google Ads "in USA", graphic design and Shopify. The homepage also says: "we operate an online shopping platform where customers can explore and purchase a variety of products."</p>
+      <p>The domain was registered on July 17, 2024, through NameCheap, according to the <a href="https://rdap.verisign.com/com/v1/domain/glorvix.com" target="_blank" rel="noopener">Verisign registry record</a>. The <a href="https://web.archive.org/web/2024*/glorvix.com" target="_blank" rel="noopener">Wayback Machine</a> first captured it in October 2024, and its oldest blog post is dated August 14, 2025.</p>
+
+      <h2>Is There a Glorvix USA Sale or Store?</h2>
+      <p>No. We found no link to a store anywhere in the site's menus, and the usual store addresses (/shop/, /store/, /products/ and /cart/) all returned "page not found" on November 29, 2026. None of the service pages we read lists prices, packages or discounts. A search of the blog for "sale" returns ordinary articles about retail displays, stocking products and video marketing, not offers.</p>
+      <p>If you saw a "Glorvix sale" advertised elsewhere, we could not connect it to anything on glorvix.com. Be cautious about paying through any link that claims to be a Glorvix discount.</p>
+
+      <h2>Who Runs Glorvix?</h2>
+      <p>The About page says Glorvix is "based in the USA" and specialises in SEO and digital marketing. It names no founder, team member, company registration or office. The Contact page lists two email addresses: admin@glorvix.com and a personal Gmail address. There is no phone number or postal address. Its WordPress user list is not public.</p>
+      <p>A genuine US agency would normally show a registered business name and a state where it operates. If you are considering hiring Glorvix, ask for both, and check them in the relevant state's business registry.</p>
+
+      <h2>What Does the Glorvix Blog Publish?</h2>
+      <p>Its public WordPress data lists 224 posts. Many are marketing topics you would expect from an agency, such as local SEO in New York, local SEO for plumbers and fixing a slow website. But the blog also publishes unrelated sponsored-style content. In November 2026 alone it posted two articles promoting the RR88 online casino and gaming platform (November 15 and 16), one comparing branded and original-themed slot games (November 13), and others on PCB manufacturing, corporate gifting and a poster-maker tool.</p>
+      <p>Casino posts on an SEO agency's own blog are a common sign that the site sells article placements. For how this pattern looks on other sites, see our reviews of <a href="/articles/domikyo-com-review/">Domikyo.com</a> and <a href="/articles/mygreenbucks-net-kenneth-jones/">MyGreenBucks.net</a>.</p>
+
+      <h2>Is Glorvix Legit?</h2>
+      <table>
+        <thead><tr><th>What to look for in an agency</th><th>What we found on glorvix.com</th></tr></thead>
+        <tbody>
+          <tr><td>Registered business name and address</td><td>None given</td></tr>
+          <tr><td>Named team or founder</td><td>None given</td></tr>
+          <tr><td>Business contact details</td><td>One site email and one personal Gmail address, no phone</td></tr>
+          <tr><td>Published prices or packages</td><td>None</td></tr>
+          <tr><td>Verifiable case studies or client names</td><td>Testimonials signed with first names only (such as "Jennifer") and one "mini case study" about an unnamed client</td></tr>
+          <tr><td>The store it mentions</td><td>No store pages exist</td></tr>
+        </tbody>
+      </table>
+      <p>We found no scam reports about Glorvix, and the site does not take payments directly. It is not proven to be fraudulent. But it cannot be verified as an established US agency either, and its blog points to a link-selling business alongside its stated services. The US Federal Trade Commission's <a href="https://consumer.ftc.gov/" target="_blank" rel="noopener">consumer advice pages</a> offer general guidance on checking a business before you pay it.</p>
+
+      <h2>Glorvix FAQs</h2>
+      <h3>Does Glorvix have a USA sale?</h3>
+      <p>No. We found no sale, discount, store or prices on glorvix.com on November 29, 2026.</p>
+      <h3>Is Glorvix a US company?</h3>
+      <p>Its About page says it is based in the USA, but it gives no address, phone number or company registration to confirm it.</p>
+      <h3>What services does Glorvix offer?</h3>
+      <p>SEO, local SEO, Google Ads, social media marketing, content writing, graphic design, web development and Shopify services, according to its menus.</p>
+      <h3>When was Glorvix founded?</h3>
+      <p>The glorvix.com domain was registered on July 17, 2024.</p>
+      <h3>Why does Glorvix publish casino articles?</h3>
+      <p>The site does not explain. Unrelated casino and gaming posts on a business blog usually indicate paid placements.</p>
+
+      <p><em>Information was checked on November 29, 2026, using the Verisign registry record, the Wayback Machine and the site's own pages and public WordPress data. We will update this review if Glorvix responds or changes.</em></p>
+    `
+  },
+  {
+    id: "revolvertech-gaming-info",
+    title: "Gaming Info RevolverTech: What Revolvertech.com's Gaming Zone Really Publishes",
+    excerpt: "RevolverTech gaming info checked: 794 posts, general gaming guides, 50 casino and gambling posts, 1xBet and RajBet promos, and backdated posts.",
+    category: "Website Reviews",
+    categorySlug: "reviews",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-11-29T12:20:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Gaming desk lit in purple, with two game controllers in front of a monitor showing a shooter game title screen",
+    isTrending: false,
+    categoryInUrl: true,
+    views: 0,
+    tags: ["RevolverTech", "Gaming", "Website Reviews", "Online Betting", "Is It Legit"],
+    content: `
+      <p class="lead">"Gaming info RevolverTech" leads to Revolvertech.com, a blog that calls itself "Your Gateway to the Future of Tech, Gaming, and Business Insights". We checked its gaming coverage on November 29, 2026. It does publish general gaming guides, but its "Gaming Zone" also features betting and casino promotions, including a "Login 1xBet" post on its homepage. Its oldest post, about a betting site, is dated four months before the domain's current registration.</p>
+
+      <blockquote>
+        <p><strong>RevolverTech gaming info at a glance:</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> a WordPress blog with 794 posts on technology, gaming, business and betting.</li>
+          <li><strong>Gaming sections:</strong> "Gaming Zone" (84 posts), "Fresh Gaming" (67), "Technology Gaming Zone" (14), plus "Final Fantasy" and "Call Of Duty" (11 each).</li>
+          <li><strong>Betting sections:</strong> "Casino" (42 posts) and "Gambling" (8).</li>
+          <li><strong>Domain:</strong> current registration began July 22, 2022. The oldest post is dated March 25, 2022.</li>
+          <li><strong>About, Contact and Write for Us:</strong> all redirect to the homepage.</li>
+          <li><strong>Verdict:</strong> fine for casual gaming reading, but not a specialist or independent gaming outlet. Treat betting content as advertising.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is RevolverTech?</h2>
+      <p>The homepage of <a href="https://revolvertech.com/" target="_blank" rel="nofollow noopener">revolvertech.com</a> describes "Revolver Tech" as "your ultimate destination for all things tech and gaming", offering "the latest updates, reviews, and insights". Featured posts on the homepage are bylined "Mike Nelson". The site's public WordPress data lists 794 posts, but its user list is locked, and it gives no owner, company or editor.</p>
+      <p>Its largest categories are "Latest" (257 posts), "Technology" (116), "Gaming Zone" (84), "Fresh Gaming" (67), "Latest Updates" (58), "General news" (58), "Casino" (42) and "Business World" (35). Self-promotion is common: 631 of its 794 posts match a search for "revolvertech".</p>
+
+      <h2>What Gaming Info Does RevolverTech Publish?</h2>
+      <p>The gaming posts are mostly broad how-to and explainer articles. Recent examples, all from September 2026, include:</p>
+      <ul>
+        <li>"How to Troubleshoot Common PC Gaming Performance Problems"</li>
+        <li>"Cloud Gaming vs. Local Gaming: Which Setup Fits You?"</li>
+        <li>"How to Compare Controllers, Headsets, and Other Gaming Gear"</li>
+        <li>"Where Indie Games Fit in Today's Gaming Landscape"</li>
+        <li>"How to Follow Gaming News Without Missing Major Releases"</li>
+      </ul>
+      <p>The homepage's Gaming Zone also features a post titled "RevolverTech Gaming Zone: The 2026 Guide To Games, Gear, And Community". The gaming posts we sampled were general guides rather than news reports or reviews based on hands-on testing, and they do not name a games editor. The site's newest post is dated October 28, 2026, so it had published nothing for a month when we checked.</p>
+
+      <h2>Betting Content in the Gaming Zone</h2>
+      <p>RevolverTech mixes video games with gambling. On November 29, 2026, its homepage featured "Login 1xBet: Terms and Conditions" and, under Gaming Zone, "RajBet's Live Betting: What Makes It Work". The site has 42 posts in a "Casino" category and 8 in "Gambling", and its oldest post is "Exploring 1win: A Modern Platform For Gaming And Betting".</p>
+      <p>Labelling is inconsistent. "RajBet's Live Betting: What Makes It Work" (July 31, 2026) carries no "sponsored" label, while a companion post the day before, "Is RajBet's Official Website Actually Safe?", does. Betting operators' availability and legality vary by country and US state, and younger readers drawn in by gaming content may not realise they are reading promotional material. If gambling is a concern, the US National Council on Problem Gambling offers <a href="https://www.ncpgambling.org/help-treatment/" target="_blank" rel="noopener">free help and resources</a>.</p>
+
+      <h2>Domain History: Why the Dates Do Not Line Up</h2>
+      <p>The <a href="https://rdap.verisign.com/com/v1/domain/revolvertech.com" target="_blank" rel="noopener">Verisign registry record</a> shows the current registration of revolvertech.com began on July 22, 2022. The <a href="https://web.archive.org/web/2015*/revolvertech.com" target="_blank" rel="noopener">Wayback Machine</a> has captures going back to October 2015, when the domain showed only a "Coming Soon" page. That suggests the name was held by someone earlier, lapsed and was registered again in 2022.</p>
+      <p>The site's oldest post is dated March 25, 2022, four months before that registration. Dates on the site are therefore not a reliable guide to how long the current RevolverTech has been publishing.</p>
+
+      <h2>Is RevolverTech a Good Source for Gaming Info?</h2>
+      <p>For quick, general tips it is readable, and we found no malware warnings or scam reports. But it has no stated owner, no working About or Contact page (both redirect to the homepage), betting promotions that are not consistently labelled and only one prominent byline. For game news and reviews, established outlets with named editors and disclosed review policies are more dependable. For hardware problems, the game publisher's or device maker's own support pages are usually the most accurate source.</p>
+
+      <h2>RevolverTech Gaming FAQs</h2>
+      <h3>What is RevolverTech gaming info?</h3>
+      <p>Gaming articles on revolvertech.com, mainly in its "Gaming Zone" and "Fresh Gaming" sections. They are general guides rather than reviews or news.</p>
+      <h3>Does RevolverTech promote betting sites?</h3>
+      <p>Yes. It has 50 posts in its Casino and Gambling categories, and its homepage featured 1xBet and RajBet posts on November 29, 2026.</p>
+      <h3>Who owns revolvertech.com?</h3>
+      <p>The site does not say. Its About and Contact pages redirect to the homepage, and its user list is not public.</p>
+      <h3>How old is RevolverTech?</h3>
+      <p>The current domain registration began on July 22, 2022. An earlier owner appears to have held the name from at least 2015.</p>
+      <h3>Can I write for RevolverTech?</h3>
+      <p>Its /write-for-us/ address redirects to the homepage, and we found no published guest post guidelines.</p>
+
+      <p><em>Information was checked on November 29, 2026, using the Verisign registry record, the Wayback Machine and the site's own pages and public WordPress data. We will update this article if RevolverTech responds or changes.</em></p>
+    `
+  },
+  {
     id: "vikings-vs-giants-match-player-stats",
     hidden: true,
     title: "Vikings vs Giants Match Player Stats: Reichard Kicks Minnesota Past New York, 16-13",
@@ -8516,7 +8896,6 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "domikyo-com-review",
-    hidden: true,
     title: "Domikyo.com Review: Old Posts, a Recycled Omicron Story and Guest Post Banners",
     excerpt: "What is domikyo.com? We checked its 2020 domain, 142 mostly 2021-22 posts, a recycled Omicron story, casino content and shared network contact email.",
     category: "Website Reviews",
@@ -8527,6 +8906,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
       avatar: "/assets/icon-192.png"
     },
     publishedAt: "2026-11-09T17:15:00Z",
+    updatedAt: "2026-11-29T12:30:00Z",
     readTime: "5 min read",
     image: "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80",
     imageAlt: "Two colleagues looking at a laptop together in a busy shared office with monitors showing code",
@@ -8535,6 +8915,8 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
     tags: ["Domikyo", "Website Review", "Guest Posting", "SEO", "Link Building"],
     content: `
       <p class="lead">Domikyo.com calls itself a site for "News and Articles Across Today's Key Issues", but most of its 142 posts were published in 2021 and 2022. Its recent articles include a recycled 2021 Omicron story and a post promoting a Bitcoin casino game. Its contact email and guest post marketplace banners match a network of blogs we have reviewed before. We checked the site on November 9, 2026.</p>
+
+      <p><strong>Update, November 29, 2026:</strong> We rechecked domikyo.com today. It is online at www.domikyo.com, titled "Domikyo.com - News and Articles Across Today's Key Issues", and its public WordPress data now lists 147 posts, five more than on November 9. The newest are "Digital Agency RFP: 6 Agencies for Multi-Brand Campaigns" (November 25), a piece on how streaming technology is changing online games (November 17) and a guide to the 2026 college football title race (November 17). The mix of commercial and general topics matches what we describe below.</p>
 
       <blockquote>
         <p><strong>Domikyo.com at a glance:</strong></p>
@@ -8777,8 +9159,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "tozymagazine-com-review",
-    hidden: true,
-    title: "Tozymagazine.com USA Review: From Birthday Wishes to Paid-Style Business Posts",
+    title: "Tozymagazine.com Blog Review: From Birthday Wishes to Paid-Style Business Posts",
     excerpt: "Is tozymagazine.com a US magazine? No. We checked its 2024 domain, 356 posts, \"usa\" page, bylines and unlabelled business links. Here is what it is.",
     category: "Website Reviews",
     categorySlug: "reviews",
@@ -8788,6 +9169,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
       avatar: "/assets/icon-192.png"
     },
     publishedAt: "2026-11-09T15:00:00Z",
+    updatedAt: "2026-11-29T12:30:00Z",
     readTime: "5 min read",
     image: "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=1200&q=80",
     imageAlt: "Close-up of hands typing on a laptop keyboard in a softly lit room",
@@ -8796,6 +9178,8 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
     tags: ["Tozymagazine", "Website Review", "Guest Posting", "SEO", "Link Building"],
     content: `
       <p class="lead">Tozymagazine.com, often searched as "tozymagazine.com usa", is not a US magazine. It began in 2025 as a site for birthday and anniversary wishes and now mostly publishes commercial articles about electronics suppliers, law firms, home services and even ammunition retailers. We checked its domain record, archive history, authors and links on November 9, 2026.</p>
+
+      <p><strong>Update, November 29, 2026:</strong> We rechecked the Tozymagazine.com blog today. It is still titled "Tozy Magazine - Crafting Sentiments for Every Occasion" and now lists 379 posts in its public WordPress data, 23 more than on November 9. It is publishing almost daily, and the newest posts are commercial: lowering a heating bill without "shortchanging your furnace" (November 29), choosing a personal injury lawyer (November 28) and mistakes to avoid when running mass USDT payouts (November 27). We found no casino posts. It is still not a US magazine.</p>
 
       <blockquote>
         <p><strong>Tozymagazine.com at a glance:</strong></p>
@@ -9992,7 +10376,6 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "mygreenbucks-net-kenneth-jones",
-    hidden: true,
     title: "MyGreenBucks.net Jones Review: Who Is Kenneth Jones, and Is MyGreenBucks Real?",
     excerpt: "Kenneth Jones of MyGreenBucks.net is a byline, not a verified fintech founder. We checked 1,502 posts, the earnings claims and the latest news.",
     category: "Website Reviews",
@@ -10003,7 +10386,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
       avatar: "/assets/icon-192.png"
     },
     publishedAt: "2026-11-08T16:00:00Z",
-    updatedAt: "2026-11-10T11:00:00Z",
+    updatedAt: "2026-11-29T12:30:00Z",
     readTime: "9 min read",
     image: "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=1200&q=80",
     imageAlt: "Small green plant sprouting from a pile of copper and silver coins against a grey background",
@@ -10012,6 +10395,8 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
     tags: ["MyGreenBucks", "Kenneth Jones", "MyGreenBucks.net", "Website Review", "Personal Finance", "Scam Check"],
     content: `
       <p class="lead">People searching "mygreenbucks net jones", "Kenneth MyGreenBucks .net" or "www mygreenbucks.net" usually want to know two things: who Kenneth Jones is, and whether MyGreenBucks.net is a real way to earn or invest money. The short answer: MyGreenBucks.net is a WordPress blog, not an investment, rewards or payroll platform, and "Kenneth Jones" is a byline on that blog with no verifiable real-world identity. We checked the domain record, its archive history, <a href="https://mygreenbucks.net/" target="_blank" rel="nofollow noopener">the site's own pages</a> and its public post data on November 8 and 10, 2026. For how we review sites like this, see our <a href="/articles/sparkpressfusion-com-review/">SparkPressFusion.com review</a>.</p>
+
+      <p><strong>Update, November 29, 2026:</strong> We rechecked mygreenbucks.net today. Its public WordPress data now lists 1,536 posts, 34 more than on November 10, and 297 of them match a search for "casino". Three of its newest posts, all published on November 27, cover an email deliverability checklist, the rise of crypto casinos and the finances of the iGaming industry. MyGreenBucks.net is still a high-volume blog, not an earnings or investment platform. Nothing in today's check changes what we found about the Kenneth Jones byline below.</p>
 
       <blockquote>
         <p><strong>MyGreenBucks.net and Kenneth Jones, at a glance:</strong></p>
@@ -10974,8 +11359,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "sparkpressfusion-com-review",
-    hidden: true,
-    title: "SparkPressFusion.com Review: What Sparkpressfusion Com Is and Why Every Guest Post Is Paid",
+    title: "SparkPressFusion.com Reviews: What Sparkpressfusion Com Is and Why Every Guest Post Is Paid",
     excerpt: "What is sparkpressfusion com? We checked its 2023 domain record, two bylines, 77 posts and paid-only guest post policy. Here is what the site really is.",
     category: "Website Reviews",
     categorySlug: "reviews",
@@ -10985,6 +11369,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
       avatar: "/assets/icon-192.png"
     },
     publishedAt: "2026-11-08T15:20:00Z",
+    updatedAt: "2026-11-29T12:30:00Z",
     readTime: "6 min read",
     image: "https://images.unsplash.com/photo-1432821596592-e2c18b78144f?auto=format&fit=crop&w=1200&q=80",
     imageAlt: "Vintage mint-green typewriter on a wooden table beside an open notebook, glasses and a pine cone",
@@ -10993,6 +11378,8 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
     tags: ["SparkPressFusion", "Guest Posting", "Website Review", "SEO", "Link Building"],
     content: `
       <p class="lead">SparkPressFusion.com (often searched as "sparkpressfusion com") is a multi-topic WordPress blog that publishes general articles on technology, finance, business, health, law and travel. Its own guidelines describe every guest post as a paid placement. We checked <a href="https://www.sparkpressfusion.com/" target="_blank" rel="nofollow noopener">the site</a>, its domain record, archive history, authors, links and policies on November 8, 2026, using the same method as our <a href="/articles/themodeleats-com-review/">TheModelEats.com review</a>.</p>
+
+      <p><strong>Update, November 29, 2026:</strong> We rechecked sparkpressfusion.com today. It is online at www.sparkpressfusion.com and now titled "Sparkpressfusion com - Latest Insights on Technology, Finance, Business &amp; More". Its public WordPress data still lists 77 posts, and the newest is still dated July 15, 2026, so the site has published nothing for four and a half months. Nothing we found changes our assessment below.</p>
 
       <blockquote>
         <p><strong>SparkPressFusion.com at a glance:</strong></p>

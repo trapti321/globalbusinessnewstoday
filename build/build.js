@@ -543,9 +543,11 @@ function sectionBlock(c) {
 }
 
 function buildHome() {
-  // An article marked isFeatured stays in the lead slot; otherwise the newest article leads.
-  const lead = ARTICLES.find(a => a.isFeatured) || ARTICLES[0];
-  const side = ARTICLES.filter(a => a !== lead).slice(0, 3);
+  // An article marked isFeatured stays in the lead slot; otherwise the newest news story leads.
+  // Website reviews, press releases and sports stats never take the lead or the three side slots.
+  const newsFirst = ARTICLES.filter(a => !NON_NEWS_SECTIONS.has(a.categorySlug));
+  const lead = ARTICLES.find(a => a.isFeatured) || newsFirst[0] || ARTICLES[0];
+  const side = (newsFirst.length > 3 ? newsFirst : ARTICLES).filter(a => a !== lead).slice(0, 3);
   const trending = [...ARTICLES].sort((a, b) => (b.isTrending ? 1 : 0) - (a.isTrending ? 1 : 0)).slice(0, 4);
   const today = new Date().toISOString().slice(0, 10);
   const calendar = CALENDAR.filter(e => e.date >= today);
