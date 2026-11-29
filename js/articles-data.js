@@ -1363,7 +1363,6 @@ const ARTICLES = [
   },
   {
     id: "voozon-com-review",
-    hidden: true,
     title: "Voozon.com Review: What the Site Is, Who Runs It and Whether It Is Safe or Legit in 2026",
     excerpt: "Voozon.com is a multi-topic WordPress blog that sells guest posts and backlinks. Here is what we verified about its history, safety and legitimacy.",
     category: "Website Reviews",
@@ -1374,6 +1373,7 @@ const ARTICLES = [
       avatar: "/assets/icon-192.png"
     },
     publishedAt: "2026-11-17T12:00:00Z",
+    updatedAt: "2026-11-29T12:00:00Z",
     readTime: "5 min read",
     image: "https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?auto=format&fit=crop&w=1200&q=80",
     imageAlt: "Person browsing a website on a laptop while holding a smartphone",
@@ -1384,9 +1384,11 @@ const ARTICLES = [
     content: `
       <p class="lead">Voozon.com is a multi-topic WordPress blog that publishes short articles on business, finance, technology, health and lifestyle, and openly sells guest posts and sponsored articles to businesses that want backlinks. We found no malware warnings or scam reports against it. It is best treated as a commercial content site, not a news source.</p>
 
+      <p><strong>Update, November 29, 2026:</strong> We rechecked voozon.com today. It is online at www.voozon.com and still titled "Voozon.com | Digital Media &amp; Editorial Publication". Its public WordPress API now lists 1,738 posts, 16 more than on November 17. The newest include a comparison of two AI video tools (November 27), a guide to proxies for managing several TikTok accounts (November 25) and a piece on how kratom is sold (November 24). The mix confirms our earlier finding: it publishes on almost any topic, which is typical of sites that sell guest posts.</p>
+
       <blockquote><p><strong>Voozon.com, the key facts:</strong></p><ul>
         <li><strong>What it is:</strong> A general-interest blog that calls itself a "Digital Media &amp; Editorial Publication" and offers guest posting and backlinks.</li>
-        <li><strong>Size:</strong> 1,722 published posts, according to its public WordPress API on November 17, 2026.</li>
+        <li><strong>Size:</strong> 1,738 published posts on November 29, 2026, up from 1,722 on November 17, according to its public WordPress API.</li>
         <li><strong>Domain age:</strong> Registered on January 16, 2008, through NameCheap, Inc., and paid up until 2034.</li>
         <li><strong>Downloads or payments:</strong> The site offers no app, no software download, no streaming and no checkout. Sponsored posts are sold by enquiry.</li>
         <li><strong>Safety scans:</strong> Gridinsoft gives it a trust score of 79/100 ("Trusted but Verify"), with no malware or phishing detections.</li>
@@ -6710,9 +6712,8 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "quikconsole-com-review",
-    hidden: true,
     title: "QuikConsole.com Review: Not a Console or Dev Tool, by Its Own Admission",
-    excerpt: "QuikConsole.com is a 55-post blog, not a console or AI tool. Its own homepage says it has no app or login and earns from sponsored guest posts.",
+    excerpt: "QuikConsole.com is a 58-post blog, not a console or AI tool. Its homepage once said it had no app or login and earned from sponsored guest posts.",
     category: "Website Reviews",
     categorySlug: "reviews",
     author: {
@@ -6721,6 +6722,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
       avatar: "/assets/icon-192.png"
     },
     publishedAt: "2026-11-11T08:10:00Z",
+    updatedAt: "2026-11-29T12:00:00Z",
     readTime: "5 min read",
     image: "https://images.unsplash.com/photo-1606857521015-7f9fcf423740?auto=format&fit=crop&w=1200&q=80",
     imageAlt: "Open-plan office with rows of people working at computer monitors under hanging lights",
@@ -6728,13 +6730,15 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
     views: 0,
     tags: ["QuikConsole", "Website Review", "Guest Posting", "Tech Blogs", "Scam Check"],
     content: `
-      <p class="lead">QuikConsole.com is not a gaming console store, a developer console or an AI control panel. It is a small WordPress blog with 55 posts, and remarkably, its own homepage says so. A "review" block on the site states there is "No tool, app, or console interface", lists "sponsored guest post placements" as a source of income and gives the site a "Trust Rating 4.5 / 10". We checked it on November 11, 2026.</p>
+      <p class="lead">QuikConsole.com is not a gaming console store, a developer console or an AI control panel. It is a small WordPress blog, and remarkably, its own homepage said so when we first checked. A "review" block on the site stated there was "No tool, app, or console interface", lists "sponsored guest post placements" as a source of income and gives the site a "Trust Rating 4.5 / 10". We checked it on November 11, 2026, and rechecked it on November 29.</p>
+
+      <p><strong>Update, November 29, 2026:</strong> The "review" block we quoted is no longer on QuikConsole.com's homepage. We searched today's homepage and could not find "No tool, app, or console interface", "sponsored guest post" or "Trust Rating" anywhere on it. The homepage title has also changed, to "QuikConsole Com – Explore Blogs, Tips &amp; Informative Articles". The site now lists 58 posts in its public WordPress API, and 57 of them match a search for "quikconsole". Recent headlines end with "– QuikConsole com", for example "Essential Tech Skills Everyone Should Learn in the Digital Age – QuikConsole com" (November 25). We have kept our November 11 quotes below as a record of what the site said then. Nothing we found today shows it has become a console, tool or app.</p>
 
       <blockquote>
         <p><strong>QuikConsole.com at a glance:</strong></p>
         <ul>
-          <li><strong>What it is:</strong> a multi-topic blog with 55 posts on technology, digital marketing and finance.</li>
-          <li><strong>Console or tool?</strong> No. The site itself says there is no tool, app, login or dashboard.</li>
+          <li><strong>What it is:</strong> a multi-topic blog on technology, digital marketing and finance, with 55 posts on November 11, 2026 and 58 on November 29.</li>
+          <li><strong>Console or tool?</strong> No. On November 11 the site itself said there was no tool, app, login or dashboard. That statement has since been removed, but nothing on the site has changed what it is.</li>
           <li><strong>Domain:</strong> registered July 26, 2023. The first posts appeared in June 2024.</li>
           <li><strong>Network link:</strong> the same Gmail contact as <a href="/articles/snapjotz-com-review/">SnapJotz</a> and others, and the "mansi" byline we found on <a href="/articles/cnlawblog-review/">CNLawBlog</a> and <a href="/articles/fundfireinsight-com-review/">FundFireInsight</a>.</li>
           <li><strong>Verdict:</strong> a guest-post content site, by its own admission.</li>
@@ -6746,14 +6750,14 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
       <p>Off-site, some pages describe QuikConsole as an "AI-powered developer console" or a gaming tool. We found nothing on the site to support that.</p>
 
       <h2>QuikConsole Reviews Itself</h2>
-      <p>The homepage carries a block titled "Review of QuikConsole com (2026): Is It a Content Hub, Gaming Tool, or AI Control Center?". It is unusually frank. It says:</p>
+      <p>On November 11, 2026, the homepage carried a block titled "Review of QuikConsole com (2026): Is It a Content Hub, Gaming Tool, or AI Control Center?". It was unusually frank. It said:</p>
       <ul>
         <li>"No tool, app, or console interface".</li>
         <li>User accounts: "None. No login, signup, or dashboard link in the header or footer".</li>
         <li>Monetization: "Third-party display ads, affiliate content, sponsored guest post placements".</li>
         <li>"Trust Rating 4.5 / 10".</li>
       </ul>
-      <p>The same block links to MagazinePanda.com, a site in the same network (see our <a href="/articles/magazinepanda-com-review/">MagazinePanda review</a>).</p>
+      <p>The same block linked to MagazinePanda.com, a site in the same network (see our <a href="/articles/magazinepanda-com-review/">MagazinePanda review</a>).</p>
 
       <h2>Posts About QuikConsole Itself</h2>
       <p>About ten posts carry the site's name in the title, mostly by the byline "mansi" and published in 2026. Examples include:</p>
@@ -6866,7 +6870,6 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "adstotally-com-review",
-    hidden: true,
     title: "Adstotally.com Review: Is It an Ad Network or Just a Blog? What We Verified",
     excerpt: "Adstotally.com is a blog, not an ad network. We checked its 86 posts, conflicting founding dates, contact links to other blogs and domain history.",
     category: "Website Reviews",
@@ -6877,6 +6880,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
       avatar: "/assets/icon-192.png"
     },
     publishedAt: "2026-11-10T18:00:00Z",
+    updatedAt: "2026-11-29T12:00:00Z",
     readTime: "6 min read",
     image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
     imageAlt: "Two people pointing at a laptop screen while reviewing a website together at a desk",
@@ -6885,6 +6889,8 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
     tags: ["Adstotally", "Website Review", "Guest Posting", "Ad Network", "Scam Check"],
     content: `
       <p class="lead">Adstotally.com is a general-interest WordPress blog, not an advertising network, ad platform, note-taking app or cloud storage service, despite what some of its own posts suggest. We checked the site's public post data, its domain record and its archive history on November 10, 2026. It has 86 published posts, makes conflicting claims about when it was founded, and lists the same Gmail contact address as several other blogs we have reviewed. For how we review sites like this, see our <a href="/articles/magazinepanda-com-review/">MagazinePanda.com review</a>.</p>
+
+      <p><strong>Update, November 29, 2026:</strong> We rechecked adstotally.com today. It is online at www.adstotally.com with the page title "Home - Ads Totally". Its public WordPress API now lists 85 posts, one fewer than on November 10, and the newest is dated November 4, 2026, so the site has published nothing for more than three weeks. Recent headlines cover Shopify order tracking, AI-made audio ads and event insurance. 21 of the 85 posts match a search for "adstotally", meaning about one in four mentions the site's own name. It is still a blog, not an ad network.</p>
 
       <blockquote>
         <p><strong>Adstotally.com at a glance:</strong></p>
@@ -7057,8 +7063,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "what-is-a-yn",
-    hidden: true,
-    title: "What Is a YN? YN Meaning in Slang, TikTok, Fan Fiction and Texts",
+    title: "What Is a YN? YN Meaning in Slang, on Snapchat and TikTok, in Fan Fiction and Texts",
     excerpt: "What is a YN? The slang meaning on TikTok, why many find it offensive, what Y/N means in fan fiction and y/n in texts, with examples.",
     category: "Tech & AI",
     categorySlug: "tech",
@@ -7068,6 +7073,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
       avatar: "/assets/icon-192.png"
     },
     publishedAt: "2026-11-10T18:10:00Z",
+    updatedAt: "2026-11-29T12:00:00Z",
     readTime: "5 min read",
     image: "https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=1200&q=80",
     imageAlt: "Several smartphones in black, silver and white lying on a light blue desk beside a notebook",
@@ -7112,6 +7118,15 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
 
       <h2>What Does y/n Mean in a Text?</h2>
       <p>In texts, emails and forms, "y/n" usually means "yes or no". It turns a message into a quick question that needs only a one-word reply, for example: "Dinner at 7, y/n?" You will also see "Y/N" on paper forms and surveys next to yes-or-no questions.</p>
+
+      <h2>What Does YN Mean on Snapchat?</h2>
+      <p>YN is not a Snapchat feature, badge or setting. On Snapchat it carries the same three meanings it has everywhere else, and the setting usually tells you which one applies:</p>
+      <ul>
+        <li><strong>In a Story caption or a Snap about people</strong>, such as "me and the YNs", it is the slang meaning: young people, often a group of reckless friends. Because it abbreviates a phrase built on a racial slur, many people find it offensive, even when it is used casually.</li>
+        <li><strong>At the end of a question in a chat</strong>, such as "movie tonight y/n", it means "yes or no" and is asking for a quick answer.</li>
+        <li><strong>In a "Y/N" text post or story-style Snap</strong>, such as "Y/N walks into the party", it is the fan fiction placeholder for "your name".</li>
+      </ul>
+      <p>If you are not sure which meaning a friend intends, it is fine to ask. If you are a parent who has seen "YN" on a teenager's Snapchat, the slang meaning is the one to talk about, for the reasons set out below.</p>
 
       <h2>How to Tell Which YN Meaning Someone Means</h2>
       <table>
@@ -8848,9 +8863,8 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "magazinepanda-com-review",
-    hidden: true,
     title: "MagazinePanda.com Review: A Blog That Mostly Writes About Itself",
-    excerpt: "What is magazinepanda.com? We checked its 2021 domain, 91 posts, self-review headlines, template team bios and shared contact email with other blogs.",
+    excerpt: "What is magazinepanda.com? We checked its 2021 domain, 96 posts, self-review headlines, template team bios and a contact email shared with other blogs.",
     category: "Website Reviews",
     categorySlug: "reviews",
     author: {
@@ -8859,6 +8873,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
       avatar: "/assets/icon-192.png"
     },
     publishedAt: "2026-11-09T15:05:00Z",
+    updatedAt: "2026-11-29T12:00:00Z",
     readTime: "5 min read",
     image: "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=80",
     imageAlt: "Overhead view of a person typing on a laptop at a white desk beside a desk phone, tablet and latte",
@@ -8866,7 +8881,9 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
     views: 0,
     tags: ["MagazinePanda", "Website Review", "SEO", "Guest Posting", "Link Building"],
     content: `
-      <p class="lead">MagazinePanda.com is a WordPress blog that now describes itself as a site about "digital life, technology &amp; culture". Most of its recent articles mention the site's own name in the headline or text, and its contact address is the same Gmail account we found on several other link-selling blogs. We checked its domain, archive history, team page and links on November 9, 2026.</p>
+      <p class="lead">MagazinePanda.com is a WordPress blog that now describes itself as a site about "digital life, technology &amp; culture". Most of its recent articles mention the site's own name in the headline or text, and its contact address is the same Gmail account we found on several other link-selling blogs. We checked its domain, archive history, team page and links on November 9, 2026, and rechecked it on November 29.</p>
+
+      <p><strong>Update, November 29, 2026:</strong> MagazinePanda.com is still online at www.magazinepanda.com with the same "Digital Life, Technology &amp; Culture" title. Its public WordPress API now lists 96 posts, five more than on November 9, and 91 of them match a search for "magazinepanda". It is still naming itself in headlines: one of its newest posts, dated November 23, is titled "The magazinepanda.com Guide to Digital Sovereignty &amp; Encrypted Personal Backups". Others published that week cover loot-box law (November 24) and a profile of a social media personality (November 21).</p>
 
       <blockquote>
         <p><strong>MagazinePanda.com at a glance:</strong></p>
@@ -12260,9 +12277,8 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "snapchat-planets-order-meaning",
-    hidden: true,
-    title: "Snapchat Planets Order and Meaning: Full Snapchat Planets List for 2026",
-    excerpt: "The Snapchat planets order from Mercury (1st) to Neptune (8th), what each planet means on a friend's Best Friends (BSF) list, and how to turn it on.",
+    title: "Snapchat Planet Order and Meanings: Full Snapchat Planets List for 2026",
+    excerpt: "The Snapchat planet order from Mercury (1st) to Neptune (8th), what each planet means on a friend's Best Friends (BSF) list, and how to turn it on.",
     category: "Tech & AI",
     categorySlug: "tech",
     author: {
@@ -12271,7 +12287,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
       avatar: "/assets/icon-192.png"
     },
     publishedAt: "2026-11-02T19:40:00Z",
-    updatedAt: "2026-11-08T13:30:00Z",
+    updatedAt: "2026-11-29T12:00:00Z",
     readTime: "7 min read",
     image: "https://images.unsplash.com/photo-1691398496172-a7d8d7bfd0b5?auto=format&fit=crop&w=1200&q=80",
     imageAlt: "Hand holding a smartphone that displays the white Snapchat ghost logo on a bright yellow screen",
@@ -12282,7 +12298,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
       <p class="lead">Snapchat planets are part of the Friend Solar System, a Snapchat+ feature that shows where you sit on a friend's Best Friends list. Your friend is the Sun, and your planet shows how close you are to the top. Mercury is the closest position and Neptune is the eighth.</p>
 
       <blockquote>
-        <p><strong>Snapchat planets order, quick answer:</strong> Mercury (1st), Venus (2nd), Earth (3rd), Mars (4th), Jupiter (5th), Saturn (6th), Uranus (7th), Neptune (8th). The closer your planet is to the Sun, the more that friend Snaps and Chats with you. You need Snapchat+ to see it.</p>
+        <p><strong>Snapchat planet order, quick answer:</strong> Mercury (1st), Venus (2nd), Earth (3rd), Mars (4th), Jupiter (5th), Saturn (6th), Uranus (7th), Neptune (8th). The closer your planet is to the Sun, the more that friend Snaps and Chats with you. You need Snapchat+ to see it.</p>
       </blockquote>
 
       <p>Snapchat says the feature reflects how often a friend communicates with you, and that no one else can see it. Below is the full Snapchat planets list and what each planet means. We also cover how to turn the feature on, what "BSF list planets" means, and whether fan sites such as snapchatplanetsorders.com can be trusted.</p>

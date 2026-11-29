@@ -18,6 +18,7 @@ Global Business News Today is an independent business news website. Articles cit
 - [SMEs & Startups](https://globalbusinessnewstoday.com/category/smes/): Small business finance, cash flow, venture capital and startup funding news.
 - [Health & Wellness](https://globalbusinessnewstoday.com/category/health/): Evidence-based health, fitness, sleep and wellness guides, including wearables and workplace wellbeing.
 - [Entertainment](https://globalbusinessnewstoday.com/category/entertainment/): Film, TV, gaming and celebrity news with the business story behind it: studios, streaming, box office and deals.
+- [Website Reviews](https://globalbusinessnewstoday.com/category/reviews/): Independent checks of websites people search for by name: who runs them, domain history, sponsored posts and safety.
 - [Real Estate](https://globalbusinessnewstoday.com/category/property/): Office markets, commercial property, conversions and real estate finance.
 
 ## World Business
@@ -64,6 +65,7 @@ Global Business News Today is an independent business news website. Articles cit
 - [Adobe MAX 2026: Firefly Becomes an AI Creative Studio as Creative Agent Comes to Photoshop and Premiere](https://globalbusinessnewstoday.com/articles/adobe-max-2026-firefly-creative-agent/): Adobe MAX 2026 made Firefly an AI creative studio and brought Creative Agent to Photoshop and Premiere. What is live, what is beta and what it means. (Published 2026-11-12)
 - [ChatGPT Business Hub: OpenAI Lets Businesses Claim Profiles and See Mentions and Clicks](https://globalbusinessnewstoday.com/articles/chatgpt-business-hub-claim-business-analytics/): OpenAI's Businesses in ChatGPT beta lets companies claim a profile, track mentions and website clicks, and launch Business Agents. How it works. (Published 2026-11-11)
 - [IBM and Microsoft Launch Imagine Enterprise, an AI Agent Platform for Regulated Industries](https://globalbusinessnewstoday.com/articles/ibm-microsoft-imagine-enterprise-ai-agent-platform/): IBM and Microsoft's Imagine Enterprise combines 6,000+ IBM Consulting AI agents with Microsoft's cloud for banks, insurers and retailers. What we know. (Published 2026-11-11)
+- [What Is a YN? YN Meaning in Slang, on Snapchat and TikTok, in Fan Fiction and Texts](https://globalbusinessnewstoday.com/articles/what-is-a-yn/): What is a YN? The slang meaning on TikTok, why many find it offensive, what Y/N means in fan fiction and y/n in texts, with examples. (Published 2026-11-10, updated 2026-11-29)
 - [Is a Titanium Apple Watch Worth It? Series 12 Price, Weight and Sapphire Compared](https://globalbusinessnewstoday.com/articles/is-titanium-apple-watch-worth-it/): The titanium Apple Watch Series 12 costs $300 more than aluminum but adds no features. What the premium buys, weights, and how it compares with Ultra 4. (Published 2026-11-10)
 - [iOS 27.2.1 Fixes 9 Security Flaws, Including iMessage Group Chat Bugs: What to Know](https://globalbusinessnewstoday.com/articles/ios-27-2-1-security-fixes/): Apple's iOS 27.2.1 fixes nine flaws, including two iMessage group chat bugs. Which fixes reach older iPhones, Macs and Apple Watch, and how to update. (Published 2026-11-10)
 - [Image Search Techniques: How to Search by Image, Reverse Search and Verify Photos](https://globalbusinessnewstoday.com/articles/image-search-techniques/): Image search techniques explained: keyword filters, reverse image search, Google Lens, checking if a photo is real or AI, and finding images you can reuse. (Published 2026-11-09)
@@ -71,6 +73,7 @@ Global Business News Today is an independent business news website. Articles cit
 - [Lam Research Approves $25 Billion Buyback as Chip Stocks Swing](https://globalbusinessnewstoday.com/articles/lam-research-25-billion-buyback/): Lam Research approved a buyback of up to $25 billion and a $0.33 dividend on Nov 5, 2026, the day chip stocks plunged. What it means and how buybacks work. (Published 2026-11-09)
 - [Meta Says Midterm Results Will Make AI Data Centers Harder to Build](https://globalbusinessnewstoday.com/articles/meta-midterms-data-centers-harder/): Meta's president says building US AI data centers will get harder after the 2026 midterms, as voters backed limits in 40 of 41 local ballot measures. (Published 2026-11-08)
 - [Best Companies to Hire Remote Developers in 2026: 8 Options Compared](https://globalbusinessnewstoday.com/articles/companies-to-hire-remote-developers/): Toptal, Arc, Andela, Upwork, Deel and more: how 8 ways to hire remote developers compare on vetting, speed, cost and who carries the risk. (Published 2026-11-04)
+- [Snapchat Planet Order and Meanings: Full Snapchat Planets List for 2026](https://globalbusinessnewstoday.com/articles/snapchat-planets-order-meaning/): The Snapchat planet order from Mercury (1st) to Neptune (8th), what each planet means on a friend's Best Friends (BSF) list, and how to turn it on. (Published 2026-11-02, updated 2026-11-29)
 - [Mid-Sized Firms Are Adopting AI Faster, but Proving ROI Is Still the Hard Part](https://globalbusinessnewstoday.com/articles/ai-enterprise-adoption-roi-surge/): Census and Eurostat data show AI use climbing fastest at mid-sized and large firms, yet surveys suggest many still struggle to tie AI to financial results. (Published 2026-11-02, updated 2026-11-02)
 - [Cyber Insurance Rates Are Falling, but Underwriters Still Want Proof: A Board Checklist](https://globalbusinessnewstoday.com/articles/cybersecurity-compliance-middle-market/): Marsh says global cyber rates fell 4% in Q3 2026. Cover still depends on proven controls like MFA, EDR and tested backups. What boards should ask. (Published 2026-10-30, updated 2026-11-02)
 
@@ -99,6 +102,13 @@ Global Business News Today is an independent business news website. Articles cit
 ## Entertainment
 
 - [James Bond News: Robert Pattinson Named the New 007, Denis Villeneuve to Direct](https://globalbusinessnewstoday.com/entertainment/james-bond-news-robert-pattinson-007/): James Bond news: Amazon MGM Studios named Robert Pattinson as 007 on Nov 16, 2026. What we know, what is unconfirmed, and the business stakes. (Published 2026-11-16)
+
+## Website Reviews
+
+- [Voozon.com Review: What the Site Is, Who Runs It and Whether It Is Safe or Legit in 2026](https://globalbusinessnewstoday.com/reviews/voozon-com-review/): Voozon.com is a multi-topic WordPress blog that sells guest posts and backlinks. Here is what we verified about its history, safety and legitimacy. (Published 2026-11-17, updated 2026-11-29)
+- [QuikConsole.com Review: Not a Console or Dev Tool, by Its Own Admission](https://globalbusinessnewstoday.com/articles/quikconsole-com-review/): QuikConsole.com is a 58-post blog, not a console or AI tool. Its homepage once said it had no app or login and earned from sponsored guest posts. (Published 2026-11-11, updated 2026-11-29)
+- [Adstotally.com Review: Is It an Ad Network or Just a Blog? What We Verified](https://globalbusinessnewstoday.com/articles/adstotally-com-review/): Adstotally.com is a blog, not an ad network. We checked its 86 posts, conflicting founding dates, contact links to other blogs and domain history. (Published 2026-11-10, updated 2026-11-29)
+- [MagazinePanda.com Review: A Blog That Mostly Writes About Itself](https://globalbusinessnewstoday.com/articles/magazinepanda-com-review/): What is magazinepanda.com? We checked its 2021 domain, 96 posts, self-review headlines, template team bios and a contact email shared with other blogs. (Published 2026-11-09, updated 2026-11-29)
 
 ## Real Estate
 
