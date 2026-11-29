@@ -1299,7 +1299,7 @@ function buildTerms() {
 
 // Google News sitemap: only articles from the last two days are eligible.
 // Sections that are not news (site reviews, press releases) stay in the regular sitemap but out of Google News.
-const NON_NEWS_SECTIONS = new Set(["reviews", "press-releases"]);
+const NON_NEWS_SECTIONS = new Set(["reviews", "press-releases", "sports"]);
 
 function buildNewsSitemap() {
   const cutoff = Date.now() - 2 * 24 * 60 * 60 * 1000;

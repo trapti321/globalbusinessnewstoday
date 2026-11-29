@@ -2,6 +2,7 @@
 const ARTICLES = [
   {
     id: "vikings-vs-giants-match-player-stats",
+    hidden: true,
     title: "Vikings vs Giants Match Player Stats: Reichard Kicks Minnesota Past New York, 16-13",
     excerpt: "Vikings vs Giants match player stats from the 16-13 Minnesota win on Dec 21, 2025: McCarthy, Jefferson, Reichard and the full box score.",
     category: "Sports",
@@ -173,6 +174,7 @@ const ARTICLES = [
   },
   {
     id: "eagles-vs-chiefs-match-player-stats",
+    hidden: true,
     title: "Eagles vs Chiefs Match Player Stats: Mukuba Pick Seals 20-17 Philadelphia Win at Arrowhead",
     excerpt: "Eagles vs Chiefs match player stats from Philadelphia's 20-17 win on Sept 14, 2025: Hurts, Barkley, Mahomes, Kelce and the full box score.",
     category: "Sports",
@@ -344,6 +346,7 @@ const ARTICLES = [
   },
   {
     id: "patriots-vs-bengals-match-player-stats",
+    hidden: true,
     title: "Patriots vs Bengals Match Player Stats: New England Rallies Past Cincinnati 26-20",
     excerpt: "Patriots vs Bengals match player stats from New England's 26-20 win on Nov 23, 2025: Maye, Henry, Borregales, two pick-sixes and the box score.",
     category: "Sports",
@@ -518,6 +521,7 @@ const ARTICLES = [
   },
   {
     id: "giants-vs-dodgers-match-player-stats",
+    hidden: true,
     title: "Giants vs Dodgers Match Player Stats: Pages' 10th-Inning HR Seals 5-1 Dodgers Win",
     excerpt: "Giants vs Dodgers match player stats from Sept. 27, 2026: Andy Pages' 3-run HR in the 10th gave LA a 5-1 win and its 100th victory. Full box score.",
     category: "Sports",
@@ -701,6 +705,7 @@ const ARTICLES = [
   },
   {
     id: "lakers-vs-orlando-magic-match-player-stats",
+    hidden: true,
     title: "Lakers vs Orlando Magic Match Player Stats: Kennard's Late 3 Wins It 105-104",
     excerpt: "Lakers vs Orlando Magic match player stats: Luka Doncic scored 33 and Luke Kennard hit the winning 3 in a 105-104 win on March 21, 2026. Full box score.",
     category: "Sports",
@@ -853,6 +858,7 @@ const ARTICLES = [
   },
   {
     id: "texans-vs-seahawks-match-player-stats",
+    hidden: true,
     title: "Texans vs Seahawks Match Player Stats: Seattle Wins 27-19 on Monday Night Football",
     excerpt: "Texans vs Seahawks match player stats: Smith-Njigba's 123 yards, Stroud's 23-of-49 night and the full box score from Seattle's 27-19 win.",
     category: "Sports",
@@ -1023,6 +1029,7 @@ const ARTICLES = [
   },
   {
     id: "lions-vs-bengals-match-player-stats",
+    hidden: true,
     title: "Lions vs Bengals Match Player Stats: Goff's 3 TDs Power Detroit Past Cincinnati 37-24",
     excerpt: "Lions vs Bengals match player stats: Goff went 19 of 23, Montgomery scored twice and Chase had 110 yards in Detroit's 37-24 win in Cincinnati.",
     category: "Sports",
@@ -1196,6 +1203,7 @@ const ARTICLES = [
   },
   {
     id: "yankees-vs-astros-match-player-stats",
+    hidden: true,
     title: "Yankees vs Astros Match Player Stats: Walker, Pena Homer as Houston Beats Cole 5-1",
     excerpt: "Yankees vs Astros match player stats from Houston's 5-1 win on Aug. 27, 2026: batting, pitching, line score and how the season series ended 3-3.",
     category: "Sports",
@@ -1355,6 +1363,7 @@ const ARTICLES = [
   },
   {
     id: "voozon-com-review",
+    hidden: true,
     title: "Voozon.com Review: What the Site Is, Who Runs It and Whether It Is Safe or Legit in 2026",
     excerpt: "Voozon.com is a multi-topic WordPress blog that sells guest posts and backlinks. Here is what we verified about its history, safety and legitimacy.",
     category: "Website Reviews",
@@ -2634,6 +2643,7 @@ const ARTICLES = [
   },
   {
     id: "sample-game-mechanics",
+    hidden: true,
     title: "Sample Game Mechanics: Real Examples From Tetris, Mario, Minecraft, Chess and Magic",
     excerpt: "Sample game mechanics explained with real examples, a table of common mechanics, the MDA framework, design docs and loot box rules.",
     category: "Tech & AI",
@@ -2732,6 +2742,7 @@ const ARTICLES = [
   },
   {
     id: "boldenone-equipoise",
+    hidden: true,
     title: "Boldenone (Equipoise): What the Veterinary Steroid Is, Its Legal Status and Health Risks",
     excerpt: "Boldenone (Equipoise) is an FDA-approved horse steroid, Schedule III in the US and banned by WADA. What the law says and the health risks of misuse.",
     category: "Health & Wellness",
@@ -2822,6 +2833,7 @@ const ARTICLES = [
   },
   {
     id: "etextworld-review",
+    hidden: true,
     title: "eTextWorld (etextworld.com) Review: What It Was, Who Ran It and Why It Was Seized",
     excerpt: "eTextWorld sold cheap textbook PDFs in 2019 and now shows a court-order seizure notice. What it was, who ran it, and free legal e-text alternatives.",
     category: "Website Reviews",
@@ -2912,6 +2924,7 @@ const ARTICLES = [
   },
   {
     id: "bills-vs-rams-match-player-stats",
+    hidden: true,
     title: "Bills vs Rams Match Player Stats: Allen, Nacua Lead Wild 37-34 Overtime Finish (2026)",
     excerpt: "Bills vs Rams match player stats from Buffalo's 37-34 OT win on Oct 12, 2026: Allen's 121 rush yards, Nacua's 17 catches, Stafford's 383 yards.",
     category: "Sports",
@@ -3072,6 +3085,7 @@ const ARTICLES = [
   },
   {
     id: "chiefs-vs-broncos-match-player-stats",
+    hidden: true,
     title: "Chiefs vs Broncos Match Player Stats: Denver Rallies Past Mahomes 28-24 (Nov 1, 2026)",
     excerpt: "Chiefs vs Broncos match player stats from Denver's 28-24 comeback on Nov 1, 2026: Mahomes' 321 yards, Nix's 2 TDs and the final goal-line stand.",
     category: "Sports",
@@ -3227,6 +3241,7 @@ const ARTICLES = [
   },
   {
     id: "rams-vs-seahawks-match-player-stats",
+    hidden: true,
     title: "Rams vs Seahawks Match Player Stats: Darnold, Smith-Njigba Win NFC Title Game 31-27",
     excerpt: "Rams vs Seahawks match player stats from Seattle's 31-27 NFC Championship win on Jan 25, 2026: Stafford's 374 yards, Darnold's 3 TDs, next meeting.",
     category: "Sports",
@@ -3385,6 +3400,7 @@ const ARTICLES = [
   },
   {
     id: "new-software-dh58goh9-7",
+    hidden: true,
     title: "New Software dh58goh9.7: Is It Real? What We Found Before You Download It",
     excerpt: "New software dh58goh9.7 has no known developer, store listing or official download. Here's what we checked and how to stay safe from fake installers.",
     category: "Tech & AI",
@@ -3469,6 +3485,7 @@ const ARTICLES = [
   },
   {
     id: "genboostermark-software",
+    hidden: true,
     title: "GenBoostermark Software: Is It Real, and How to Run It Safely? Our Check",
     excerpt: "GenBoostermark software has no official vendor or download. We checked GitHub, PyPI and app stores, and explain how to vet any file claiming to be it.",
     category: "Tech & AI",
@@ -3552,6 +3569,7 @@ const ARTICLES = [
   },
   {
     id: "connectivity-hssgamepad",
+    hidden: true,
     title: "Connectivity HSSGamepad: Is It a Real Brand? Plus Fixes for Controller Connection Problems",
     excerpt: "Connectivity HSSGamepad problems explained: we found no real HSSGamepad brand. Official Bluetooth, USB and dongle fixes from Microsoft, Sony and Nintendo.",
     category: "Tech & AI",
@@ -3852,6 +3870,7 @@ const ARTICLES = [
   },
   {
     id: "safetrode-com-review",
+    hidden: true,
     title: "Safetrode.com Review: What the Site Is, Who Runs It and Whether It Is Legit",
     excerpt: "Safetrode.com is a multi-topic WordPress blog, not a safety brand. We checked its domain records, archive history and sponsored links.",
     category: "Website Reviews",
@@ -3944,6 +3963,7 @@ const ARTICLES = [
   },
   {
     id: "babeltee-meaning",
+    hidden: true,
     title: "Babeltee Explained: Tea Trend, Tech Term or Website? What We Verified",
     excerpt: "Babeltee is not a brand or store we could verify. We checked babeltee.com, its domain record and reviews to explain what the term really means.",
     category: "Tech & AI",
@@ -4029,6 +4049,7 @@ const ARTICLES = [
   },
   {
     id: "camocrypt-com-review",
+    hidden: true,
     title: "Camocrypt.com Review: Who Runs This Crypto Blog and Is It Safe?",
     excerpt: "Camocrypt.com is a WordPress crypto and NFT blog registered in December 2025. We checked its posts, guest post policy, ownership and safety.",
     category: "Website Reviews",
@@ -4761,6 +4782,7 @@ const ARTICLES = [
   },
   {
     id: "jelly-bean-brains-content-creator",
+    hidden: true,
     title: "Jelly Bean Brains: Who the Jellybean Content Creator Is, and What Is Really Confirmed",
     excerpt: "Jelly Bean Brains is an Instagram and TikTok creator known for car-smashing videos. Her real name and age are not confirmed. Here is what we could verify.",
     category: "SMEs & Startups",
@@ -4946,6 +4968,7 @@ const ARTICLES = [
   },
   {
     id: "harouxinn-meaning",
+    hidden: true,
     title: "What Is Harouxinn? The Made-Up Keyword and the Casino Blog Behind Harouxinn.com",
     excerpt: "Harouxinn has no verified meaning or creator. We checked harouxinn.com: registered April 2026, it now runs mostly casino posts and contradicts itself.",
     category: "Tech & AI",
@@ -5020,6 +5043,7 @@ const ARTICLES = [
   },
   {
     id: "allysplay-com-review",
+    hidden: true,
     title: "Allysplay.com Review: What the Gaming Blog Really Is, Who Runs It and Is It Safe",
     excerpt: "Allysplay.com is a gaming blog, not a game platform or app. We checked its domain records and archive history, bylines, off-topic posts and safety.",
     category: "Website Reviews",
@@ -5099,6 +5123,7 @@ const ARTICLES = [
   },
   {
     id: "uploadwords-com-review",
+    hidden: true,
     title: "UploadWords.com USA Review: Free Word Counter, Guest Posts and Who Is Behind It",
     excerpt: "UploadWords.com is a free word counter and keyword tool, not file storage or a US company. We checked its owner clues, guest posts and November 2025 domain.",
     category: "Website Reviews",
@@ -5182,6 +5207,7 @@ const ARTICLES = [
   },
   {
     id: "quotebless-com-review",
+    hidden: true,
     title: "QuoteBless.com USA Review: From Free Blessings to Unlabelled Paid-Style Posts",
     excerpt: "QuoteBless.com began as a free blessings and quotes site. Since February 2026, most of its posts are unlabelled outside articles. Here is what we verified.",
     category: "Website Reviews",
@@ -5264,6 +5290,7 @@ const ARTICLES = [
   },
   {
     id: "fortmyerswa-com-review",
+    hidden: true,
     title: "FortMyersWA.com: Not a Fort Myers Utility or Travel Site, but a Parked Former Car Dealer Domain",
     excerpt: "FortMyersWA.com is not a Fort Myers utility or travel site. It was a used car dealer's website and is now a parked domain. Here is what we found.",
     category: "Website Reviews",
@@ -5345,6 +5372,7 @@ const ARTICLES = [
   },
   {
     id: "helioscheck-com-review",
+    hidden: true,
     title: "Helioscheck.com Review: A $40 Guest Post Blog, Not a Solar Checker",
     excerpt: "Helioscheck.com is a 42-post WordPress blog, not a solar tool. It sells $40 guest posts and shares a Gmail contact with a known blog network.",
     category: "Website Reviews",
@@ -5431,6 +5459,7 @@ const ARTICLES = [
   },
   {
     id: "incabizgrowth-com-review",
+    hidden: true,
     title: "IncaBizGrowth.com Review: A Rebranded 2017 Blog, Not a Business Growth Service",
     excerpt: "IncaBizGrowth.com is a rebranded 2017 blog with 110 posts, mostly old health content, not a growth service. A separate .site domain recruits paid reviewers.",
     category: "Website Reviews",
@@ -5511,6 +5540,7 @@ const ARTICLES = [
   },
   {
     id: "portar-leisa-meaning",
+    hidden: true,
     title: "Portar Leisa Meaning: Why This Search Term Has No Agreed Definition",
     excerpt: "Portar leisa has no established meaning. Portar means to carry, but leisa is not a real word, and ranking pages invent conflicting definitions. We checked.",
     category: "Tech & AI",
@@ -6086,6 +6116,7 @@ const ARTICLES = [
   },
   {
     id: "sfm-compile",
+    hidden: true,
     title: "SFM Compile Guide: How to Compile Models for Source Filmmaker With Studiomdl and Crowbar",
     excerpt: "How to compile models for Source Filmmaker: QC files, studiomdl, Crowbar, output folders and common errors, plus why to avoid fake \"SFMCompile\" downloads.",
     category: "Tech & AI",
@@ -6211,6 +6242,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "python-bug-54axhg5",
+    hidden: true,
     title: "Python Bug 54axhg5: Is It Real? What Python's Issue Tracker and CVE Records Show",
     excerpt: "\"Python bug 54axhg5\" is not in Python's issue tracker, the CVE database or PyPI. Where the term comes from and how to find real Python bugs.",
     category: "Tech & AI",
@@ -6293,6 +6325,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "best-tarta-de-brocoli-near-me",
+    hidden: true,
     title: "Best Tarta de Brócoli Near Me: Where to Find It and an Easy Recipe",
     excerpt: "Where to find tarta de brócoli near you, from Argentine and Uruguayan bakeries to an easy home recipe, plus what makes a good broccoli tart.",
     category: "Health & Wellness",
@@ -6391,6 +6424,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "best-vitel-tone-near-me",
+    hidden: true,
     title: "Best Vitel Toné Near Me: Where to Find It, Prices, Food Safety and a Recipe",
     excerpt: "Where to find vitel toné near you, why it is Argentina's Christmas dish, what it costs, how to keep it safe and an easy recipe.",
     category: "Health & Wellness",
@@ -6498,6 +6532,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "brasssmile-com-review",
+    hidden: true,
     title: "BrassSmile.com Review: A Dental Care Site or a Multi-Topic Blog? What We Verified",
     excerpt: "BrassSmile.com brands itself as dental care, but it is a 237-post blog on business, Diwali, gold and casinos. What we verified about the site.",
     category: "Website Reviews",
@@ -6592,6 +6627,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "snapjotz-com-review",
+    hidden: true,
     title: "SnapJotz.com Review: Is It a Notes App or a Blog? What We Found",
     excerpt: "SnapJotz.com is not a notes app. It is a 610-post blog with casino and loan content, conflicting self-descriptions and a network Gmail contact.",
     category: "Website Reviews",
@@ -6674,6 +6710,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "quikconsole-com-review",
+    hidden: true,
     title: "QuikConsole.com Review: Not a Console or Dev Tool, by Its Own Admission",
     excerpt: "QuikConsole.com is a 55-post blog, not a console or AI tool. Its own homepage says it has no app or login and earns from sponsored guest posts.",
     category: "Website Reviews",
@@ -6758,6 +6795,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "pressvibepulse-com-review",
+    hidden: true,
     title: "PressVibePulse.com Review: Site Down, and Not a Press Release Service",
     excerpt: "PressVibePulse.com is offline with a WordPress critical error. Archives show a multi-topic blog, not a press release wire. What to use instead.",
     category: "Website Reviews",
@@ -6828,6 +6866,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "adstotally-com-review",
+    hidden: true,
     title: "Adstotally.com Review: Is It an Ad Network or Just a Blog? What We Verified",
     excerpt: "Adstotally.com is a blog, not an ad network. We checked its 86 posts, conflicting founding dates, contact links to other blogs and domain history.",
     category: "Website Reviews",
@@ -6928,6 +6967,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "lightniteone-new-version-for-pc",
+    hidden: true,
     title: "LightNite One New Version for PC: What Lightniteone.com Claims vs the Real Game",
     excerpt: "Is there a LightNite One new version for PC? What Lightniteone.com claims, what the real LIGHT NITE game is, its Steam status and safe download advice.",
     category: "Tech & AI",
@@ -7017,6 +7057,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "what-is-a-yn",
+    hidden: true,
     title: "What Is a YN? YN Meaning in Slang, TikTok, Fan Fiction and Texts",
     excerpt: "What is a YN? The slang meaning on TikTok, why many find it offensive, what Y/N means in fan fiction and y/n in texts, with examples.",
     category: "Tech & AI",
@@ -7104,6 +7145,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "bta-meaning",
+    hidden: true,
     title: "BTA Meaning: What BTA Stands For in Texting and in Business",
     excerpt: "BTA means \"but then again\" in texts and chats, and \"bilateral trade agreement\" in business news. Examples, how to reply and similar abbreviations.",
     category: "Tech & AI",
@@ -8212,6 +8254,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "navy-quicklinks-mynavy-portal",
+    hidden: true,
     title: "Navy QuickLinks Explained: How to Find MyNavy Portal Quick Links Safely",
     excerpt: "Navy Quick Links is the directory of Sailor tools inside MyNavy Portal at mn3p.navy.mil. How to access it with CAC, fix errors and avoid lookalike sites.",
     category: "World Business",
@@ -8303,6 +8346,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "viprow-us-com",
+    hidden: true,
     title: "Viprow.us.com: What the Site Is, Streaming Risks and Legal Ways to Watch Sports",
     excerpt: "Viprow.us.com now shows sports news, not streams. What it is, why free VIPRow-style streams carry malware and legal risks, and legal ways to watch.",
     category: "Tech & AI",
@@ -8387,6 +8431,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "ext-asp-intitle-cart",
+    hidden: true,
     title: "What Does \"ext:asp intitle:cart\" Mean? Google Dorks and Securing Online Stores",
     excerpt: "\"ext:asp intitle:cart\" finds classic ASP shopping cart pages. What these Google operators do, why old carts are risky and how to protect your store.",
     category: "Tech & AI",
@@ -8456,6 +8501,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "domikyo-com-review",
+    hidden: true,
     title: "Domikyo.com Review: Old Posts, a Recycled Omicron Story and Guest Post Banners",
     excerpt: "What is domikyo.com? We checked its 2020 domain, 142 mostly 2021-22 posts, a recycled Omicron story, casino content and shared network contact email.",
     category: "Website Reviews",
@@ -8539,6 +8585,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "spiritualhubz-com-review",
+    hidden: true,
     title: "Spiritualhubz.com USA Review: Angel Numbers, Omens and Why \"USA\" Is in the Title",
     excerpt: "Is spiritualhubz.com a US site? We checked the 2025 spiritual blog, its single byline, ear-ringing health claims and recent shift to commercial posts.",
     category: "Website Reviews",
@@ -8619,6 +8666,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "startup-booted-fundraising-strategy",
+    hidden: true,
     title: "Startup Booted Fundraising Strategy Explained, Plus What We Found on StartupBooted.com",
     excerpt: "What is the Startup Booted fundraising strategy? We explain its 5 bootstrapping steps and check startupbooted.com's authors, $2k service and paid links.",
     category: "SMEs & Startups",
@@ -8714,6 +8762,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "tozymagazine-com-review",
+    hidden: true,
     title: "Tozymagazine.com USA Review: From Birthday Wishes to Paid-Style Business Posts",
     excerpt: "Is tozymagazine.com a US magazine? No. We checked its 2024 domain, 356 posts, \"usa\" page, bylines and unlabelled business links. Here is what it is.",
     category: "Website Reviews",
@@ -8799,6 +8848,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "magazinepanda-com-review",
+    hidden: true,
     title: "MagazinePanda.com Review: A Blog That Mostly Writes About Itself",
     excerpt: "What is magazinepanda.com? We checked its 2021 domain, 91 posts, self-review headlines, template team bios and shared contact email with other blogs.",
     category: "Website Reviews",
@@ -8880,6 +8930,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "milomagazine-co-uk-review",
+    hidden: true,
     title: "MiloMagazine.co.uk Review: 979 Posts in 13 Months and Guest Posts for $75",
     excerpt: "Is milomagazine.co.uk a real magazine? We checked its 2025 UK domain, one-byline output, $75 guest post listing and an FDA-flagged supplement post.",
     category: "Website Reviews",
@@ -9491,6 +9542,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "iykyk-meaning",
+    hidden: true,
     title: "IYKYK Meaning: What \"If You Know, You Know\" Means and How to Use It",
     excerpt: "IYKYK means \"if you know, you know.\" Here is where the slang came from, how to use iykyk in texts and on TikTok, how to reply, and when to avoid it.",
     category: "Tech & AI",
@@ -9573,6 +9625,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "what-does-wtv-mean",
+    hidden: true,
     title: "What Does WTV Mean? The Text Slang Explained, With Examples",
     excerpt: "WTV means \"whatever\" in texts. See the three ways people use it, when it sounds friendly or rude, how to reply, and other meanings of WTV.",
     category: "Tech & AI",
@@ -9652,6 +9705,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "temporary-identity-certificate",
+    hidden: true,
     title: "Temporary Identity Certificate (TIC): How to Get One in South Africa and India",
     excerpt: "What a temporary identity certificate is, how to get a TIC from Home Affairs in South Africa (R70) and how India's ESIC TIC became the e-Pehchan card.",
     category: "World Business",
@@ -9750,6 +9804,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "fundfireinsight-com-review",
+    hidden: true,
     title: "FundFireInsight.com Review: Who Runs It and Can You Trust Its Finance Content?",
     excerpt: "What is fundfireinsight.com? We checked its 2023 domain, 2026 relaunch, Adoosylinks byline and sponsored-post offer. Here is what the site really is.",
     category: "Website Reviews",
@@ -9920,6 +9975,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "mygreenbucks-net-kenneth-jones",
+    hidden: true,
     title: "MyGreenBucks.net Jones Review: Who Is Kenneth Jones, and Is MyGreenBucks Real?",
     excerpt: "Kenneth Jones of MyGreenBucks.net is a byline, not a verified fintech founder. We checked 1,502 posts, the earnings claims and the latest news.",
     category: "Website Reviews",
@@ -10055,6 +10111,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "webitbgroup-com",
+    hidden: true,
     title: "Webitbgroup.com: Why the Site Is Offline and What Web ITB Group Was",
     excerpt: "Webitbgroup.com is offline as of Nov 8, 2026. We traced it from a 2011 Indian SEO agency to a guest-post site and checked what its DNS failure means.",
     category: "Website Reviews",
@@ -10130,6 +10187,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "yonosamachar-com-review",
+    hidden: true,
     title: "Yonosamachar.com Review: What Yono Samachar Is and Why It Isn't SBI YONO",
     excerpt: "Is yonosamachar com linked to SBI YONO or Yono games? No. We checked its 2023 domain, 86 posts, loan and betting content and missing policy pages.",
     category: "Website Reviews",
@@ -10214,6 +10272,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "dreammeaniing-com-review",
+    hidden: true,
     title: "Dreammeaniing.com Review: The Dream Meaning Site Behind the Double-I Spelling",
     excerpt: "What is dreammeaniing com? We checked the 2025 dream site, how it differs from dreammeaning.com, its authors and its shift to unrelated commercial posts.",
     category: "Website Reviews",
@@ -10297,6 +10356,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "cnlawblog-review",
+    hidden: true,
     title: "CNLawBlog Review: Is Cnlawblog.com a Real Law Blog or a Guest Post Site?",
     excerpt: "Is cnlawblog a real law blog? We checked cnlawblog.com's empty law sections, dofollow guest post offer, authors, history and its China Law Blog confusion.",
     category: "Website Reviews",
@@ -10369,6 +10429,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "puzutask-com-review",
+    hidden: true,
     title: "Puzutask.com Review: It Is Not a Task or Earning Platform. Here Is What It Is",
     excerpt: "Can you earn money on puzutask.com? No. We checked the site: a 2021 WordPress blog with casino posts, disabled sign-ups and no tasks or payouts.",
     category: "Website Reviews",
@@ -10459,6 +10520,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "texans-vs-pittsburgh-steelers-match-player-stats",
+    hidden: true,
     title: "Texans vs Pittsburgh Steelers Match Player Stats: Full Box Score From Houston's 30-6 Wild Card Win",
     excerpt: "Texans vs Steelers match player stats from the 30-6 AFC Wild Card on Jan 12, 2026: Stroud, Rodgers, Kirk, Marks, sacks, scoring plays and team totals.",
     category: "Sports",
@@ -10589,6 +10651,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "celtics-vs-cleveland-cavaliers-match-player-stats",
+    hidden: true,
     title: "Celtics vs Cleveland Cavaliers Match Player Stats: Box Score From Boston's 109-98 Win",
     excerpt: "Celtics vs Cavaliers match player stats from Boston's 109-98 win on March 8, 2026: Mitchell 30, Mobley 24, Brown 23, Tatum 20, plus every recent result.",
     category: "Sports",
@@ -10691,6 +10754,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "detroit-pistons-vs-orlando-magic-match-player-stats",
+    hidden: true,
     title: "Detroit Pistons vs Orlando Magic Match Player Stats: Game 7 Box Score and Full Series",
     excerpt: "Pistons vs Magic match player stats from Detroit's 116-94 Game 7 win on May 3, 2026: Banchero 38, Cunningham 32 and 12 assists, Harris 30, all 7 results.",
     category: "Sports",
@@ -10798,6 +10862,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "washington-nationals-vs-chicago-cubs-match-player-stats",
+    hidden: true,
     title: "Washington Nationals vs Chicago Cubs Match Player Stats: Cavalli's One-Hitter in a 7-0 Win",
     excerpt: "Nationals vs Cubs match player stats from Washington's 7-0 win on Aug 13, 2026: Cavalli's 8 one-hit innings, Ortiz's 3-run homer and the 2026 series.",
     category: "Sports",
@@ -10892,6 +10957,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "sparkpressfusion-com-review",
+    hidden: true,
     title: "SparkPressFusion.com Review: What Sparkpressfusion Com Is and Why Every Guest Post Is Paid",
     excerpt: "What is sparkpressfusion com? We checked its 2023 domain record, two bylines, 77 posts and paid-only guest post policy. Here is what the site really is.",
     category: "Website Reviews",
@@ -10983,6 +11049,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "journalword-com-review",
+    hidden: true,
     title: "JournalWord.com Review: Is Journalword Com a Journaling App or an SEO Blog?",
     excerpt: "Is journalword com a journaling tool? No. We checked its 2010-2023 domain history, bylines, 115 posts and its bulk link pages. Here is what it really is.",
     category: "Website Reviews",
@@ -11666,6 +11733,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "celebrities-eating-disorders",
+    hidden: true,
     title: "Celebrities and Eating Disorders: What Famous Disclosures Reveal About a $64.7 Billion Problem",
     excerpt: "From Karen Carpenter to Taylor Swift, celebrity eating disorder disclosures shape awareness. Here is what the research, courts and a $64.7B cost study show.",
     category: "World Business",
@@ -11860,6 +11928,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "raonelide-com-review",
+    hidden: true,
     title: "RaoneLide.com Review: Celebrity Bios, Smart Ring Posts and $23 Guest Posts. What We Found",
     excerpt: "We checked RaoneLide.com's domain record, its 57 posts and a $23 guest post listing. Here is what the site is and whether you can trust or pitch it.",
     category: "Website Reviews",
@@ -11935,6 +12004,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "themodeleats-com-review",
+    hidden: true,
     title: "TheModelEats.com Review: Is It Legit? What the Site Is and Who Runs It",
     excerpt: "Is TheModelEats.com legit? We checked its domain history, single byline, guest post links and publishing activity. Here is what the site is today.",
     category: "Website Reviews",
@@ -12031,6 +12101,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "newsgiga-com-review",
+    hidden: true,
     title: "NewsGiga.com Review: Gambling Links, a Gmail Inbox and No Named Editors. What We Found",
     excerpt: "We checked NewsGiga.com's domain record, contact pages and outbound links. Here is what we verified before you trust the site or pitch it a guest post.",
     category: "Website Reviews",
@@ -12189,6 +12260,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "snapchat-planets-order-meaning",
+    hidden: true,
     title: "Snapchat Planets Order and Meaning: Full Snapchat Planets List for 2026",
     excerpt: "The Snapchat planets order from Mercury (1st) to Neptune (8th), what each planet means on a friend's Best Friends (BSF) list, and how to turn it on.",
     category: "Tech & AI",
@@ -12292,6 +12364,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "social-media-ranking-aelftech-com",
+    hidden: true,
     title: "Social Media Ranking AelfTech.com: Social Media Marketing Services, SEO Claims and What We Verified",
     excerpt: "What \"social media ranking aelftech com\" really means, what AelfTech.com's social media marketing and SEO services claim, and what we could verify.",
     category: "Website Reviews",
@@ -12403,6 +12476,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "uploadblog-com-review-online-posting",
+    hidden: true,
     title: "UploadBlog.com Review: How Online Posting Works, Dofollow Link Rules and What We Verified",
     excerpt: "UploadBlog.com is a guest-post blog offering one do-follow link per article. We checked its 195 posts, submission rules, link labelling and domain history.",
     category: "Website Reviews",
