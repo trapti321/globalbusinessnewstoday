@@ -154,6 +154,7 @@ function validate(articles) {
     if (a.categorySlug && !categoryFor(a.categorySlug)) errors.push(`${where}: unknown categorySlug "${a.categorySlug}"`);
     if (a.publishedAt && isNaN(Date.parse(a.publishedAt))) errors.push(`${where}: invalid publishedAt`);
     if (a.updatedAt && isNaN(Date.parse(a.updatedAt))) errors.push(`${where}: invalid updatedAt`);
+    if (a.seoTitle && a.seoTitle.length > 60) errors.push(`${where}: seoTitle is ${a.seoTitle.length} characters (max 60, it is the search result title)`);
     if (a.excerpt && a.excerpt.length > 160) errors.push(`${where}: excerpt is ${a.excerpt.length} characters (max 160, it is used as the meta description)`);
     if (a.imageAlt && a.imageAlt.trim() === a.title) errors.push(`${where}: imageAlt must describe the image, not repeat the headline`);
     if (a.image && !isUnsplash(a.image) && !(a.imageWidth >= MIN_IMAGE_WIDTH)) {
@@ -827,8 +828,9 @@ ${a.content.replace(/^\n+|\s+$/g, "")}
     </article>`;
 
   return render({
-    // Long headlines already exceed what search results display, so only short ones carry the site name.
-    title: `${a.title} | ${SITE.name}`.length <= 70 ? `${a.title} | ${SITE.name}` : a.title,
+    // seoTitle is a shorter, keyword-first title for search results; the on-page H1 keeps the full headline.
+    // Long titles already exceed what search results display, so only short ones carry the site name.
+    title: ((t) => `${t} | ${SITE.name}`.length <= 70 ? `${t} | ${SITE.name}` : t)(a.seoTitle || a.title),
     description: a.excerpt,
     canonical: url,
     robots: a.hidden ? ROBOTS_NOINDEX : ROBOTS_INDEX,
@@ -844,7 +846,8 @@ ${a.content.replace(/^\n+|\s+$/g, "")}
     schema: [
       {
         "@context": "https://schema.org",
-        "@type": "NewsArticle",
+        // Reviews, sports stats, press releases and evergreen guides are not time-sensitive news.
+        "@type": NON_NEWS_SECTIONS.has(a.categorySlug) || a.evergreen ? "Article" : "NewsArticle",
         "@id": `${url}#article`,
         url,
         mainEntityOfPage: { "@type": "WebPage", "@id": url },
