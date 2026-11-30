@@ -29,7 +29,7 @@ for a in spec:
     imageAlt: {j(a['alt'])},
     isTrending: {'true' if a.get('trending') else 'false'},
     categoryInUrl: true,
-    views: 0,
+''' + ('    evergreen: true,\n' if a.get('evergreen') else '') + f'''    views: 0,
     tags: {j(a['tags'])},
     content: `
 {content}

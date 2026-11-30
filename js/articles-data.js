@@ -1,6 +1,269 @@
 // Sample Business News Data for Global Business News Today
 const ARTICLES = [
   {
+    id: "landscape-designer-mercer-island",
+    title: "Landscape Designer on Mercer Island: Tree Permits, Shoreline Rules and What to Ask Before You Hire",
+    excerpt: "Hiring a landscape designer on Mercer Island? The city's tree permit rules, winter slope ban, shoreline permits and the licenses to check first.",
+    category: "Commercial Property",
+    categorySlug: "property",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-11-30T06:30:00Z",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Gravel garden path lined with clipped hedges and flowering pink camellia shrubs leading to a small gazebo",
+    isTrending: false,
+    categoryInUrl: true,
+    evergreen: true,
+    views: 0,
+    tags: ["Mercer Island", "Landscape Design", "Tree Permits", "Home Improvement", "Washington"],
+    content: `
+      <p class="lead">Hiring a landscape designer on Mercer Island is not quite like hiring one anywhere else. The island's tree code protects many mature trees, its steep slopes carry seasonal cutting limits, and waterfront lots fall under state shoreline rules. A good designer works within those rules from the first sketch. This guide explains what the rules are, which credentials to check and what to ask before you sign, using the City of Mercer Island's own guidance.</p>
+
+      <blockquote>
+        <p><strong>Landscape designer on Mercer Island: the short version</strong></p>
+        <ul>
+          <li><strong>Trees:</strong> cutting any tree 10 inches or more in diameter, measured 4.5 feet above the ground, needs a city tree permit.</li>
+          <li><strong>Pruning:</strong> no permit is needed if you remove no more than 25% of a tree's leaf area. Topping is not allowed.</li>
+          <li><strong>Slopes:</strong> tree cutting in geologic hazard or protected slope areas is banned from October 1 to April 1 without explicit permission.</li>
+          <li><strong>Waterfront:</strong> work within 200 feet of the shoreline needs a shoreline permit or exemption.</li>
+          <li><strong>Credentials:</strong> only state-licensed professionals may call themselves landscape architects. Contractors who build patios, walls or drainage must be registered with Washington L&amp;I.</li>
+        </ul>
+      </blockquote>
+
+      <h2>Landscape Designer, Landscape Architect or Contractor?</h2>
+      <p>The three titles are often used interchangeably, but they are not the same:</p>
+      <ul>
+        <li><strong>Landscape designers</strong> plan planting, layout and outdoor spaces. Washington does not license the title, so experience and portfolio are your main guides.</li>
+        <li><strong>Landscape architects</strong> are licensed by the <a href="https://dol.wa.gov/professional-licenses/landscape-architects" target="_blank" rel="noopener">Washington State Department of Licensing</a>. Consider one for larger projects involving grading, drainage, retaining structures or permit drawings.</li>
+        <li><strong>Landscape contractors</strong> build the plan. Contractors doing construction work such as patios, walls, drainage or irrigation should be registered with the Department of Labor and Industries. You can check any registration, bond and insurance with L&amp;I's free <a href="https://secure.lni.wa.gov/verify/" target="_blank" rel="noopener">Verify a Contractor</a> tool.</li>
+      </ul>
+      <p>Many Mercer Island projects use a designer or landscape architect for the plan and a separate registered contractor for the build. Some firms do both.</p>
+
+      <h2>Mercer Island Tree Rules Every Designer Should Know</h2>
+      <p>Mercer Island's tree code (Mercer Island City Code chapter 19.10) shapes most landscape projects on the island. The city's <a href="https://www.mercerisland.gov/sites/default/files/fileattachments/community_planning_amp_development/page/1811/treefaqs.pdf" target="_blank" rel="noopener">tree FAQ</a> sets out the main points:</p>
+      <ul>
+        <li><strong>Large trees need a permit.</strong> Outside of construction, a simple tree permit is required to cut any tree 10 inches or more in diameter at 4.5 feet above ground, any "exceptional" tree, or any tree in a critical area.</li>
+        <li><strong>Small trees usually do not.</strong> Trees under 10 inches can be cut without a permit, unless they are exceptional or in a critical area such as a steep slope, watercourse, wetland or protected easement.</li>
+        <li><strong>"Exceptional" trees are protected at smaller sizes.</strong> Native madronas, Pacific dogwoods and Garry oaks qualify at just 6 inches in diameter, and Western red cedars and Douglas firs at 30 inches. Any tree over 36 inches is exceptional.</li>
+        <li><strong>Removed trees must be replaced.</strong> The ratio rises with size: two replacement trees for a tree of 10 to 24 inches, three for 24 to 36 inches, and six for anything larger or exceptional. Replacements should mainly be Pacific Northwest natives and must be kept healthy for five years.</li>
+        <li><strong>Construction projects must keep trees.</strong> A development must retain at least 30% of the large trees on site.</li>
+        <li><strong>Emergencies are the exception.</strong> A tree posing immediate danger can be cut first, but a permit must be applied for within 14 days.</li>
+      </ul>
+      <p>A designer who knows these rules will plan around your best trees, rather than drawing a layout that later needs costly permits or replacement planting. The handout is dated August 2021 and is not a substitute for the code itself, so confirm current requirements with the city's planning team.</p>
+
+      <h2>Slopes and the Winter Cutting Ban</h2>
+      <p>Much of Mercer Island is sloped. In geologic hazard areas and protected slope areas, tree cutting is prohibited between October 1 and April 1, unless a permit explicitly allows it or there is an emergency. If your garden project involves clearing on a slope, schedule the work for spring and summer, and expect the city to ask for geotechnical or erosion-control information.</p>
+
+      <h2>Waterfront Lots and Shoreline Permits</h2>
+      <p>Lake Washington frontage adds another layer. Under the city's <a href="https://mercerisland.gov/node/30869" target="_blank" rel="noopener">shoreline management program</a>, work within shoreline jurisdiction, generally 200 feet from the shoreline, needs either a shoreline substantial development permit or a shoreline exemption. An exemption from the permit does not exempt the work from the shoreline rules themselves. Tree removal or pruning in that zone must also meet the city's critical areas rules. Ask any designer you interview how many shoreline projects they have taken through the city.</p>
+
+      <h2>Questions to Ask Before You Hire</h2>
+      <ol>
+        <li>Can you show Mercer Island or Eastside projects similar to mine, with references?</li>
+        <li>Who prepares the permit drawings, and who submits the tree or shoreline permit?</li>
+        <li>Do you work with an ISA Certified Arborist for tree assessments?</li>
+        <li>Which trees on my lot are "large" or "exceptional" under the city code?</li>
+        <li>Is the contractor who will build the design registered with L&amp;I? What is the registration number?</li>
+        <li>What is included in the design fee, how many revisions, and is the fee credited if your firm also builds it?</li>
+        <li>How will drainage and erosion be handled, especially on a slope?</li>
+      </ol>
+
+      <h2>Hiring an Arborist</h2>
+      <p>For tree work, the city recommends a qualified arborist. Under Mercer Island code, a qualified arborist holds the International Society of Arboriculture's Tree Risk Assessment Qualification plus a credential such as ISA Certified Arborist, ISA Board Certified Master Arborist or American Society of Consulting Arborists registered consulting arborist. You can search for credentialed arborists on the <a href="https://www.isa-arbor.com/" target="_blank" rel="noopener">ISA website</a>.</p>
+
+      <h2>Landscape Designer Mercer Island: FAQs</h2>
+      <h3>Do I need a permit to landscape my Mercer Island yard?</h3>
+      <p>Planting alone generally does not need a tree permit, but cutting any tree 10 inches or more in diameter, any exceptional tree or any tree in a critical area does. Work near the shoreline, grading and structures may need other permits.</p>
+      <h3>Does a landscape designer need a license in Washington?</h3>
+      <p>Not for the title "landscape designer". Landscape architects are licensed by the Department of Licensing, and contractors who build the work should be registered with L&amp;I.</p>
+      <h3>Can I remove a tree in winter on Mercer Island?</h3>
+      <p>Not in geologic hazard or protected slope areas between October 1 and April 1, unless a permit explicitly allows it or there is an emergency.</p>
+      <h3>How many trees do I have to replant?</h3>
+      <p>It depends on the size of the tree removed: from one to six replacement trees under the city's ratio table.</p>
+      <h3>Who do I contact at the city?</h3>
+      <p>Mercer Island's planning team handles tree permits and questions through <a href="https://www.mercerisland.gov/trees" target="_blank" rel="noopener">mercerisland.gov/trees</a>.</p>
+
+      <p><em>Rules were checked on November 30, 2026, against the City of Mercer Island's tree FAQ and shoreline pages and Washington State licensing pages. This guide is general information, not legal advice. Confirm requirements for your property with the city before starting work. GBNT does not recommend or receive payment from any landscape firm.</em></p>
+    `
+  },
+  {
+    id: "invisalign-braces-alexandria-va",
+    title: "Invisalign Braces in Alexandria, VA: How to Check Providers, Compare Costs and Use Insurance",
+    excerpt: "Getting Invisalign in Alexandria, VA? How to check a dentist's Virginia license, orthodontist vs dentist, what a quote should include and insurance.",
+    category: "Health",
+    categorySlug: "health",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-11-30T06:35:00Z",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Close-up of a person fitting a clear plastic aligner over their upper teeth",
+    isTrending: false,
+    categoryInUrl: true,
+    evergreen: true,
+    views: 0,
+    tags: ["Invisalign", "Alexandria VA", "Orthodontics", "Dental Care", "Virginia"],
+    content: `
+      <p class="lead">If you are looking for Invisalign braces in Alexandria, Virginia, you will find many dental and orthodontic practices offering them. Choosing well comes down to a few checks: who is treating you, whether their license is in good standing, what the full price includes and whether your insurance helps. This guide explains how to check each one, using official Virginia and professional sources. It does not recommend any particular practice.</p>
+
+      <blockquote>
+        <p><strong>Invisalign in Alexandria, VA: the short version</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> Invisalign is a brand of clear, removable aligners made by Align Technology, prescribed by a dentist or orthodontist.</li>
+          <li><strong>Who provides it:</strong> both general dentists and orthodontists. Orthodontists complete extra specialty training after dental school.</li>
+          <li><strong>Check the license:</strong> Virginia's free <a href="https://dhp.virginiainteractive.org/Lookup/Index" target="_blank" rel="noopener">DHP License Lookup</a> shows a dentist's license number, status and expiry date.</li>
+          <li><strong>Cost:</strong> set by each provider. Invisalign's own example patient had a $7,000 doctor's fee before insurance.</li>
+          <li><strong>Ask for:</strong> a written quote listing every visit, refinements, retainers and what happens if treatment runs long.</li>
+        </ul>
+      </blockquote>
+
+      <h2>Are Invisalign "Braces" Really Braces?</h2>
+      <p>Not in the traditional sense. Invisalign uses a series of clear plastic aligners, each worn for a period of time before moving to the next, to shift teeth gradually. Unlike metal braces, they come out for eating and cleaning, which also means they only work if you wear them as prescribed. Many people search for "Invisalign braces" because the treatment does a similar job. Whether aligners suit your bite is a clinical decision that needs an in-person exam.</p>
+
+      <h2>Orthodontist or General Dentist?</h2>
+      <p>In Alexandria, as elsewhere, Invisalign is offered by both general dentists and orthodontists. An orthodontist is a dentist who has completed an additional specialty residency in orthodontics after dental school. For straightforward crowding or spacing, many general dentists treat with aligners. For complex bites, jaw problems or children still growing, a specialist opinion is often worth getting.</p>
+      <p>Two professional tools help you find specialists:</p>
+      <ul>
+        <li>The American Association of Orthodontists' <a href="https://aaoinfo.org/locator/" target="_blank" rel="noopener">Find an Orthodontist</a> locator lists its member orthodontists.</li>
+        <li>The <a href="https://americanboardortho.com/" target="_blank" rel="noopener">American Board of Orthodontics</a> lets you check whether an orthodontist is board certified, a voluntary extra credential.</li>
+      </ul>
+
+      <h2>How to Check a Provider's License in Virginia</h2>
+      <p>Dentists in Virginia are licensed by the Board of Dentistry, part of the <a href="https://www.dhp.virginia.gov/Boards/Dentistry/" target="_blank" rel="noopener">Virginia Department of Health Professions</a>. Its free <a href="https://dhp.virginiainteractive.org/Lookup/Index" target="_blank" rel="noopener">License Lookup</a> is updated in real time and shows a practitioner's license number, initial date, expiration date and status. Search by the dentist's name before your first appointment. The board also publishes disciplinary notices through its <a href="https://www.dhp.virginia.gov/PublicResources/ConsumerInformation/" target="_blank" rel="noopener">public resources</a> pages.</p>
+      <p>Be wary of any message claiming to come from a Health Professions investigator that asks for payment. The board has warned that scammers impersonate its staff.</p>
+
+      <h2>What Does Invisalign Cost in Alexandria?</h2>
+      <p>There is no fixed price. Each provider sets its own fee, which depends on how complex your case is, how long treatment lasts and what is included. Invisalign's <a href="https://www.invisalign.com/invisalign-cost" target="_blank" rel="noopener">cost page</a> gives patient examples rather than a list price. In one, a teenager with an overbite and crowding had a $7,000 doctor's fee, of which insurance covered $5,600, leaving $1,400 paid over 24 months. Costs in Northern Virginia can run higher than in other parts of the state, so collect at least two written quotes.</p>
+      <p>When comparing quotes, check whether each includes:</p>
+      <ul>
+        <li>The initial exam, scans and X-rays</li>
+        <li>All aligners, plus any "refinement" aligners if teeth do not track as planned</li>
+        <li>Attachments (small tooth-colored bumps) and any tooth reshaping</li>
+        <li>Retainers after treatment, and how many sets</li>
+        <li>Progress visits, and fees if treatment runs longer than expected</li>
+      </ul>
+
+      <h2>Insurance, HSAs and Payment Plans</h2>
+      <p>Some dental plans include an orthodontic benefit, often with a lifetime maximum and sometimes only for children. Ask the practice to request a pre-treatment estimate from your insurer. Orthodontic treatment for a medical or dental condition can also generally be paid from a health savings account or flexible spending account, as dental treatment is listed among eligible expenses in <a href="https://www.irs.gov/publications/p502" target="_blank" rel="noopener">IRS Publication 502</a>. Check the details with your plan administrator. If you use a practice's payment plan or a third-party lender, read the interest rate and late-fee terms before signing.</p>
+
+      <h2>Questions to Ask at Your Consultation</h2>
+      <ol>
+        <li>Are you a general dentist or an orthodontist, and how many aligner cases have you completed?</li>
+        <li>Am I a good candidate for aligners, or would traditional braces work better for my bite?</li>
+        <li>How long will treatment take, and how many hours a day must I wear the aligners?</li>
+        <li>What does the quote include, and what costs extra?</li>
+        <li>What happens if my teeth do not move as planned?</li>
+        <li>What retainer plan do you recommend after treatment, and what does it cost?</li>
+      </ol>
+
+      <h2>Invisalign Braces Alexandria VA: FAQs</h2>
+      <h3>How much is Invisalign in Alexandria, VA?</h3>
+      <p>Prices vary by provider and case. Get written quotes, and compare what each one includes rather than the headline price.</p>
+      <h3>Is it better to see an orthodontist for Invisalign?</h3>
+      <p>For simple cases a general dentist may be suitable. For complex bites or growing children, an orthodontist has additional specialty training.</p>
+      <h3>How do I know if an Alexandria dentist is licensed?</h3>
+      <p>Search their name on the Virginia Department of Health Professions License Lookup, which shows license status and expiry.</p>
+      <h3>Does insurance cover Invisalign?</h3>
+      <p>Sometimes. Many plans with orthodontic benefits treat clear aligners like braces, up to a lifetime maximum. Ask for a pre-treatment estimate.</p>
+
+      <p><em>Checked on November 30, 2026, against the Virginia Department of Health Professions, the American Association of Orthodontists, the American Board of Orthodontics and Invisalign's cost page. This guide is general information, not medical or dental advice. GBNT does not recommend or receive payment from any dental practice.</em></p>
+    `
+  },
+  {
+    id: "the-ruins-watertown-sd-flats-on-kemp",
+    title: "The Ruins Watertown SD: Unfinished Apartments Sold for $6.1M and Renamed Flats on Kemp",
+    excerpt: "The Ruins in Watertown, SD sold for $6.1M to Archer Land Co. after Jesse Craig's $11.3M buy-back collapsed. Now the Flats on Kemp, with city debts paid.",
+    category: "Commercial Property",
+    categorySlug: "property",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-11-30T06:45:00Z",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Construction cranes above partly built apartment towers wrapped in green safety netting under a blue sky",
+    isTrending: false,
+    categoryInUrl: true,
+    views: 0,
+    tags: ["Watertown SD", "The Ruins", "Flats on Kemp", "Bankruptcy", "Commercial Real Estate"],
+    content: `
+      <p class="lead">The Ruins, the unfinished four-story apartment building at 315 E. Kemp Avenue in downtown Watertown, South Dakota, has a new owner and a new name. After a bankruptcy that left more than a dozen contractors unpaid, the 63-unit building was sold for $6.1 million to Archer Land Co. LLC of Lake Norden and renamed the Flats on Kemp. The sale went through only after original developer Jesse Craig failed to close an $11.265 million deal to buy it back and forfeited a deposit of more than $1.1 million.</p>
+
+      <blockquote>
+        <p><strong>The Ruins, Watertown SD: key facts</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> a 63-unit, four-story apartment building at 315 E. Kemp Ave., on the site of the former Palace Apartments, left unfinished by its Fargo developer.</li>
+          <li><strong>Bankruptcy:</strong> The Ruins LLC filed for Chapter 11 on January 6, 2025. The case was converted to Chapter 7 liquidation on December 31, 2025.</li>
+          <li><strong>Failed buy-back:</strong> Jesse Craig's Build LLC won a court sale at $11.265 million in June 2026 but did not close by the August 14 deadline. Its $1,126,500 deposit was forfeited.</li>
+          <li><strong>New owner:</strong> Archer Land Co. LLC of Lake Norden, the backup bidder, for $6.1 million, under a court order signed August 17, 2026.</li>
+          <li><strong>New name:</strong> the Flats on Kemp.</li>
+          <li><strong>City debts:</strong> all past-due property taxes and a sidewalk special assessment, with interest, have been paid, the city manager said on October 19, 2026.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is The Ruins in Watertown?</h2>
+      <p>The Ruins is a downtown apartment project on Kemp Avenue, next to the Watertown Area Community Foundation plaza. Developer Jesse Craig of Fargo began building the 63-unit, four-story complex on the site of the former Palace Apartments, but construction was never completed.</p>
+      <p>Between early 2023 and early 2024, more than a dozen contractors filed mechanic's liens against the property for unpaid work, according to bankruptcy filings reported by <a href="https://northernplainsnews.substack.com/p/watertown-developer-buys-back-the" target="_blank" rel="noopener">Northern Plains News</a>. The largest included B&amp;W Construction LLC ($575,722.27), Perfekt Inc. ($286,700), D &amp; M Industries Inc. ($258,473.27) and Watertight Inc. ($247,176.70). Property taxes also went unpaid: $32,578.44 for 2023, $57,060.60 for 2024 and $67,996.25 for 2025, plus $37,454.90 in City of Watertown assessments.</p>
+
+      <h2>How The Ruins Ended Up in Bankruptcy</h2>
+      <p>The Ruins LLC filed for Chapter 11 reorganization on January 6, 2025. Its main lender, Red River State Bank, held two 2022 mortgages with principal of $7.74 million and $2.75 million. A second lender, Watertown Development Co., held two 2021 mortgages of $2.275 million each, later placed behind the bank's claims.</p>
+      <p>On December 31, 2025, after a motion by Red River State Bank, the court converted the case to Chapter 7, which means liquidation rather than reorganization. Erik Ahlgren was appointed Chapter 7 trustee on January 6, 2026, with the job of selling the property and paying creditors in order of priority. The case is before U.S. Bankruptcy Judge Shon Hastings.</p>
+
+      <h2>Why Jesse Craig's $11.3 Million Buy-Back Collapsed</h2>
+      <p>On June 4, 2026, Judge Hastings approved a sale of the property free of liens to Build LLC, a company owned by Craig, for $11.265 million. Build put down earnest money of $1,126,500, or 10% of the price. Archer Land Co. was named the backup buyer at $6.1 million.</p>
+      <p>The deal then unravelled. On July 7, 2026, the trustee asked the court to amend the sale order to list 16 mortgages, mechanic's liens and other claims for title insurance purposes, <a href="https://www.northeastradiosd.com/post/watertown-the-ruins-redevelopment-deal-collapses-as-jesse-craig-forfeits-1-1m-property-sells-to" target="_blank" rel="noopener">Northeast Radio SD reported</a>. Build objected and filed a lawsuit against the trustee, and Red River State Bank opposed Build's objection.</p>
+      <p>A court-approved agreement in late July gave Build until 11:59 p.m. on Friday, August 14, 2026, to close. If it did not, its deposit would go to the bankruptcy estate, its lawsuit would be dismissed and the property would go to Archer. Build did not close. On August 17, 2026, Judge Hastings signed the final order: the property was sold to Archer Land Co. for $6,100,000, the $1,126,500 deposit was forfeited to the trustee and Build's lawsuit was dismissed with prejudice. The <a href="https://watertowncurrent.com/craig-loses-opportunity-to-buy-back-the-ruins/" target="_blank" rel="noopener">Watertown Current</a> also reported the outcome on August 19.</p>
+
+      <h2>Who Bought The Ruins?</h2>
+      <p>The buyer, Archer Land Co. LLC, lists its principal office in Lake Norden, South Dakota. Its registered agent is Kelan Bludorn. The $6.1 million price is about $5.2 million less than Craig's failed bid. Under the new ownership the building has been rebranded the Flats on Kemp. At the October 19 city council meeting, Ward E Councilman Lynn Jurrens praised the recent progress at the downtown property.</p>
+
+      <h2>Does Watertown Get Its Money Back?</h2>
+      <p>The city does. At the council meeting on Monday, October 19, 2026, City Manager Alan Stager said every past-due amount owed to the city had been paid through the bankruptcy. "All of the past due amounts for property taxes that had not been paid as well as the special assessment for the city completing the sidewalk in front of that building were paid as part of the bankruptcy, including interest," Stager said, according to <a href="https://www.northeastradiosd.com/post/watertown-s-flats-on-kemp-overdue-taxes-and-sidewalk-assessment-paid-in-bankruptcy-settlement" target="_blank" rel="noopener">Northeast Radio SD</a>. "So at this point, there are no outstanding obligations on the city owed to the city on that project."</p>
+
+      <h2>What Happens to the Unpaid Contractors?</h2>
+      <p>The outlook is poor for the contractors and the second lender. Under the June sale order, proceeds go first to unpaid taxes and claims ranking ahead of the bank, then to sale costs, a 5% trustee surcharge and broker fees, and then to Red River State Bank, up to a cap of $10.49 million plus interest. Only after that would Watertown Development Co. and the contractors with mechanic's liens be paid. Because the property sold for $6.1 million, well below the bank's cap, Watertown Development Co. and the contractors are unlikely to receive anything from the sale, Northeast Radio SD reported.</p>
+
+      <h2>Timeline: The Ruins Watertown</h2>
+      <table>
+        <thead><tr><th>Date</th><th>Event</th></tr></thead>
+        <tbody>
+          <tr><td>2021 to 2022</td><td>Watertown Development Co. and Red River State Bank lend on the project.</td></tr>
+          <tr><td>2023 to early 2024</td><td>More than a dozen contractors file mechanic's liens.</td></tr>
+          <tr><td>Jan 6, 2025</td><td>The Ruins LLC files for Chapter 11.</td></tr>
+          <tr><td>Dec 31, 2025</td><td>Case converted to Chapter 7 liquidation.</td></tr>
+          <tr><td>Jan 6, 2026</td><td>Erik Ahlgren appointed trustee.</td></tr>
+          <tr><td>Jun 4, 2026</td><td>Sale to Craig's Build LLC approved at $11.265 million.</td></tr>
+          <tr><td>Aug 14, 2026</td><td>Closing deadline passes without a sale.</td></tr>
+          <tr><td>Aug 17, 2026</td><td>Final order: sold to Archer Land Co. for $6.1 million; deposit forfeited.</td></tr>
+          <tr><td>Oct 2026</td><td>Building renamed the Flats on Kemp; city confirms all debts to it are paid.</td></tr>
+        </tbody>
+      </table>
+
+      <h2>The Ruins Watertown SD: FAQs</h2>
+      <h3>What happened to The Ruins in Watertown, SD?</h3>
+      <p>The unfinished apartment building went through bankruptcy and was sold for $6.1 million to Archer Land Co. LLC of Lake Norden in August 2026. It is now called the Flats on Kemp.</p>
+      <h3>Who owns The Ruins now?</h3>
+      <p>Archer Land Co. LLC, based in Lake Norden, South Dakota.</p>
+      <h3>Why did Jesse Craig not buy it back?</h3>
+      <p>His company, Build LLC, did not close the $11.265 million purchase by the court's August 14, 2026 deadline, after a dispute over how liens would be handled. It forfeited its $1,126,500 deposit.</p>
+      <h3>Where is The Ruins in Watertown?</h3>
+      <p>At 315 E. Kemp Avenue in downtown Watertown, on the site of the former Palace Apartments.</p>
+      <h3>Will the contractors be paid?</h3>
+      <p>Probably not from the sale. The $6.1 million price is below the amount owed to the main lender, Red River State Bank, which is paid first.</p>
+
+      <p><em>This report is based on bankruptcy court filings and orders as reported by Northeast Radio SD, Northern Plains News and the Watertown Current, and on remarks at the Watertown City Council meeting of October 19, 2026. GBNT has not independently reviewed the court docket.</em></p>
+    `
+  },
+  {
     id: "deshoptec-com-review",
     title: "Deshoptec.com Review: What De Shop Tec Is, and Why Its Posts Predate Its Domain",
     excerpt: "What is deshoptec com? We checked its 2023 domain, 48 posts dated back to 2021, its single Adoosylinks byline and its missing About and Contact pages.",

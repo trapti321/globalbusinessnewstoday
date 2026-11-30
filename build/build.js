@@ -544,8 +544,8 @@ function sectionBlock(c) {
 
 function buildHome() {
   // An article marked isFeatured stays in the lead slot; otherwise the newest news story leads.
-  // Website reviews, press releases and sports stats never take the lead or the three side slots.
-  const newsFirst = ARTICLES.filter(a => !NON_NEWS_SECTIONS.has(a.categorySlug));
+  // Website reviews, press releases, sports stats and evergreen guides never take the lead or the three side slots.
+  const newsFirst = ARTICLES.filter(a => !NON_NEWS_SECTIONS.has(a.categorySlug) && !a.evergreen);
   const lead = ARTICLES.find(a => a.isFeatured) || newsFirst[0] || ARTICLES[0];
   const side = (newsFirst.length > 3 ? newsFirst : ARTICLES).filter(a => a !== lead).slice(0, 3);
   const trending = [...ARTICLES].sort((a, b) => (b.isTrending ? 1 : 0) - (a.isTrending ? 1 : 0)).slice(0, 4);
@@ -1305,7 +1305,7 @@ const NON_NEWS_SECTIONS = new Set(["reviews", "press-releases", "sports"]);
 
 function buildNewsSitemap() {
   const cutoff = Date.now() - 2 * 24 * 60 * 60 * 1000;
-  const urls = ARTICLES.filter(a => Date.parse(a.publishedAt) >= cutoff && !NON_NEWS_SECTIONS.has(a.categorySlug)).map(a => `  <url>
+  const urls = ARTICLES.filter(a => Date.parse(a.publishedAt) >= cutoff && !NON_NEWS_SECTIONS.has(a.categorySlug) && !a.evergreen).map(a => `  <url>
     <loc>${SITE.url}${articleUrl(a)}</loc>
     <news:news>
       <news:publication>
