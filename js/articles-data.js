@@ -1,6 +1,1192 @@
 // Sample Business News Data for Global Business News Today
 const ARTICLES = [
   {
+    id: "9-7-4-leash-codehs-answers",
+    title: "9.7.4 Leash CodeHS Answers: How the Exercise Works, the Methods You Need and Common Bugs",
+    seoTitle: "9.7.4 Leash CodeHS Answers: Step-by-Step Guide",
+    excerpt: "9.7.4 Leash CodeHS answers explained: what the exercise asks, mouseMoveMethod, Line and Circle methods, a step-by-step approach and common bugs.",
+    category: "Tech & AI",
+    categorySlug: "tech",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-01T08:40:00Z",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Close-up of colorful source code on a computer monitor",
+    isTrending: false,
+    categoryInUrl: true,
+    evergreen: true,
+    views: 0,
+    tags: ["CodeHS", "JavaScript", "Coding Exercises", "Computer Science", "Students"],
+    content: `
+      <p class="lead">CodeHS 9.7.4 "Leash" is a JavaScript graphics exercise in which a ball follows the mouse while a line, the leash, stays tied from the center of the canvas to the ball. Instead of copy-paste 9.7.4 Leash CodeHS answers, this guide explains the concepts, the CodeHS methods you need and the bugs that trip students up. We checked CodeHS's documentation and graphics library source on December 1, 2026.</p>
+
+      <blockquote>
+        <p><strong>9.7.4 Leash at a glance:</strong></p>
+        <ul>
+          <li><strong>Where it sits:</strong> CodeHS course listings place it after 9.7.3 Drawing Lines and before 9.7.5 Advanced Animator Badge, in the animation and games unit.</li>
+          <li><strong>Goal:</strong> a circle moves with the mouse and a line connects it to a fixed point in the middle of the canvas.</li>
+          <li><strong>Key methods:</strong> mouseMoveMethod, new Circle, new Line, setPosition, setEndpoint, e.getX() and e.getY().</li>
+          <li><strong>Hardest part:</strong> keeping the line's start fixed while only its end moves.</li>
+          <li><strong>Integrity:</strong> CodeHS teachers have plagiarism reports, code history and code replay, so copied answers are easy to spot.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Does CodeHS 9.7.4 Leash Ask You to Do?</h2>
+      <p>The exercise builds on the Drawing Lines lesson. You start with a ball, which is a Circle, and a line. One end of the line stays anchored at the center of the canvas. Every time the mouse moves, the ball jumps to the mouse position and the free end of the line follows it, so it looks like a ball on a leash.</p>
+      <p>Exercise numbers and wording vary between CodeHS courses and versions, and the full prompt is only visible inside a CodeHS account, so read the instructions in your own assignment carefully. Some versions ask for a specific ball radius or color.</p>
+
+      <h2>The CodeHS Methods You Need</h2>
+      <p>Everything comes from the CodeHS JavaScript graphics library. According to the <a href="https://codehs.com/documentation/new/javascript" target="_blank" rel="noopener">CodeHS documentation</a>:</p>
+      <ul>
+        <li><strong>Mouse events.</strong> mouseMoveMethod(functionToCall) runs your function every time the mouse moves. The docs note that you leave out the parentheses when passing the function name.</li>
+        <li><strong>Mouse position.</strong> Inside that function, the event object gives the mouse location with e.getX() and e.getY().</li>
+        <li><strong>Circles.</strong> new Circle(radius) creates a ball, and circle.setPosition(x, y) sets the location of its <em>center</em>.</li>
+        <li><strong>Lines.</strong> new Line(x1, y1, x2, y2) creates a line. line.setPosition(x1, y1) changes its starting point, and line.setEndpoint(x2, y2) changes its end point.</li>
+        <li><strong>Canvas center.</strong> getWidth() / 2 and getHeight() / 2 give the middle of the canvas.</li>
+      </ul>
+      <p>For example, these single calls are the building blocks (they are not a full program):</p>
+      <pre><code>mouseMoveMethod(moveBall);
+line.setEndpoint(e.getX(), e.getY());</code></pre>
+      <p>The CodeHS <a href="https://static1.codehs.com/jsdoc-7-18-25/jsdoc/chs-js-lib/graphics_line.js.html" target="_blank" rel="noopener">line.js source</a> shows that new Line must get exactly four numbers, and setPosition and setEndpoint exactly two, or the library throws an error.</p>
+
+      <h2>How to Approach 9.7.4 Leash Step by Step</h2>
+      <ol>
+        <li><strong>Plan your variables.</strong> The ball and the line must be reachable from both start() and your mouse function, so think about where you declare them.</li>
+        <li><strong>Draw the starting scene.</strong> In start(), create the line from the canvas center to the canvas center (a line of zero length is fine), create the ball, put it at the center and add both to the canvas.</li>
+        <li><strong>Register the mouse event.</strong> Still in start(), tell CodeHS which function to call when the mouse moves.</li>
+        <li><strong>Write the mouse function.</strong> It receives the event e. Read the mouse x and y, move the ball's center there and move only the line's end point there.</li>
+        <li><strong>Test.</strong> Move the mouse around the whole canvas, including the corners. The line should always start in the middle.</li>
+      </ol>
+      <p>The free CodeHS textbook pages on <a href="https://codehs.gitbook.io/introcs/animation-and-games/mouse-events-mouse-moved" target="_blank" rel="noopener">mouse moved events</a> and <a href="https://codehs.gitbook.io/introcs/animation-and-games/drawing-lines" target="_blank" rel="noopener">drawing lines</a> walk through very similar patterns, including updating a line's end point from the mouse position. Reading them is the fastest way to get unstuck legitimately.</p>
+
+      <h2>Common Bugs in the Leash Exercise</h2>
+      <table>
+        <thead><tr><th>What you see</th><th>Likely cause</th></tr></thead>
+        <tbody>
+          <tr><td>The whole leash slides around instead of staying anchored</td><td>You called setPosition on the line, which moves its starting point, instead of setEndpoint.</td></tr>
+          <tr><td>Nothing happens when the mouse moves</td><td>The function was passed with parentheses, as in mouseMoveMethod(moveBall()), or mouseMoveMethod was never called in start().</td></tr>
+          <tr><td>A trail of balls appears</td><td>A new Circle is created inside the mouse function on every move. Create the ball once and just move it.</td></tr>
+          <tr><td>"ball is not defined" error</td><td>The variable was declared inside start(), so the mouse function cannot see it.</td></tr>
+          <tr><td>The line is drawn on top of the ball</td><td>Drawing order usually follows the order you add objects. Try adding the line before the ball.</td></tr>
+          <tr><td>The ball sits off to one side of the cursor</td><td>Remember that a circle's position is its center, so no offset by the radius is needed.</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Is It OK to Copy 9.7.4 Leash CodeHS Answers?</h2>
+      <p>Many sites publish full "9.7.4 Leash CodeHS answers". Copying one is risky as well as unhelpful, because later exercises in the unit build on exactly these skills. CodeHS's <a href="https://help.codehs.com/en/articles/9440521-using-the-academic-integrity-app" target="_blank" rel="noopener">Academic Integrity App</a>, described in an October 21, 2026 help article, gives Pro teachers a Plagiarism Report, Similarity Matrix, Code History, Code Replay and Time Tracking, and offers a sample CodeHS Honor Code that schools can ask students to sign. A pasted solution that appears in one step is easy for a teacher to spot.</p>
+      <p>If you are stuck, use the exercise hints, the documentation links above, or ask your teacher. For more on learning tools, see our <a href="/tech/">Tech &amp; AI</a> section.</p>
+
+      <h2>9.7.4 Leash CodeHS: FAQs</h2>
+      <h3>What is the 9.7.4 Leash exercise on CodeHS?</h3>
+      <p>A JavaScript graphics task where a ball follows the mouse and a line connects the ball to the center of the canvas.</p>
+      <h3>Which mouse method does Leash use?</h3>
+      <p>mouseMoveMethod, which calls your function every time the mouse moves. You read the position with e.getX() and e.getY().</p>
+      <h3>How do I keep one end of the line fixed?</h3>
+      <p>Create the line starting at the canvas center and, when the mouse moves, update only its end point with setEndpoint. Do not call setPosition on the line.</p>
+      <h3>Does setPosition put a circle's corner or center at the point?</h3>
+      <p>The center, according to the CodeHS documentation.</p>
+      <h3>Can CodeHS tell if I copied an answer?</h3>
+      <p>Teachers with CodeHS Pro can view plagiarism reports, similarity comparisons and a replay of how your code was written.</p>
+
+      <p><em>Checked on December 1, 2026, against the CodeHS JavaScript documentation, the CodeHS graphics library source, the CodeHS Intro CS textbook and the CodeHS Help Center. GBNT has no relationship with CodeHS. This guide deliberately does not include a complete solution.</em></p>
+    `
+  },
+  {
+    id: "icpfit-false-meaning",
+    title: "icpfit: false Meaning: What the icpFit Field Means in Sales Data and Point Cloud Code",
+    seoTitle: "icpfit: false Meaning: What the icpFit Field Does",
+    excerpt: "icpfit: false is not a standard library option. We searched npm, GitHub and docs: what icpFit means in lead scoring and in ICP point cloud matching.",
+    category: "Tech & AI",
+    categorySlug: "tech",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-01T08:30:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1545987796-200677ee1011?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Abstract web of thin black lines and connected points on a white background",
+    isTrending: false,
+    categoryInUrl: true,
+    evergreen: true,
+    views: 0,
+    tags: ["icpfit", "Ideal Customer Profile", "Lead Scoring", "Point Cloud", "Developers"],
+    content: `
+      <p class="lead">"icpfit: false" is not a standard setting in any widely used public library, framework or website builder that we could find. In practice, an icpFit field almost always comes from one of two places: sales and lead-scoring tools, where ICP means "ideal customer profile", or 3D mapping code, where ICP means "iterative closest point". In both, false means "did not pass". We searched npm, GitHub, public code search and documentation on December 1, 2026.</p>
+
+      <blockquote>
+        <p><strong>icpfit: false at a glance:</strong></p>
+        <ul>
+          <li><strong>Standard option?</strong> No. We found no public package or official documentation that defines a boolean called icpfit.</li>
+          <li><strong>npm:</strong> zero packages match "icpfit".</li>
+          <li><strong>Meaning 1, sales data:</strong> ICP fit = whether a company or lead matches your ideal customer profile. false means it does not.</li>
+          <li><strong>Meaning 2, point clouds:</strong> ICP fit = whether an iterative closest point alignment was good enough. false means it was rejected.</li>
+          <li><strong>Not the Chinese ICP licence:</strong> we found no "icpfit" setting tied to China's ICP website filing.</li>
+          <li><strong>What to do:</strong> check the schema or source of the tool that produced the field.</li>
+        </ul>
+      </blockquote>
+
+      <h2>Where Does "icpfit: false" Come From?</h2>
+      <p>We looked for the exact string and its variants (icpfit, icpFit, icp_fit) in several places. The <a href="https://registry.npmjs.org/-/v1/search?text=icpfit&amp;size=10" target="_blank" rel="noopener">npm registry search</a> returned no packages at all. GitHub's repository search returned a single small project named ICPfit, created on June 10, 2026, which is a Python "ICP-fit enrichment pipeline" that scores companies from 1 to 5 rather than true or false. A public code search across open-source repositories found the name used in two unrelated fields, described below.</p>
+      <p>So when you see "icpfit: false" in a JSON response, a spreadsheet export, a CRM record or a config file, it was almost certainly defined by the specific tool or team that produced it. The exact meaning lives in that tool's own documentation or code, not in a shared standard.</p>
+
+      <h2>What Does icpFit Mean in Sales and CRM Data?</h2>
+      <p>In B2B sales and marketing, ICP stands for ideal customer profile: the type of company most likely to buy, defined by things like industry, headcount, funding and location. Tools that enrich and score leads often add a field saying whether a contact or company fits that profile.</p>
+      <ul>
+        <li>The open-source <a href="https://github.com/NangoHQ/nango" target="_blank" rel="noopener">Nango</a> integration catalog includes a sync for Valley, an outreach tool whose campaign prospect records carry an "ICP assessment". Its schema has an icpFit field described as "Provider ICP-fit classification or null", alongside icpFitJustification.</li>
+        <li><a href="https://posthog.com/handbook/growth/revops/icp-fit-score" target="_blank" rel="noopener">PostHog's public handbook</a> describes its own icp_fit_status (scored, disqualified, insufficient_data or not_found) and an icp_fit_score from 0 to 100, and warns: "Never read a missing score as 0".</li>
+        <li>Open-source lead-scoring examples on GitHub store icpFit as a label such as strong, moderate or weak.</li>
+      </ul>
+      <p>In this world, <strong>icpFit: false</strong> means the lead or account was checked and does not match the ideal customer profile. It is usually used to drop the lead from outreach, route it to a lower-priority queue or skip expensive enrichment.</p>
+      <p>One caution, echoed by PostHog's guidance: false and empty are not the same. A null, missing or "insufficient data" value usually means the record was never scored, not that it failed. Check which one your data actually contains before filtering anything out.</p>
+
+      <h2>What Does ICP Fit Mean in 3D Mapping and Point Clouds?</h2>
+      <p>In robotics, lidar and SLAM (simultaneous localization and mapping) software, ICP is the iterative closest point algorithm, which lines up two 3D point clouds. The widely used Point Cloud Library's <a href="https://pointclouds.org/documentation/classpcl_1_1_iterative_closest_point.html" target="_blank" rel="noopener">IterativeClosestPoint class</a> exposes hasConverged(), which reports whether the last alignment converged, and getFitnessScore(), described as the Euclidean fitness score, for example the mean of squared distances from the source to the target.</p>
+      <p>Projects then decide whether an alignment is good enough. The open-source <a href="https://github.com/liuguitao/AVP-SLAM-PLUS" target="_blank" rel="noopener">AVP-SLAM-PLUS</a> project, for example, sets icpFitnessScoreThresh to 0.3 in its config file and treats localization as failed if ICP has not converged or the fitness score is above that threshold. Another SLAM project, <a href="https://github.com/brytsknguyen/slict" target="_blank" rel="noopener">SLICT</a>, uses an icpFitnessThres setting for the same kind of check.</p>
+      <p>In this setting, a flag like <strong>icpFit: false</strong> would most likely mean the scan match was rejected: the two point clouds did not line up closely enough, so the result should not be used to update the map or pose. We did not find a project that uses that exact flag name, so treat this as the likely meaning rather than a confirmed one.</p>
+
+      <h2>Is icpfit Related to China's ICP Licence?</h2>
+      <p>Probably not. Websites hosted in mainland China need an ICP filing or licence number, and some site themes have settings for showing that number in the footer. We found no theme, plugin or library that calls such a setting "icpfit". If your "icpfit: false" appears in a Chinese site template, check that template's own documentation.</p>
+
+      <h2>How to Find What icpfit Means in Your Project</h2>
+      <ol>
+        <li>Search your own codebase or workspace for the field name to see where it is set.</li>
+        <li>Look at the API response schema or data dictionary of the tool that produced it.</li>
+        <li>Check whether the field can be null or missing as well as true or false, and handle those cases separately.</li>
+        <li>If it came from a vendor, ask its support team how the value is calculated and when it is refreshed.</li>
+      </ol>
+
+      <h2>icpfit: false FAQs</h2>
+      <h3>What does icpfit: false mean?</h3>
+      <p>Usually that a record did not pass an "ICP fit" check: either the company does not match an ideal customer profile, or a point cloud alignment was rejected. The exact meaning depends on the tool that produced it.</p>
+      <h3>Is icpfit a JavaScript or CSS option?</h3>
+      <p>Not in any public library we could find. npm has no package by that name, and we found no CSS or chart option called icpfit.</p>
+      <h3>Is icpFit: false the same as null?</h3>
+      <p>No. False normally means "checked and not a fit". Null or missing usually means "not checked" or "not enough data".</p>
+      <h3>What does ICP stand for?</h3>
+      <p>In sales, ideal customer profile. In 3D mapping and robotics, iterative closest point. In China, it also refers to the Internet Content Provider filing that websites need.</p>
+
+      <p><em>Checked on December 1, 2026, against the npm registry, GitHub repository search, public open-source code search, the Point Cloud Library documentation, PostHog's handbook and the Nango integration catalog. GBNT has no relationship with any project or company mentioned. If you know where "icpfit: false" is officially documented, tell us and we will update this explainer.</em></p>
+    `
+  },
+  {
+    id: "tw-meaning",
+    title: "TW Meaning: Trigger Warning, Twitter, Taiwan and Other Uses of TW Explained With Examples",
+    seoTitle: "TW Meaning: Trigger Warning, Twitter, Taiwan and More",
+    excerpt: "TW usually means trigger warning, but it can also mean Twitter, Taiwan, terawatt or total weight. What TW means in texts and posts, with examples.",
+    category: "Tech & AI",
+    categorySlug: "tech",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-01T08:20:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1577563908411-5077b6dc7624?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Green paper speech bubble holding three crumpled yellow paper balls on an orange background",
+    isTrending: false,
+    categoryInUrl: true,
+    evergreen: true,
+    views: 0,
+    tags: ["TW", "Slang", "Trigger Warning", "Texting", "Social Media"],
+    content: `
+      <p class="lead">TW most often means "trigger warning", a short note placed before a post that mentions something upsetting, such as self-harm, abuse or violence. Depending on context, TW can also stand for Twitter (now X), Taiwan, terawatt or trans woman. We checked how dictionaries and standards bodies define TW on December 1, 2026.</p>
+
+      <blockquote>
+        <p><strong>TW at a glance:</strong></p>
+        <ul>
+          <li><strong>Most common online meaning:</strong> trigger warning, as in "TW: self-harm".</li>
+          <li><strong>Social media:</strong> short for Twitter, the platform now called X.</li>
+          <li><strong>Country code:</strong> TW is the ISO 3166-1 code for Taiwan, and .tw is its internet domain.</li>
+          <li><strong>Science:</strong> TW is the symbol for terawatt, one trillion watts.</li>
+          <li><strong>Other uses:</strong> trans woman, total weight on jewellery, and the language code "tw" for Twi.</li>
+          <li><strong>How to tell:</strong> a colon and a topic after it ("TW: ...") almost always means trigger warning.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Does TW Mean in Texting and Social Media?</h2>
+      <p>In posts, captions and group chats, TW is usually short for trigger warning. Merriam-Webster defines a <a href="https://www.merriam-webster.com/dictionary/trigger%20warning" target="_blank" rel="noopener">trigger warning</a> as "a statement cautioning that content (as in a text, video, or class) may be disturbing or upsetting", and lists its first known use as 2005. <a href="https://en.wiktionary.org/wiki/TW" target="_blank" rel="noopener">Wiktionary</a> also records TW as an initialism of trigger warning, and an <a href="https://www.urbandictionary.com/define.php?term=tw" target="_blank" rel="noopener">Urban Dictionary</a> entry from 2011 describes people blocking the "tw" tag on Tumblr to avoid triggering posts.</p>
+      <p>The warning normally names the topic so readers can decide whether to keep going:</p>
+      <ul>
+        <li>"TW: eating disorders. Sharing my recovery story below."</li>
+        <li>"tw // violence, this clip is hard to watch"</li>
+        <li>"Thread about my dad's illness (tw death)"</li>
+      </ul>
+      <p>You will often see CW, for "content warning", used the same way. Many people use CW for milder topics and TW for subjects linked to trauma, but there is no fixed rule.</p>
+
+      <h2>What Does TW Mean on Twitter or X?</h2>
+      <p>TW is also a common short form of Twitter. Wiktionary lists it as an internet abbreviation of the platform's name. The service is now called <a href="https://en.wikipedia.org/wiki/X_(social_network)" target="_blank" rel="noopener">X, formerly known as Twitter</a>, but many users still write "TW" or "tw" when talking about it, for example "saw it on tw" or "link in my tw bio".</p>
+      <p>Context helps. If someone says "follow me on TW", they mean the platform. If TW comes before a topic and a colon, it is a trigger warning.</p>
+
+      <h2>What Does TW Stand for in Countries and Domains?</h2>
+      <p>TW is the official two-letter ISO 3166-1 country code for Taiwan, and TWN is the three-letter version. You will see it on shipping labels, currency lists and drop-down menus. Taiwan's internet country domain is .tw, which the <a href="https://www.iana.org/domains/root/db/tw.html" target="_blank" rel="noopener">IANA root zone database</a> shows is managed by the Taiwan Network Information Center (TWNIC) in Taipei. In travel chat, "heading to TW next week" means Taiwan.</p>
+      <p>Written in lowercase, "tw" is also the ISO 639-1 language code for Twi, an Akan language spoken in Ghana, according to <a href="https://en.wiktionary.org/wiki/tw" target="_blank" rel="noopener">Wiktionary</a>.</p>
+
+      <h2>Other Meanings of TW</h2>
+      <table>
+        <thead><tr><th>Context</th><th>TW means</th><th>Example</th></tr></thead>
+        <tbody>
+          <tr><td>Online posts</td><td>Trigger warning</td><td>"TW: abuse"</td></tr>
+          <tr><td>Social media</td><td>Twitter (now X)</td><td>"Posted it on TW"</td></tr>
+          <tr><td>Countries</td><td>Taiwan</td><td>"Ships to TW"</td></tr>
+          <tr><td>Energy</td><td>Terawatt (10<sup>12</sup> watts)</td><td>"A 2 TW grid"</td></tr>
+          <tr><td>Jewellery</td><td>Total weight of stones</td><td>"1.5 ct TW diamond ring"</td></tr>
+          <tr><td>LGBTQ terms</td><td>Trans woman</td><td>Used in profiles and community spaces</td></tr>
+          <tr><td>Pharmacology</td><td>Treatment week</td><td>"Dosing in TW 4"</td></tr>
+        </tbody>
+      </table>
+      <p>All of these are listed on Wiktionary's <a href="https://en.wiktionary.org/wiki/TW" target="_blank" rel="noopener">TW entry</a>. Some people also use TW informally for "this week", as in "busy tw", but none of the dictionaries we checked records that meaning, so only read it that way if the sentence clearly needs it.</p>
+
+      <h2>How to Use TW Properly</h2>
+      <p>If you add a trigger warning, put it at the very start of the post, before any upsetting detail, and name the subject: "TW: suicide" is useful, while "TW" on its own is not. On platforms that hide text behind a warning or a "sensitive content" label, use that feature as well. For other short forms you may see in the same chats, see our guides to <a href="/articles/iykyk-meaning/">IYKYK</a> and <a href="/articles/bta-meaning/">BTA</a>.</p>
+
+      <h2>TW: FAQs</h2>
+      <h3>What does TW mean in text?</h3>
+      <p>Usually trigger warning, a heads-up that the message mentions something upsetting. It can also mean Twitter or Taiwan, depending on the conversation.</p>
+      <h3>What is the difference between TW and CW?</h3>
+      <p>TW means trigger warning and CW means content warning. They work the same way, though some people save TW for trauma-related subjects.</p>
+      <h3>What does "tw //" mean?</h3>
+      <p>It is a trigger warning. The slashes simply separate the warning from the topic, as in "tw // self-harm".</p>
+      <h3>Is TW the code for Taiwan?</h3>
+      <p>Yes. TW is Taiwan's ISO 3166-1 two-letter code, and .tw is its internet domain.</p>
+      <h3>What does TW mean on a ring?</h3>
+      <p>Total weight, the combined carat weight of all the stones in the piece.</p>
+
+      <p><em>Checked on December 1, 2026, against Merriam-Webster, Wiktionary, Urban Dictionary, the IANA root zone database and Wikipedia. GBNT has no relationship with any platform or organization mentioned.</em></p>
+    `
+  },
+  {
+    id: "methatreams-methstreams",
+    title: "Methatreams: What Happened to Methstreams, Risks of Copycat Sites and Legal Ways to Stream Sports",
+    seoTitle: "Methatreams (Methstreams): Shut Down, Risks, Legal Options",
+    excerpt: "Methatreams is a misspelling of Methstreams, a pirate sports streaming site that went down in 2024. What happened, the risks of copies and legal ways to watch.",
+    category: "Entertainment",
+    categorySlug: "entertainment",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-01T08:10:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Packed football stadium at night under bright floodlights seen from the upper stands",
+    isTrending: false,
+    categoryInUrl: true,
+    evergreen: true,
+    views: 0,
+    tags: ["Methstreams", "Sports Streaming", "Piracy", "Online Safety", "Live Sports"],
+    content: `
+      <p class="lead">"Methatreams" is a common misspelling of Methstreams, an unlicensed sports streaming site that went offline in late December 2024. Domains using the Methstreams name were later caught up in U.S. seizures of pirate sports domains, and sites using the name now are copies run by unknown operators. We checked news reports, enforcement records and search results for the term on December 1, 2026.</p>
+
+      <blockquote>
+        <p><strong>Methatreams at a glance:</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> a misspelling of Methstreams, a free site that carried pirated live streams of major U.S. league games.</li>
+          <li><strong>Status:</strong> the original Methstreams and its sister site Crackstreams went down around December 30, 2024.</li>
+          <li><strong>Enforcement:</strong> U.S. authorities seized pirate sports streaming domains in early 2025, and TorrentFreak listed Methstreams among the brands targeted.</li>
+          <li><strong>Copycats:</strong> the original operator warned users about sites with similar names. Current "Methstreams" domains are not the original.</li>
+          <li><strong>Risks:</strong> malicious ads, fake download prompts and, in many countries, copyright liability.</li>
+          <li><strong>Verdict:</strong> use a licensed service. GBNT does not link to piracy sites.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is Methatreams?</h2>
+      <p>Methatreams is not a separate site. It is how many people type Methstreams, usually by missing the "s" before "treams". A search for the exact spelling "methatreams" returns mostly unrelated software libraries called "metastreams" and a few promotional posts about Methstreams.</p>
+      <p>Awful Announcing described Methstreams as a "prominent" illegal sports streaming website. It did not hold broadcast rights. Instead it linked to or embedded live streams of games that are licensed to TV networks and paid streaming services, and paid for itself with aggressive ads and pop-ups.</p>
+
+      <h2>What Happened to Methstreams?</h2>
+      <p>On December 30, 2024, <a href="https://awfulannouncing.com/streaming/prominent-illegal-streaming-site-methstreams-down.html" target="_blank" rel="noopener">Awful Announcing reported</a> that Methstreams had been taken down along with Crackstreams, a sister site run by the same owner. Visitors were met with a note saying "I'll be taking a break from live streaming", followed by a warning to be careful with websites using similar domain names. The owner did not give a reason.</p>
+      <p>Two months later, <a href="https://torrentfreak.com/u-s-government-seizes-dozens-of-pirate-sports-streaming-dev-domains-250228/" target="_blank" rel="noopener">TorrentFreak reported</a> on February 28, 2025, that U.S. authorities had seized dozens of pirate sports streaming .dev domains, with the IPR Center listed as the new owner. The brands targeted included Acestream, Buffstream, Crackedstreams, Methstreams, StreamEast and Totalsportek, and more than 200 domain names were taken down across various extensions.</p>
+      <p>The crackdown continued. In September 2025, <a href="https://variety.com/2025/digital/news/streameast-shut-down-sports-piracy-site-raided-1236506024/" target="_blank" rel="noopener">Variety reported</a> that the Alliance for Creativity and Entertainment (ACE) had shut down StreamEast and 80 associated domains with Egyptian authorities. ACE said StreamEast had more than 1.6 billion visits in the previous year.</p>
+
+      <h2>Is Methatreams Safe?</h2>
+      <p>No. Even when Methstreams was run by its original operator, free pirate streaming sites carried real security risks, and copycats using the name today have no track record at all.</p>
+      <ul>
+        <li><strong>Malicious ads.</strong> In a 2021 study, <a href="https://www.webroot.com/blog/we-explored-the-dangers-of-pirated-sport-streams-so-you-dont-have-to/" target="_blank" rel="noopener">Webroot analysed 20 illegal streaming sites</a> during a football cup final and found that 92% contained some form of malicious content.</li>
+        <li><strong>Fake players and downloads.</strong> Pirate streams often ask you to install a "player", "codec" or browser extension, or to allow notifications. These are common ways to deliver malware and spam.</li>
+        <li><strong>Payment and login traps.</strong> If a streaming site you do not know asks for card details or a password, leave. Do not give a pirate site any payment or login details.</li>
+        <li><strong>Unstable streams.</strong> Domains are seized or blocked without notice, often in the middle of a game.</li>
+      </ul>
+
+      <h2>Is Using Methstreams Illegal?</h2>
+      <p>The sites themselves are unlicensed, and enforcement has been aimed mainly at operators, as the 2025 domain seizures and the StreamEast shutdown show. The legal position of a viewer depends on the country. In some places watching an unlicensed stream is itself an offence. In others the main risk is to people who download, share or restream content. Either way, the stream is not authorized by the leagues or broadcasters that own the rights, and GBNT does not link to it.</p>
+
+      <h2>Legal Ways to Stream Sports</h2>
+      <p>Most games that pirate sites carry are available legally, often for less than people expect:</p>
+      <ul>
+        <li><strong>League services.</strong> The major leagues sell their own streaming packages, such as NFL+, NBA League Pass, MLB.TV and NHL packages. Blackout rules apply to local games, so check what is covered where you live.</li>
+        <li><strong>Broadcaster apps.</strong> Many national games air on network TV and stream on the broadcaster's own app, often included with a TV or streaming subscription you may already have.</li>
+        <li><strong>Live TV streaming services.</strong> Cable-style streaming bundles include the main sports networks and usually offer free trials.</li>
+        <li><strong>Free over-the-air TV.</strong> An antenna picks up local broadcasts of many NFL and other big games at no monthly cost.</li>
+        <li><strong>Official highlights.</strong> Leagues post free highlights on their websites and official social channels soon after games end.</li>
+      </ul>
+      <p>The easiest way to find a legal stream for a specific game is the "where to watch" or broadcast schedule page on the league's official website.</p>
+
+      <h2>Methatreams: FAQs</h2>
+      <h3>What is methatreams?</h3>
+      <p>A misspelling of Methstreams, an unlicensed live sports streaming site that went offline at the end of December 2024.</p>
+      <h3>Is Methstreams back?</h3>
+      <p>Sites using the name keep appearing, but the original operator warned about look-alike domains when it shut down. Treat any current Methstreams site as an unknown copy.</p>
+      <h3>Why did Methstreams shut down?</h3>
+      <p>The owner did not say. The shutdown came as U.S. authorities and anti-piracy groups stepped up action against pirate sports streaming domains.</p>
+      <h3>Can I get a virus from Methstreams?</h3>
+      <p>Pirate streaming sites are a common source of malicious ads and fake downloads. Webroot found malicious content on 92% of the streaming sites it tested.</p>
+      <h3>What is a legal alternative to Methstreams?</h3>
+      <p>League packages, broadcaster apps, live TV streaming services and free over-the-air TV.</p>
+
+      <p><em>Checked on December 1, 2026, against reporting by Awful Announcing, TorrentFreak and Variety, Webroot's streaming security study and search results for the term. GBNT has no relationship with Methstreams, its copies or any streaming service mentioned.</em></p>
+    `
+  },
+  {
+    id: "instapv-instagram-viewer",
+    title: "InstaPV Instagram Viewer: What It Is, Who Runs It and Why It Cannot Open Private Accounts",
+    seoTitle: "InstaPV: Instagram Viewer Checked, Is It Safe?",
+    excerpt: "InstaPV is a set of anonymous Instagram viewer sites. We checked instapv.org, .io and .com: what they show, who runs them and why private profiles stay private.",
+    category: "Tech & AI",
+    categorySlug: "tech",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-01T08:00:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1611262588024-d12430b98920?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Glowing pink and orange camera app icon on a dark navy background",
+    isTrending: false,
+    categoryInUrl: true,
+    evergreen: true,
+    views: 0,
+    tags: ["InstaPV", "Instagram", "Online Privacy", "Social Media Safety", "Scams"],
+    content: `
+      <p class="lead">InstaPV is the name used by several anonymous Instagram viewer websites, mainly instapv.org and instapv.io, that let you look at public Instagram stories, reels and follower counts without logging in. Neither can open a private account, and instapv.org says so itself. We checked the InstaPV domains, their registry records and their homepages on December 1, 2026.</p>
+
+      <blockquote>
+        <p><strong>InstaPV at a glance:</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> a name shared by web tools that show public Instagram content without an Instagram login.</li>
+          <li><strong>Main sites:</strong> instapv.org (registered July 20, 2026) and instapv.io (registered November 28, 2025).</li>
+          <li><strong>instapv.com:</strong> registered in January 2024 but did not load when we checked. In 2018 the name belonged to an unrelated solar quote site.</li>
+          <li><strong>Private profiles:</strong> not viewable. Only the account owner can let you in by accepting a follow request.</li>
+          <li><strong>Owner:</strong> neither site names a company or person on its homepage.</li>
+          <li><strong>Verdict:</strong> it can show you content that is already public. Any site promising private profiles is making a false claim.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is InstaPV?</h2>
+      <p>InstaPV is not one product. It is a name used by a group of look-alike sites. The busiest version, instapv.org, is titled "InstaPV, Anonymous Instagram Story and Followers Viewer". It says you can type in a username and see "public Instagram stories, reels, highlights, posts, and follower counts anonymously", with no account and nothing to install. Its menu also links to a Chrome extension.</p>
+      <p>The second site, instapv.io, is titled "Instapv, Instagram Story and Followers Viewer". It describes itself as an "Anonymous Instagram Viewer" and shows counters of "18M+ Profiles Analyzed" and a "99.9% Accuracy Rate". The site does not explain how either number was measured, and we could not verify them. The same homepage also runs unrelated blog posts, including articles on slot game rewards, AI email writing and a "review" of a phone number.</p>
+
+      <h2>Who Runs InstaPV?</h2>
+      <p>Neither homepage names an owner, a company or an address. Here is what the domain registries show:</p>
+      <table>
+        <thead><tr><th>Domain</th><th>Registered</th><th>Registrar</th><th>Status on Dec. 1, 2026</th></tr></thead>
+        <tbody>
+          <tr><td>instapv.org</td><td>July 20, 2026</td><td>Hosting Concepts B.V. (Registrar.eu)</td><td>Online, viewer tool and guides</td></tr>
+          <tr><td>instapv.io</td><td>November 28, 2025, transferred November 28, 2026</td><td>Tucows Domains</td><td>Online, viewer tool and unrelated blog</td></tr>
+          <tr><td>instapv.com</td><td>January 21, 2024</td><td>NameCheap</td><td>Did not resolve</td></tr>
+        </tbody>
+      </table>
+      <p>Records come from the <a href="https://rdap.verisign.com/com/v1/domain/instapv.com" target="_blank" rel="noopener">Verisign registry</a> for the .com and from the .org and .io registry RDAP services. The <a href="https://web.archive.org/web/2026*/instapv.org" target="_blank" rel="noopener">Wayback Machine</a> first captured instapv.org on June 10, 2026, which is before its current registration date. That suggests the name was registered before, lapsed and was picked up again. A <a href="https://web.archive.org/web/20180825191708/https://www.instapv.com/" target="_blank" rel="noopener">2018 capture of instapv.com</a> shows "Insta PV", a solar installer quote marketplace in Denver, with no link to Instagram at all.</p>
+
+      <h2>Can InstaPV See Private Instagram Accounts?</h2>
+      <p>No. On this point instapv.org is clear. Its homepage says the tool "does not let you reach private Instagram profiles or reveal content hidden by Instagram's privacy settings", and it warns that sites claiming to be private account viewers are making claims that "are completely false".</p>
+      <p>That matches how Instagram works. A private account's posts, followers and following list are only shown to people the owner has approved, as Instagram's <a href="https://help.instagram.com/" target="_blank" rel="noopener">Help Center</a> explains in its privacy settings guidance. A third-party website has no special access. Tools like InstaPV can only fetch what anyone could already see on a public profile. The "anonymous" part simply means you are not logged in, so your name does not appear in the story viewer list.</p>
+
+      <h2>Is InstaPV Safe to Use?</h2>
+      <p>Viewing a public profile through a website does not, by itself, put your Instagram account at risk, as long as you never type in your own Instagram password. The risks lie in what comes around these tools:</p>
+      <ul>
+        <li><strong>Password requests.</strong> No viewer needs your login. In 2015 <a href="https://www.trendmicro.com/vinfo/us/security/news/mobile-safety/InstaAgent-App-Proves-that-Social-Media-View-Scam-is-Still-Effective" target="_blank" rel="noopener">Trend Micro reported</a> that the "Who Viewed Your Profile" app InstaAgent was sending users' Instagram usernames and passwords to an unknown server. It had been downloaded about half a million times on iOS and at least 100,000 times on Android before it was pulled.</li>
+        <li><strong>Extensions and downloads.</strong> A browser extension can read the pages you visit. Install one only if you trust who made it, and neither InstaPV site names its developer.</li>
+        <li><strong>Look-alike domains.</strong> Several sites share the InstaPV name with different owners and dates. A site that asks you to "verify", complete a survey or pay to unlock a private profile is a scam.</li>
+        <li><strong>Other people's privacy.</strong> Watching someone's stories anonymously is legal when the account is public, but repeatedly tracking a person who has chosen not to follow you can become harassment.</li>
+      </ul>
+
+      <h2>Safe Alternatives to Private Instagram Viewers</h2>
+      <p>If the account is public, you can open it in any web browser at instagram.com/username. Instagram may show a login prompt after a while, but the content is the same. If the account is private, the only real option is to send a follow request and wait for the owner to accept it.</p>
+      <p>Businesses doing competitor research can use Instagram's own professional tools for their own accounts, and look at public profiles directly. For how we check little-known websites, see our <a href="/reviews/deshoptec-com-review/">review of Deshoptec.com</a>.</p>
+
+      <h2>InstaPV: FAQs</h2>
+      <h3>What is instapv?</h3>
+      <p>A name used by several anonymous Instagram viewer websites, mainly instapv.org and instapv.io, that show public stories, reels and follower counts without a login.</p>
+      <h3>Can InstaPV show a private Instagram account?</h3>
+      <p>No. instapv.org says itself that it cannot, and no outside website can get past Instagram's privacy settings.</p>
+      <h3>Will someone know I viewed their story through InstaPV?</h3>
+      <p>Your own account will not appear in their viewer list, because you are not logged in. That is the only sense in which it is anonymous.</p>
+      <h3>Is instapv.com the official site?</h3>
+      <p>There is no official site. instapv.com did not load on December 1, 2026, and the active sites are on .org and .io with different registration dates and registrars.</p>
+      <h3>Should I enter my Instagram password on a viewer site?</h3>
+      <p>Never. A real public viewer does not need it, and asking for it is the most common way these tools steal accounts.</p>
+
+      <p><em>Checked on December 1, 2026, against the instapv.org and instapv.io homepages, the Verisign, .org and .io registry RDAP records, Wayback Machine captures and Trend Micro's report on InstaAgent. GBNT has no relationship with any InstaPV site or with Instagram.</em></p>
+    `
+  },
+  {
+    id: "importpellet-wood-pellet-imports",
+    title: "ImportPellet: What the Term Means, Who Owns Importpellet.com and How Wood Pellet Imports Work",
+    seoTitle: "ImportPellet: What It Is and How Pellet Imports Work",
+    excerpt: "ImportPellet is a search term, not a company. We check importpellet.com, re-registered in November 2026, plus HS code 4401.31, ENplus grades and EIA data.",
+    category: "SMEs & Startups",
+    categorySlug: "smes",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-01T07:40:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1737202294763-4f5d087d139c?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Close-up of a heap of light brown wood chips",
+    isTrending: false,
+    categoryInUrl: true,
+    evergreen: true,
+    views: 0,
+    tags: ["ImportPellet", "Wood Pellets", "Imports", "ENplus", "Biomass"],
+    content: `
+      <p class="lead">ImportPellet is not a company, platform or pellet grade you can buy from today. It is a search phrase for importing wood pellets, and a domain, importpellet.com, that an Italian pellet importer used around 2017 and that was re-registered on November 10, 2026, with no business behind it yet. We checked the domain record, its archive history and official pellet trade data on December 1, 2026.</p>
+
+      <blockquote>
+        <p><strong>ImportPellet at a glance:</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> a search term for importing wood pellets, not a registered brand or marketplace.</li>
+          <li><strong>importpellet.com:</strong> re-registered November 10, 2026, through NameCheap, on parking name servers.</li>
+          <li><strong>Earlier use:</strong> in 2017 the address showed MAR srl of Rome, selling imported pellets only to distributors.</li>
+          <li><strong>Customs code:</strong> wood pellets are HS subheading 4401.31; duty-free under the U.S. general rate.</li>
+          <li><strong>Quality scheme:</strong> ENplus grades A1, A2 and B, with ash limits of 0.7%, 1.2% and 2.0%.</li>
+          <li><strong>Latest U.S. data:</strong> 0.71 million tons of densified biomass exported in August 2026, at an average $203.25 a ton.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is ImportPellet?</h2>
+      <p>We found no company, app or trading platform operating under the name ImportPellet. The word is simply "import" and "pellet" joined together, the way buyers and sellers type it into search engines. Pages that rank for it are mostly general guides to buying wood pellets from abroad, plus trade-data sites listing shipment records.</p>
+      <p>If you are approached by a seller calling itself ImportPellet, verify it as you would any new supplier: company registration, a physical address, a certification you can confirm independently, and references from past buyers.</p>
+
+      <h2>Who Owns Importpellet.com?</h2>
+      <p>The <a href="https://rdap.verisign.com/com/v1/domain/importpellet.com" target="_blank" rel="noopener">Verisign registry record</a> shows importpellet.com was registered on November 10, 2026, through NameCheap, Inc., and runs until November 10, 2027. Its name servers belong to a parking service, and it did not load a website for us on December 1, 2026. The owner is not shown in the public record.</p>
+      <p>The address has a history. The Wayback Machine's December 2017 capture shows a single page for MAR srl, a company based in Rome, describing "importazione pellet" (pellet imports) with "vendita esclusivamente a distributori", sales only to distributors. The archive then has nothing from early 2018 until the new registration in November 2026, which suggests the name lapsed and has now been picked up by someone else. There is no sign the 2026 owner is connected to the earlier business.</p>
+
+      <h2>How Are Wood Pellets Classified for Import?</h2>
+      <p>Wood pellets have their own line in the international Harmonized System, subheading 4401.31. In the United States, the <a href="https://hts.usitc.gov/" target="_blank" rel="noopener">Harmonized Tariff Schedule</a> lists 4401.31.00.00, "Wood pellets", with a general duty rate of "Free". Other countries apply their own rates and rules under the same six-digit code, so importers should confirm with a licensed customs broker before shipping.</p>
+      <p>Wood is also subject to plant-health and, in the European Union, deforestation due-diligence rules that change over time. Check the current requirements with the destination country's customs and agriculture authorities rather than relying on a blog summary.</p>
+
+      <h2>How Do You Check Pellet Quality and Suppliers?</h2>
+      <p>The most widely used quality scheme for heating pellets is <a href="https://enplus-pellets.eu/" target="_blank" rel="noopener">ENplus</a>, run from Brussels in association with Bioenergy Europe. Its <a href="https://enplus-pellets.eu/wp-content/uploads/Documents/ENplus%C2%AE-ST-1001-ENplus%C2%AE-wood-pellets-%E2%80%93-Requirements-for-companies.pdf" target="_blank" rel="noopener">standard for companies</a> sets three classes by ash content on a dry basis: A1 at 0.7% or less, A2 at 1.2% or less and B at 2.0% or less. Under its bag design rules, retail bags may carry only A1 or A2 pellets.</p>
+      <p>A logo on a bag is not proof of certification. The ENplus site lists 1,293 certified producers, traders and service providers that can be searched by country, and says it has resolved 1,555 fraud cases, with a public blacklist of companies misusing the mark. Before paying a deposit, check that the supplier's name and ID appear in that list.</p>
+
+      <h2>How Big Is the Wood Pellet Trade?</h2>
+      <p>The U.S. Energy Information Administration publishes monthly <a href="https://www.eia.gov/biofuels/biomass/" target="_blank" rel="noopener">densified biomass fuel data</a>. Its latest release, on November 12, 2026, covers August 2026: 0.94 million tons produced, 0.85 million tons sold, of which 0.71 million tons were exported, at an average export price of $203.25 a ton. Most U.S. output is shipped abroad rather than sold at home.</p>
+      <p>Those figures are one month for one country. Prices paid by an importer depend on grade, bag or bulk delivery, freight, insurance, duties and local taxes, so treat any "landed cost" example online as an illustration rather than a quote.</p>
+
+      <h2>ImportPellet: FAQs</h2>
+      <h3>Is ImportPellet a real company?</h3>
+      <p>Not currently. We found no operating business by that name. The domain importpellet.com was re-registered in November 2026 and shows no website.</p>
+      <h3>What is the HS code for wood pellets?</h3>
+      <p>4401.31. In the U.S. tariff schedule the full line is 4401.31.00.00, duty-free at the general rate.</p>
+      <h3>What does ENplus A1 mean?</h3>
+      <p>The top ENplus class for heating pellets, with ash at 0.7% or less on a dry basis.</p>
+      <h3>How can I tell if a pellet supplier is genuine?</h3>
+      <p>Check its company registration and confirm any ENplus claim in the official ENplus company list, not just from a logo or certificate image.</p>
+
+      <p><em>Checked on December 1, 2026, against the Verisign registry record, the Wayback Machine, the U.S. Harmonized Tariff Schedule, ENplus documents and EIA densified biomass data. GBNT has no relationship with importpellet.com, its current or former owners, or any pellet supplier.</em></p>
+    `
+  },
+  {
+    id: "peitner-surname-meaning-origin",
+    title: "Peitner: What the Rare Surname Means, Where It Comes From and What Peitner.com Is",
+    seoTitle: "Peitner: Surname Meaning, Origin and Peitner.com",
+    excerpt: "Peitner is a rare Alpine surname linked to Peintner and Peithner. Its meaning is not reliably documented, and peitner.com is a parked domain.",
+    category: "World Business",
+    categorySlug: "world",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-01T07:30:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1760307837453-ce60cb209e52?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Close-up of an old open ledger filled with handwritten notes",
+    isTrending: false,
+    categoryInUrl: true,
+    evergreen: true,
+    views: 0,
+    tags: ["Peitner", "Surnames", "Genealogy", "Tyrol", "Family History"],
+    content: `
+      <p class="lead">Peitner is a rare family name from the German-speaking Alpine region, closely related in spelling to Peintner and Peithner. It is not a brand, product or website: the domain peitner.com is parked. We checked genealogy databases, biographical dictionaries, the domain registry and the pages ranking for "peitner" on December 1, 2026, and found that the name's meaning is not reliably documented.</p>
+
+      <blockquote>
+        <p><strong>Peitner at a glance:</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> an uncommon surname, not a company, product or word.</li>
+          <li><strong>Related spellings:</strong> Peintner, Peithner and the older form Peindtner.</li>
+          <li><strong>Meaning:</strong> uncertain; the explanation FamilySearch shows is word for word the one it gives for Leitner.</li>
+          <li><strong>Where recorded:</strong> FamilySearch's family tree lists bearers mostly in Hungary, Germany and Croatia, in single digits.</li>
+          <li><strong>peitner.com:</strong> registered August 22, 2024, through NameCheap; used only as a parking page.</li>
+          <li><strong>Notable people:</strong> none we could verify under the exact spelling "Peitner".</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is Peitner?</h2>
+      <p>Peitner is a surname. We found no company, product, app or place with that name, and it is not an English or German dictionary word. People searching for it are usually researching a family line, checking a name on a document or wondering whether it is a misspelling of something more common, such as Leitner or Peintner.</p>
+
+      <h2>What Does the Surname Peitner Mean?</h2>
+      <p>There is no reliable answer. The <a href="https://www.familysearch.org/en/surname?surname=peitner" target="_blank" rel="noopener">FamilySearch surname page for Peitner</a> gives two meanings: a topographic name for someone living "by a mountain spur or on a slope of a mountain", from Middle High German "līte", and a Jewish occupational name from Yiddish "leytn", "to solder".</p>
+      <p>Those are exactly the explanations on FamilySearch's <a href="https://www.familysearch.org/en/surname?surname=leitner" target="_blank" rel="noopener">page for Leitner</a>, and they derive from the letters "leit", which Peitner does not contain. That suggests the database matched Peitner to Leitner as a similar-looking name, rather than drawing on separate research. We would not treat either meaning as proven for Peitner.</p>
+      <p>A more plausible link is with Peintner, a surname found in Tyrol and South Tyrol, but we found no authoritative name dictionary entry that explains Peintner either. Reference sites disagree on whether that root means a painter, a dyer or an enclosed plot of land.</p>
+
+      <h2>Where Does the Peitner Name Come From?</h2>
+      <p>The clearest evidence of how these spellings move around comes from a related family. The <a href="https://www.deutsche-biographie.de/sfz94442.html" target="_blank" rel="noopener">Deutsche Biographie</a> says the Peithner family came from Tyrol and originally called itself Peindtner. Around 1630 a Christian Peithner left Tyrol for the Bohemian mining town of Gottesgab, and later members of the family were ennobled as "von Lichtenfels".</p>
+      <p>Its best-known members include Taddäus Peithner von Lichtenfels (1798 to 1877), a Viennese jurist and statesman, and the landscape painter <a href="https://en.wikipedia.org/wiki/Eduard_Peithner_von_Lichtenfels" target="_blank" rel="noopener">Eduard Peithner von Lichtenfels</a> (1833 to 1913), who taught at the Vienna Academy of Fine Arts. That shows Peindtner, Peithner and similar forms were written in different ways over time. It does not prove that any particular Peitner family belongs to the same line.</p>
+      <p>FamilySearch reports 21,497 historical records for the search "Peitner", but that total includes fuzzy matches on similar names, so it is not a count of people. Its family tree lists only a handful of Peitner entries, most often in Hungary (5), Germany (4) and Croatia (2). These figures reflect what users have uploaded, not the size of the population.</p>
+
+      <h2>Are There Famous People Named Peitner?</h2>
+      <p>We found no one with a Wikipedia biography under the exact spelling, and our web searches turned up no well-known public figure named Peitner. The <a href="https://en.wikipedia.org/wiki/Peintner" target="_blank" rel="noopener">Peintner</a> spelling has several, including the Austrian artist Elmar Peintner (born 1954), the Austrian ice hockey player Markus Peintner (born 1980) and the Italian luger Paula Peintner.</p>
+
+      <h2>What Is Peitner.com?</h2>
+      <p>The <a href="https://rdap.verisign.com/com/v1/domain/peitner.com" target="_blank" rel="noopener">Verisign registry record</a> shows peitner.com was registered on August 22, 2024, through NameCheap, Inc., and is paid up until August 22, 2027. A Wayback Machine capture from July 2025 shows a Sedo advertising parking page headed "Informationen zum Thema peitner", and on December 1, 2026, the www address pointed to a NameCheap parking service. There is no business or family website behind it.</p>
+
+      <h2>How to Research a Peitner Family Line</h2>
+      <ul>
+        <li>Start with the person you know: a birth, marriage or death record with a place and date.</li>
+        <li>Search every spelling: Peitner, Peintner, Peithner, Peindtner and Paintner. Clerks often wrote names as they heard them.</li>
+        <li>For Tyrol and South Tyrol, use parish registers. The Tyrolean state government runs <a href="https://www.tirol.gv.at/kunst-kultur/landesarchiv/" target="_blank" rel="noopener">the Tyrolean State Archive</a>, which offers family history guidance.</li>
+        <li>Treat "meaning and origin" pages with caution. Several blogs ranking for "peitner" stretch a few database entries into long lists of "facts" without showing the original records.</li>
+      </ul>
+
+      <h2>Peitner: FAQs</h2>
+      <h3>Is peitner a real surname?</h3>
+      <p>Yes, but it is rare. It appears in genealogy databases alongside the more common Peintner and Peithner spellings.</p>
+      <h3>What nationality is the name Peitner?</h3>
+      <p>Related spellings point to the German-speaking Alpine region, especially Tyrol. Modern family tree entries are scattered across Hungary, Germany and Croatia.</p>
+      <h3>Does Peitner mean "mountain slope"?</h3>
+      <p>That meaning belongs to Leitner. FamilySearch repeats it for Peitner, but we found no evidence that it applies.</p>
+      <h3>Is peitner.com a company website?</h3>
+      <p>No. It is a parked domain registered in 2024.</p>
+
+      <p><em>Checked on December 1, 2026, against FamilySearch, the Deutsche Biographie, Wikipedia, the Verisign registry record and the Wayback Machine. GBNT has no relationship with any Peitner family, the owner of peitner.com or any site that ranks for the term.</em></p>
+    `
+  },
+  {
+    id: "nerwey-com-review",
+    title: "Nerwey: What Nerwey.com Was, Why It Went Offline and Why It Is Not Norway",
+    seoTitle: "Nerwey: What Nerwey.com Is and Is It Still Online?",
+    excerpt: "Nerwey is the name of a small blog, nerwey.com, registered in December 2025 and now offline. It is not a social network or a spelling of Norway.",
+    category: "Website Reviews",
+    categorySlug: "reviews",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-01T07:20:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1678341859828-bfb1a2bd527a?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "A blue laptop showing the WordPress logo on a speckled surface",
+    isTrending: false,
+    categoryInUrl: true,
+    views: 0,
+    tags: ["Nerwey", "nerwey.com", "Website Review", "Parked Domains", "Content Sites"],
+    content: `
+      <p class="lead">Nerwey is the name of Nerwey.com, a small multi-topic blog that launched in late 2025 and has since gone offline. It is not a social network, an app, or another spelling of Norway. When we checked on December 1, 2026, the domain pointed to parking name servers, the site did not load, and its one-year registration was due to expire on December 15, 2026.</p>
+
+      <blockquote>
+        <p><strong>Nerwey at a glance:</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> the name of a general blog, nerwey.com, titled "Nerwey: Explore, Learn &amp; Stay Ahead".</li>
+          <li><strong>Domain:</strong> registered December 15, 2025, through NameCheap; expires December 15, 2026.</li>
+          <li><strong>Status:</strong> offline; the domain has no website address set and uses parking name servers.</li>
+          <li><strong>Archived copies:</strong> one Wayback Machine capture, from February 13, 2026.</li>
+          <li><strong>Owner:</strong> not stated anywhere we could find.</li>
+          <li><strong>Meaning:</strong> none; it is not a word in English or Norwegian.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is Nerwey?</h2>
+      <p>"Nerwey" has no dictionary meaning, and we found no company, product or person using it. The only real thing behind the name is the website nerwey.com. Web searches for the term otherwise return near-misses, such as the Dutch wind-turbine maker Lagerwey or the Tolkien name Nurwë, none of which are connected.</p>
+      <p>Some pages describe Nerwey as a social platform, a branding concept or a misspelling of Norway. We found no evidence for any of these. The country is spelled Norway in English and Norge or Noreg in Norwegian.</p>
+
+      <h2>What Was Nerwey.com?</h2>
+      <p>The only copy of the homepage in the Wayback Machine is from February 13, 2026. It shows a WordPress-style blog with the title "Nerwey: Explore, Learn &amp; Stay Ahead" and menu sections for technology, digital marketing, business, health and blogs.</p>
+      <p>Headlines on that page were dated between December 28, 2025, and February 13, 2026. They included a guide to business finance options, tips on chatting safely with strangers, parking garage height limits, a Tesla Model S battery swap explainer, an article on event ticketing in Bangladesh and a promotional-sounding headline about WPS Office. The newsletter box still carried a theme's placeholder text promising "creative news from FooBar", which suggests the template was never fully customised.</p>
+      <p>That mix of unrelated topics, several of which read like sponsored or link-placement posts, is common on young blogs built to sell guest articles. We did not find a "write for us" price list, because the site was no longer online to check.</p>
+
+      <h2>When Was Nerwey.com Registered, and Is It Still Online?</h2>
+      <p>The <a href="https://rdap.verisign.com/com/v1/domain/nerwey.com" target="_blank" rel="noopener">Verisign registry record</a> shows nerwey.com was registered on December 15, 2025, through NameCheap, Inc. The record was last changed on November 16, 2026, and the registration runs only until December 15, 2026.</p>
+      <p>On December 1, 2026, the domain's name servers were set to a parking service and it returned no website address at all, so neither the blog nor a parking page loaded. A domain in this state is usually either being allowed to lapse or being held for resale. Once a registration expires, anyone can re-register the name and put something entirely different on it, so old links to nerwey.com should be treated with caution.</p>
+
+      <h2>Who Runs Nerwey?</h2>
+      <p>We could not find out. The archived homepage named no company, editor or author, and the domain's registry record does not show a registrant, which is normal for privacy-protected registrations. We found no social media accounts, business registration or news coverage for Nerwey.</p>
+
+      <h2>Is Nerwey Legit or Safe?</h2>
+      <table>
+        <thead><tr><th>What a credible site shows</th><th>What we found for nerwey.com</th></tr></thead>
+        <tbody>
+          <tr><td>A named owner or publisher</td><td>None found</td></tr>
+          <tr><td>A track record</td><td>Registered December 2025, offline by December 2026</td></tr>
+          <tr><td>Focused, expert coverage</td><td>Unrelated topics from car batteries to office software</td></tr>
+          <tr><td>A finished, maintained site</td><td>Theme placeholder text left on the homepage</td></tr>
+          <tr><td>Independent mentions</td><td>None in news or business records</td></tr>
+        </tbody>
+      </table>
+      <p>There is nothing on nerwey.com to use or sign up for, so there is little direct risk. The bigger risk is relying on secondhand "Nerwey explained" articles. One we read, dated August 2026, describes the site at length but never links to it. Pages like that are written to rank for an unusual search term, and Google's <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">spam policies</a> treat mass-produced content of this kind as "scaled content abuse". For more on how we judge such blogs, see our review of <a href="/reviews/deshoptec-com-review/">Deshoptec.com</a>.</p>
+
+      <h2>Nerwey: FAQs</h2>
+      <h3>What is nerwey?</h3>
+      <p>The name of a small general blog, nerwey.com, registered in December 2025. It is not a word, brand or social network.</p>
+      <h3>Is Nerwey another name for Norway?</h3>
+      <p>No. There is no official or common use of "Nerwey" for Norway.</p>
+      <h3>Is nerwey.com still working?</h3>
+      <p>No. On December 1, 2026, it did not load and its domain was on parking name servers.</p>
+      <h3>When does nerwey.com expire?</h3>
+      <p>Its registration runs until December 15, 2026, according to the Verisign registry.</p>
+
+      <p><em>Checked on December 1, 2026, against the Verisign registry record, DNS lookups, the Wayback Machine's February 13, 2026, capture and web searches. GBNT has no relationship with nerwey.com or its owner. We will update this review if the site returns.</em></p>
+    `
+  },
+  {
+    id: "fairid-naparin-name-domain",
+    title: "Fairid: Who Fairid Naparin Is, What the Name Means and Why Fairid.com Is for Sale",
+    seoTitle: "Fairid: Fairid Naparin, Name Meaning and Fairid.com",
+    excerpt: "Fairid is a rare given name, best known through Fairid Naparin, mayor of Palangka Raya. Not an app: fairid.com is parked and listed for sale at $25,000.",
+    category: "World Business",
+    categorySlug: "world",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-01T07:10:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1551675545-f3fcd9bf5800?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Exterior of a city hall building against the sky",
+    isTrending: false,
+    categoryInUrl: true,
+    evergreen: true,
+    views: 0,
+    tags: ["Fairid", "Fairid Naparin", "Palangka Raya", "Indonesia", "Domain Names"],
+    content: `
+      <p class="lead">Fairid is a rare personal name, best known as the first name of Fairid Naparin, the mayor of Palangka Raya in Central Kalimantan, Indonesia. It is not a product, app or company: the domain fairid.com is parked and listed for sale. We checked public records on the mayor, the domain registry and the pages ranking for "fairid" on December 1, 2026.</p>
+
+      <blockquote>
+        <p><strong>Fairid at a glance:</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> an uncommon given name, not a brand or software product.</li>
+          <li><strong>Best-known bearer:</strong> Fairid Naparin, born August 28, 1985, mayor of Palangka Raya.</li>
+          <li><strong>Mayoral terms:</strong> first took office September 24, 2018; re-elected in 2024 for 2025 to 2030.</li>
+          <li><strong>2024 result:</strong> 81,472 votes for Fairid Naparin and running mate Achmad Zaini, per the local election commission.</li>
+          <li><strong>fairid.com:</strong> registered in 2013, now listed on Afternic with a $25,000 buy-it-now price.</li>
+          <li><strong>Name meaning:</strong> no reliable source defines "Fairid" itself.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is Fairid?</h2>
+      <p>Most people who search "fairid" are looking for a person, not a thing. We found no company, financial service, identity product or app called FairID with a working website. The spelling resembles "fair ID", which leads some readers to expect a digital identity tool, but we found none in our checks.</p>
+      <p>The name is spelled one letter away from Farid, an Arabic given name that <a href="https://www.behindthename.com/name/farid" target="_blank" rel="noopener">Behind the Name</a> defines as "unique, precious". Some pages present the two as the same name, but we found no reference work that explains "Fairid" on its own, so any link between them is a reasonable guess rather than an established fact.</p>
+
+      <h2>Who Is Fairid Naparin?</h2>
+      <p>Fairid Naparin is an Indonesian politician from the Golkar Party. <a href="https://en.wikipedia.org/wiki/Fairid_Naparin" target="_blank" rel="noopener">Wikipedia</a> records that he was born on August 28, 1985, in Banjarmasin, South Kalimantan, and became the third mayor of Palangka Raya on September 24, 2018, succeeding Riban Satia. Wikipedia flags its own entry as relying on a single source.</p>
+      <p>His profile on the <a href="https://alumniprofile.undip.ac.id/en/fairid-naparin-en/" target="_blank" rel="noopener">Diponegoro University alumni site</a> gives more detail. He earned a bachelor's degree in economics from Diponegoro University in 2008 and was first elected mayor in 2018 with 50,438 votes. His father, Abdul Razak, was regent of West Kotawaringin from 2000 to 2005. The profile also lists party and community roles, including chairing Golkar's regional board and the Palangka Raya branch of the Indonesian Mosque Council.</p>
+
+      <h2>When Was Fairid Naparin Re-Elected?</h2>
+      <p>Palangka Raya held its mayoral vote in Indonesia's simultaneous regional elections of 2024. The <a href="https://kota-palangkaraya.kpu.go.id/blog/read/penetapan-hasil-penetapan-wakil-kota-dan-wakil-walikota-palangka-raya-terpilih-periode-2025-2030-pemilihan-serentak-tahun-2024" target="_blank" rel="noopener">Palangka Raya election commission (KPU)</a> published a notice on February 7, 2025, naming Fairid Naparin and Achmad Zaini as the elected mayor and deputy mayor for 2025 to 2030, with 81,472 votes. The notice does not give a vote share, so we have not quoted one.</p>
+      <p>Palangka Raya is the capital of Central Kalimantan province on the island of Borneo. As with any local leader, his record is best judged from official city budget documents and completed projects rather than from short profile pages.</p>
+
+      <h2>Who Owns Fairid.com?</h2>
+      <p>The <a href="https://rdap.verisign.com/com/v1/domain/fairid.com" target="_blank" rel="noopener">Verisign registry record</a> shows fairid.com was registered on May 23, 2013, through GoDaddy, and is paid up until May 23, 2028. Its name servers belong to Afternic, a domain marketplace, and the <a href="https://www.afternic.com/domain/fairid.com" target="_blank" rel="noopener">Afternic listing</a> offers the name for $25,000 or best offer. The Wayback Machine holds captures of the address going back to 2004, so an earlier owner held it before the current registration.</p>
+      <p>The .net version is registered too. The <a href="https://rdap.verisign.com/net/v1/domain/fairid.net" target="_blank" rel="noopener">registry record for fairid.net</a> shows a registration on December 15, 2022, through InterNetX, running to December 15, 2026. It did not load a public website when we tried it, and we could not confirm who uses it or for what.</p>
+
+      <h2>How to Judge Pages That Rank for "Fairid"</h2>
+      <p>Several general blogs have published long "Fairid explained" articles that combine a guess at the name's meaning with a biography of the mayor. One we read, dated November 2026, cites the same alumni profile and election notice we used, which is useful. But such pages often add unsourced lists of "priorities" or claims about name meanings found on baby-name sites.</p>
+      <ul>
+        <li>Check biographical facts against the official source, here the KPU notice and the university profile.</li>
+        <li>Treat name meanings without a reference work behind them as opinion.</li>
+        <li>Ignore pages that suggest Fairid is an app, crypto token or ID service unless they link to a real, working product.</li>
+      </ul>
+
+      <h2>Fairid: FAQs</h2>
+      <h3>What is fairid?</h3>
+      <p>A rare given name. The best-known person with it is Fairid Naparin, mayor of Palangka Raya, Indonesia.</p>
+      <h3>Is FairID an app or ID service?</h3>
+      <p>We found no working product by that name. The domain fairid.com is parked and listed for sale.</p>
+      <h3>How old is Fairid Naparin?</h3>
+      <p>He was born on August 28, 1985, which makes him 41 as of December 1, 2026.</p>
+      <h3>Which party is Fairid Naparin in?</h3>
+      <p>The Golkar Party, according to Wikipedia and his university alumni profile.</p>
+      <h3>Does Fairid mean the same as Farid?</h3>
+      <p>The spellings are close, and Farid is an Arabic name meaning "unique, precious", but we found no authoritative source that defines Fairid itself.</p>
+
+      <p><em>Checked on December 1, 2026, against Wikipedia, the Diponegoro University alumni profile, the Palangka Raya KPU election notice, Verisign registry records and the Afternic listing. GBNT has no relationship with Fairid Naparin, the owners of fairid.com or fairid.net, or any site that ranks for the term.</em></p>
+    `
+  },
+  {
+    id: "wenrath-com-review",
+    title: "Wenrath: What Wenrath.com Is, Who Runs It and Why the Name Gets Confused With Wehnrath",
+    seoTitle: "Wenrath: What Wenrath.com Is and Is It Legit?",
+    excerpt: "Wenrath is a news blog registered on November 18, 2026, not a brand or town. We check wenrath.com's owner, posts and dates, and the German village Wehnrath.",
+    category: "Website Reviews",
+    categorySlug: "reviews",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-01T07:00:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1760199789464-7d3989e22758?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "A hand holding a smartphone with a news article open on the screen",
+    isTrending: false,
+    categoryInUrl: true,
+    views: 0,
+    tags: ["Wenrath", "wenrath.com", "Website Review", "Wehnrath", "Content Sites"],
+    content: `
+      <p class="lead">Wenrath is not a word, a brand or a town. Today the name belongs mainly to Wenrath.com, a general news and lifestyle blog whose domain was registered on November 18, 2026, and the spelling is also a common slip for Wehnrath, a small village in western Germany. We checked the site, its domain record, its public WordPress data and the pages that rank for "wenrath" on December 1, 2026.</p>
+
+      <blockquote>
+        <p><strong>Wenrath at a glance:</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> Wenrath.com, a multi-topic WordPress blog with the tagline "Every Story That Matters".</li>
+          <li><strong>Domain:</strong> registered November 18, 2026, through Spaceship, Inc., with Cloudflare name servers.</li>
+          <li><strong>Posts:</strong> 72 in its public WordPress data, all from a single user account.</li>
+          <li><strong>Oldest post date:</strong> October 22, 2026, almost four weeks before the domain was registered.</li>
+          <li><strong>Byline:</strong> "Wenrath Team", with no named editors.</li>
+          <li><strong>Similar real place:</strong> Wehnrath, a village in Reichshof, North Rhine-Westphalia.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is Wenrath?</h2>
+      <p>There is no dictionary meaning for "wenrath", and we found no company, product or notable person with that name. The searches that use it lead to two different things.</p>
+      <p>The first is <a href="https://wenrath.com/" target="_blank" rel="nofollow noopener">Wenrath.com</a>, which describes itself on its About page as "an independent digital magazine". Its menu lists news, politics, world, business, finance, marketing, lifestyle, celebrity, travel, health, food, fitness, entertainment, gaming, sports, technology and crypto.</p>
+      <p>The second is a place with a similar spelling. <a href="https://de.wikipedia.org/wiki/Wehnrath" target="_blank" rel="noopener">Wehnrath</a> is a locality in the municipality of Reichshof, in the Oberbergischer Kreis district of North Rhine-Westphalia, with the postcode 51580. It was first recorded in 1357 under the spelling "Wenegenroede". Anyone searching for an address or company in that area most likely means Wehnrath.</p>
+
+      <h2>When Was Wenrath.com Created?</h2>
+      <p>The <a href="https://rdap.verisign.com/com/v1/domain/wenrath.com" target="_blank" rel="noopener">Verisign registry record</a> shows wenrath.com was registered on November 18, 2026, through Spaceship, Inc., and is paid up until November 18, 2027. The Wayback Machine's first capture of the homepage is from the same day.</p>
+      <p>The site's own WordPress data tells a different story. Its oldest post, a guide to making anonymous phone calls, is dated October 22, 2026. Of its 72 posts, 21 are dated October 2026, 50 are dated November 2026 and one, a celebrity net worth article, was published on the morning of December 1, 2026. Posts dated before the domain existed were either written elsewhere and imported or backdated, so the dates are not a reliable record of when the site began.</p>
+
+      <h2>What Does Wenrath.com Publish?</h2>
+      <p>The mix is wide. Recent headlines include celebrity net worth estimates, short explainers on text slang such as "fr", "tbh" and "ong", a kilograms-to-pounds converter, grammar pieces such as "lay vs lie", caption lists, car maintenance questions and a cluster of articles on oil prices and the Strait of Hormuz. There is also a run of fast-moving technology and markets stories.</p>
+      <p>That pattern, many short pieces aimed at popular search questions across unrelated subjects, is typical of new sites built to collect search traffic quickly. It does not make every article wrong, but it means each claim should be checked against a primary source.</p>
+
+      <h2>Who Runs Wenrath.com?</h2>
+      <p>The site does not name an owner, company or editor. Its public WordPress data shows a single user account behind all 72 posts, displayed as "Wenrath Team". The About page promises fact-checking, labelled opinion and disclosed sponsorship, and the Contact page lists email addresses for tips, corrections and partnerships, but no postal address or named staff.</p>
+      <p>The Write For Us page invites pitches across all sections and says the site does not accept "link-building or promotional posts". We did not find a price list for guest posts.</p>
+
+      <h2>Is Wenrath.com Legit or Safe?</h2>
+      <table>
+        <thead><tr><th>What a credible news site shows</th><th>What we found on wenrath.com</th></tr></thead>
+        <tbody>
+          <tr><td>A named owner or publisher</td><td>None stated</td></tr>
+          <tr><td>Named journalists with biographies</td><td>One shared byline, "Wenrath Team"</td></tr>
+          <tr><td>A publishing history</td><td>Domain registered November 18, 2026</td></tr>
+          <tr><td>Reliable dates</td><td>Oldest post predates the domain by about four weeks</td></tr>
+          <tr><td>Focused coverage</td><td>17 sections, from crypto to celebrity net worth</td></tr>
+        </tbody>
+      </table>
+      <p>We found no malware warnings for the site, and it did not ask us for payment or personal details, so it is safe to browse in the ordinary sense. But it is a weeks-old blog with no named people behind it. For news on markets, health or world events, use outlets that name their reporters and correct errors publicly.</p>
+
+      <h2>Why Do Search Results for "Wenrath" Look Odd?</h2>
+      <p>Before wenrath.com existed, some general blogs were already publishing "Wenrath explained" articles. One we read, dated September 2026, concludes that the term is most likely a misspelling of Wehnrath and is not an established surname or word. That conclusion matches what we found, but such pages are written to rank for unusual search terms rather than to answer a real question, so they pad a one-line answer into a long list of "facts".</p>
+      <p>Google's <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">spam policies</a> describe this kind of content made mainly to attract search clicks as "scaled content abuse". For how we assess similar sites, see our reviews of <a href="/reviews/deshoptec-com-review/">Deshoptec.com</a> and <a href="/articles/magazinepanda-com-review/">MagazinePanda.com</a>.</p>
+
+      <h2>Wenrath: FAQs</h2>
+      <h3>What does wenrath mean?</h3>
+      <p>It has no established meaning. It is the name of a new blog, wenrath.com, and a frequent misspelling of Wehnrath, a village in Reichshof, Germany.</p>
+      <h3>Is Wenrath a real news outlet?</h3>
+      <p>Wenrath.com is a real website, but it is a general blog registered on November 18, 2026, with no named owner or journalists.</p>
+      <h3>Where is Wehnrath?</h3>
+      <p>In the municipality of Reichshof, Oberbergischer Kreis, North Rhine-Westphalia, Germany, postcode 51580.</p>
+      <h3>Is Wenrath a surname?</h3>
+      <p>We found no reliable record of Wenrath as an established family name. Genealogy searches should start with spellings such as Wehnrath and check original records.</p>
+
+      <p><em>Checked on December 1, 2026, against the Verisign registry record, the Wayback Machine, wenrath.com's own pages and public WordPress data, and German Wikipedia's entry on Wehnrath. GBNT has no relationship with wenrath.com. We will update this review if the site responds or changes.</em></p>
+    `
+  },
+  {
+    id: "seo-by-highsoftware99-com",
+    title: "seo by highsoftware99.com: The Google Autocomplete Service Behind the Search Phrase",
+    seoTitle: "seo by highsoftware99.com: What It Is and Is It Legit?",
+    excerpt: "seo by highsoftware99.com is the site's own autocomplete showcase. It sells Google suggestion placement in hours, names no owner and was offline.",
+    category: "Website Reviews",
+    categorySlug: "reviews",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-01T06:40:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1586125674857-4eb86880905d?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Computer screen showing a Google search page",
+    isTrending: false,
+    categoryInUrl: true,
+    views: 0,
+    tags: ["HighSoftware99", "SEO Services", "Google Autocomplete", "Website Review", "Search Spam"],
+    content: `
+      <p class="lead">"seo by highsoftware99.com" is not an SEO tool or a known agency. It is a phrase the site highsoftware99.com itself showcased as proof that it can plant keywords in Google's autocomplete suggestions "within just 3 to 12 hours". The site names no company, gives only Telegram and WhatsApp contacts, publishes no prices, and was not loading when we checked on December 1, 2026. We reviewed its domain record, its only archived copy and the pages now ranking for the phrase.</p>
+
+      <blockquote>
+        <p><strong>seo by highsoftware99.com at a glance:</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> a one-page site selling "Google Auto Complete / ATC" services, meaning getting a phrase to appear in Google's search suggestions.</li>
+          <li><strong>Main claim:</strong> "The best way to boost keywords through autocomplete search / ATC within just 3 to 12 hours."</li>
+          <li><strong>Domain:</strong> registered November 23, 2025, through NameCheap, and paid up to November 23, 2027.</li>
+          <li><strong>Status on December 1, 2026:</strong> not loading; both addresses returned a Cloudflare 525 connection error.</li>
+          <li><strong>Owner:</strong> not stated. Contact was by Telegram and WhatsApp only.</li>
+          <li><strong>Verdict:</strong> unverifiable claims, no named business and a method that works against how Google says autocomplete should work. Do not pay for it.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is highsoftware99.com?</h2>
+      <p>When we tried <a href="https://highsoftware99.com/" target="_blank" rel="nofollow noopener">highsoftware99.com</a> and its www version on December 1, 2026, both returned Cloudflare error 525, which means the server behind Cloudflare was not completing a secure connection. The site was effectively offline.</p>
+      <p>The only copy in the Wayback Machine is from <a href="https://web.archive.org/web/20260221151232/https://highsoftware99.com/" target="_blank" rel="noopener">February 21, 2026</a>. It is a single-page React app built with Hostinger's Horizons AI site builder: the page title is still the default "Vite + React", and its images load from Hostinger's Horizons CDN. It also carries a Meta (Facebook) advertising pixel.</p>
+      <p>The headline reads "BEST SEO SERVICES FOR GOOGLE AUTO COMPLETE / ATC SERVICES" and the brand line is "SEO Instant Google Auto Complete by Highsoftware99". The rest of the page is generic agency copy: "Award-Winning Creative Agency", services from web design to social media, unnamed testimonials such as "Our online sales increased by a staggering 200% in just one quarter!", and portfolio pieces for a banking app and a fintech dashboard with no client names.</p>
+
+      <h2>Where Does "seo by highsoftware99.com" Come From?</h2>
+      <p>From the site itself. Its "Trusted by Search Engine" section showed an image described in the page code as a "Google Autocomplete screenshot showing 'seo by highsoftware99.com'", captioned "Witness our top ranking directly in Google's autocomplete suggestions." A second screenshot claimed a place in suggestions for "seo service" in India.</p>
+      <p>In other words, the search phrase people now type is the site's own demonstration. Once a phrase like that shows up in Google's suggestions, curious searchers click it, and other sites write pages to catch that traffic. A <a href="https://www.ranktracker.com/blog/highsoftware99-com/" target="_blank" rel="noopener">Ranktracker article dated July 27, 2026</a> estimated around 185,000 monthly searches for "seo service highsoftware99.com" and about 68,000 for "seo instant appear highsoftware99.com", mostly from India, while warning these are third-party estimates rather than real analytics.</p>
+
+      <h2>What About "SEO Instant Appear HighSoftware99.com"?</h2>
+      <p>That phrase belongs to the same wave. Several blogs and a Google Sites page now publish long articles under titles like "SEO Instant Appear HighSoftware99.com", describing it as a fast-indexing "strategy" or "framework". We found none that tested the service. One of them, <a href="https://perplexityaimagazine.com/blog/seo-instant-appear-highsoftware99-com/" target="_blank" rel="noopener">Perplexity AI Magazine</a> (an independent site not affiliated with Perplexity AI), says plainly that its piece "did not include hands-on testing of HighSoftware99.com".</p>
+      <p>The archived highsoftware99.com page itself did not mention fast indexing or any "instant appear" product. Apart from generic agency services, its only specific offer was autocomplete placement.</p>
+
+      <h2>Is seo by highsoftware99.com Legit?</h2>
+      <table>
+        <thead><tr><th>What a credible SEO business shows</th><th>What we found on highsoftware99.com</th></tr></thead>
+        <tbody>
+          <tr><td>A named company and address</td><td>None</td></tr>
+          <tr><td>Published prices or terms</td><td>None; Telegram and WhatsApp contact only</td></tr>
+          <tr><td>Verifiable clients and results</td><td>Unnamed testimonials and template portfolio items</td></tr>
+          <tr><td>A working website</td><td>Offline on December 1, 2026</td></tr>
+          <tr><td>Methods within search engine rules</td><td>Autocomplete placement in hours, method not explained</td></tr>
+        </tbody>
+      </table>
+      <p>Google's <a href="https://support.google.com/websearch/answer/7368877" target="_blank" rel="noopener">help page on autocomplete</a> says predictions "reflect real searches that have been done on Google" and that enforcement teams remove predictions that break its policies. A service promising to put a chosen phrase into those suggestions within hours does not explain how it does so, and we could not verify that it works or lasts. Google's <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">spam policies</a> treat techniques used to manipulate its search systems as spam.</p>
+      <p>We found no complaints proving fraud, but we also found no named person, company, invoice terms or independent evidence of results. Paying an anonymous contact through a messaging app leaves you with no recourse. If you want faster visibility, Google's own tools, such as Search Console and a clean sitemap, are free. For another agency check, see our review of <a href="/reviews/glorvix-seo-agency-usa-review/">Glorvix</a>.</p>
+
+      <h2>seo by highsoftware99.com: FAQs</h2>
+      <h3>What does "seo by highsoftware99.com" mean?</h3>
+      <p>It is the phrase highsoftware99.com displayed as proof that it could get keywords into Google's autocomplete suggestions. It is not a separate product.</p>
+      <h3>What does highsoftware99.com sell?</h3>
+      <p>Its archived page sold "Google Auto Complete / ATC" placement, claiming results within 3 to 12 hours. No prices were listed.</p>
+      <h3>Who owns highsoftware99.com?</h3>
+      <p>The site does not say. The registry record shows only that it was registered through NameCheap on November 23, 2025.</p>
+      <h3>Is highsoftware99.com working?</h3>
+      <p>Not when we checked on December 1, 2026. Both addresses returned a Cloudflare 525 error.</p>
+      <h3>Is "SEO Instant Appear HighSoftware99.com" a real tool?</h3>
+      <p>We found no such tool on the site. The phrase appears mainly on third-party blog posts that did not test the service.</p>
+
+      <p><em>Checked on December 1, 2026, against the Verisign registry record, the Wayback Machine capture of February 21, 2026, a live check of the site, and third-party pages ranking for the phrase. GBNT has no relationship with highsoftware99.com and did not contact or pay it.</em></p>
+    `
+  },
+  {
+    id: "bumpdots-com-review",
+    title: "bumpdots.com Review: Who Runs Bumpdots and Does It Sell Sponsored Posts?",
+    seoTitle: "bumpdots.com Review: Owner, Posts and Sponsored Content",
+    excerpt: "bumpdots.com review: 454 posts since May 2024, nearly all under Kavin Paul, branded content for sale and casino posts despite a no-gambling policy.",
+    category: "Website Reviews",
+    categorySlug: "reviews",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-01T06:30:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1484788984921-03950022c9ef?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Laptop computer beside a coffee mug",
+    isTrending: false,
+    categoryInUrl: true,
+    views: 0,
+    tags: ["Bumpdots", "Website Review", "Sponsored Content", "Guest Posting", "Content Sites"],
+    content: `
+      <p class="lead">bumpdots.com is Bumpdots, a general-interest WordPress "online magazine" founded and almost entirely written under the byline Kavin Paul, with 454 posts since May 2024 on everything from AI and crypto to pets, casinos and buying TikTok likes. It offers branded content and native advertising, with prices only on request, and it is not a seller of tactile bump dots. We checked the site, its public WordPress data, its domain record and its archive history on December 1, 2026.</p>
+
+      <blockquote>
+        <p><strong>bumpdots.com at a glance:</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> a multi-topic blog styled "Bumpdots Digital Media Publication", with more than 20 categories.</li>
+          <li><strong>Posts:</strong> 454 in its public WordPress data: 130 dated 2024, 220 dated 2025 and 104 dated 2026. The newest is dated November 26, 2026.</li>
+          <li><strong>Domain:</strong> registered May 13, 2024, through GoDaddy, and paid up to May 13, 2030.</li>
+          <li><strong>Author:</strong> two WordPress accounts named "Kavin Paul" and one named "mansi". Of the latest 100 posts, 98 are under Kavin Paul.</li>
+          <li><strong>Advertising:</strong> branded content and native advertising offered; pricing by email only.</li>
+          <li><strong>Verdict:</strong> an active one-person content site that sells placements. Its policies promise more than its content delivers.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is bumpdots.com?</h2>
+      <p>The homepage of <a href="https://www.bumpdots.com/" target="_blank" rel="nofollow noopener">bumpdots.com</a> calls itself the "Official Site of Bumpdots Digital Media Publication". It runs on WordPress with the NewsBerry theme and has categories for tech, AI, gaming, digital marketing, crypto, stocks, trading, business, education, health, pets, home improvement, law, travel, sports, real estate, automotive, biography, food and fashion, plus a Casino category.</p>
+      <p>Recent headlines show the range: a German-and-English post on lactose intolerance pills, compliance costs for AI investment apps, backup power before an ice storm, private cruise ships, keeping casino sites fast during tournament traffic, and "Things to Know Before You Buy TikTok Likes".</p>
+      <p>The site's <a href="https://www.bumpdots.com/about-bumpdots-com-publication/" target="_blank" rel="nofollow noopener">About page</a> also stresses what it is not. It says Bumpdots does not make or sell tactile bump dots, Braille labels or other accessibility products, which is what many people searching the name may expect.</p>
+
+      <h2>Who Runs bumpdots.com?</h2>
+      <p>The About page says Bumpdots was founded by Kavin Paul, described as a publisher, copywriter and digital media strategist with experience in search engine optimization, who serves as Editor-in-Chief. No company, registered business or postal address is given. The <a href="https://www.bumpdots.com/contact-bumpdots/" target="_blank" rel="nofollow noopener">Contact page</a> offers an email address and a contact form, and gives office hours in US Eastern time.</p>
+      <p>The public WordPress user list has three accounts: two named "Kavin Paul" (one of them using the username "admin") and one named "mansi". The homepage also links to a second "About Us" address, which returned "page not found" when we checked.</p>
+
+      <h2>How Old Is bumpdots.com?</h2>
+      <p>The <a href="https://rdap.verisign.com/com/v1/domain/bumpdots.com" target="_blank" rel="noopener">Verisign registry record</a> shows the domain was registered on May 13, 2024. The Wayback Machine saw the address once before that, in November 2021, when it returned an error page. The first captures after registration date from May 23, 2024, and an <a href="https://web.archive.org/web/20240803124106/https://www.bumpdots.com/" target="_blank" rel="noopener">August 2024 capture</a> shows the "Bump Dots" site.</p>
+      <p>The site's oldest posts are dated May 22, 2024, nine days after registration. Nineteen posts carry that date, and the first three were published within a minute of each other, on a VIP website plugin, a Pokemon Go accessory and "ATL Wings". That pattern points to a batch upload of ready-made articles rather than a newsroom.</p>
+
+      <h2>Does bumpdots.com Sell Sponsored Posts?</h2>
+      <p>It offers paid placements but does not publish a price list. The Contact page says Bumpdots works with brands on "customized branded content, native advertising campaigns, and strategic media integrations" and invites them to request a media kit, traffic figures or "placement pricing" by email. There is no "write for us" page; that address returned "page not found".</p>
+      <p>The <a href="https://www.bumpdots.com/editorial-policy/" target="_blank" rel="nofollow noopener">Editorial &amp; Contributor Policy</a> says sponsored content is "clearly disclosed", that outbound links may get nofollow or sponsored tags, and that the site does not allow links to "gambling portals". It also says it rejects articles "created primarily for link building". Yet the site has a Casino category with 18 posts and a post advising readers on buying TikTok likes. Readers should weigh the policy against what is actually published.</p>
+      <p>For buyers, Google's <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">spam policies</a> treat paid links that pass ranking credit as link spam.</p>
+
+      <h2>Is bumpdots.com Legit?</h2>
+      <table>
+        <thead><tr><th>What a credible site shows</th><th>What we found on bumpdots.com</th></tr></thead>
+        <tbody>
+          <tr><td>A named owner or company</td><td>A named founder, Kavin Paul; no company or address</td></tr>
+          <tr><td>Several named authors</td><td>98 of the latest 100 posts under one name</td></tr>
+          <tr><td>About and Contact pages</td><td>Present, though one linked About page is missing</td></tr>
+          <tr><td>Content that matches its policy</td><td>Casino posts despite a stated ban on gambling links</td></tr>
+          <tr><td>Regular publishing</td><td>Yes, newest post November 26, 2026</td></tr>
+        </tbody>
+      </table>
+      <p>Bumpdots is a real, active website and we found nothing that asks readers for payment or personal data. But it is effectively one person publishing across more than 20 unrelated topics, with paid placements on offer. Treat its finance, health and legal articles as general reading only. For similar reviews, see <a href="/reviews/deshoptec-com-review/">Deshoptec.com</a> and <a href="/articles/sparkpressfusion-com-review/">SparkPressFusion.com</a>.</p>
+
+      <h2>bumpdots.com: FAQs</h2>
+      <h3>What is bumpdots.com?</h3>
+      <p>A WordPress blog called Bumpdots that covers tech, finance, business, lifestyle and more, with 454 posts as of December 1, 2026.</p>
+      <h3>Does bumpdots.com sell tactile bump dots?</h3>
+      <p>No. Its About page says it is only a publication and does not sell accessibility products.</p>
+      <h3>Who owns bumpdots.com?</h3>
+      <p>The site says it was founded by Kavin Paul, its Editor-in-Chief. No company is named.</p>
+      <h3>Can you buy a post on bumpdots.com?</h3>
+      <p>The Contact page offers branded content and native advertising, with pricing sent on request.</p>
+
+      <p><em>Checked on December 1, 2026, against the Verisign registry record, the Wayback Machine, and the site's own pages and public WordPress data. GBNT has no relationship with bumpdots.com.</em></p>
+    `
+  },
+  {
+    id: "mymakeup-com-review",
+    title: "mymakeup.com: Why the 2003 Domain Now Redirects to Korean Brand MustaeV's Store",
+    seoTitle: "mymakeup.com: What It Is and Where It Redirects",
+    excerpt: "mymakeup.com has no content of its own: it redirects to themustaev.com, the store of Korean cosmetics brand MustaeV. Its history and what to know.",
+    category: "Website Reviews",
+    categorySlug: "reviews",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-01T06:20:00Z",
+    readTime: "4 min read",
+    image: "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Close-up of assorted cosmetics products",
+    isTrending: false,
+    categoryInUrl: true,
+    views: 0,
+    tags: ["MyMakeup", "MustaeV", "Website Review", "Korean Beauty", "Domain History"],
+    content: `
+      <p class="lead">mymakeup.com is not a makeup blog or a shop of its own: when we visited on December 1, 2026, the address simply redirected to themustaev.com, the global online store of the South Korean cosmetics brand MustaeV. The domain has existed since 2003 and has been tied to MustaeV for most of the last decade. We checked the redirect, both domains' registry records and the archive history on December 1, 2026.</p>
+
+      <blockquote>
+        <p><strong>mymakeup.com at a glance:</strong></p>
+        <ul>
+          <li><strong>What it does now:</strong> redirects visitors to themustaev.com, the "MustaeV Global" cosmetics store.</li>
+          <li><strong>Domain:</strong> registered July 11, 2003, through OnlineNIC, and paid up to July 11, 2027.</li>
+          <li><strong>Store operator:</strong> MTMCO INC. (MustaeV Head Office), Seoul, according to the store's footer.</li>
+          <li><strong>History:</strong> a placeholder page in 2003, a Korean hosting holding page around 2012 to 2014, then a frame loading MustaeV's site from at least 2017.</li>
+          <li><strong>Not to be confused with:</strong> Makeup.com, a separate beauty content site.</li>
+          <li><strong>Verdict:</strong> an old domain used as a pointer to a real brand's store. Shop on the brand site directly.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is mymakeup.com?</h2>
+      <p>Today, mymakeup.com has no content. A plain web request to the address returns a redirect to <a href="https://www.themustaev.com/" target="_blank" rel="nofollow noopener">themustaev.com</a>, and a secure (HTTPS) request to mymakeup.com timed out in our test. Anyone typing the address ends up on the MustaeV Global store.</p>
+      <p>That store sells MustaeV's own makeup and tools, priced in US dollars. On the day we checked it listed, for example, the Skinnyfit Cover Lasting Foundation at USD 33.00, the Hydra Silky Makeup Base at USD 33.00 and the Coverfit Pot Concealer at USD 22.00, each with a small discount. It has the usual account, cart, order tracking, returns and customer service pages, in English and Korean.</p>
+
+      <h2>Who Is Behind mymakeup.com?</h2>
+      <p>The <a href="https://rdap.verisign.com/com/v1/domain/mymakeup.com" target="_blank" rel="noopener">Verisign registry record</a> lists only the registrar, OnlineNIC, not the owner. Its name servers belong to a Korean DNS provider. The redirect and the archive history (below) strongly suggest the domain is held by MustaeV or someone working with it, but the registry record does not confirm that.</p>
+      <p>The store it points to is clearly identified. Its footer names the company as MTMCO INC. (MustaeV Head Office), gives a CEO, On Yoon Seong, an address in Seongdong-gu, Seoul, a Korean business registration number and a mail-order (e-commerce) permit numbered 2015-Seoul Seongdong-0287. It says the store is hosted by Cafe24 Corp. The <a href="https://rdap.verisign.com/com/v1/domain/themustaev.com" target="_blank" rel="noopener">themustaev.com domain</a> was registered on July 17, 2013, also through OnlineNIC.</p>
+
+      <h2>How Old Is mymakeup.com?</h2>
+      <p>The domain was registered on July 11, 2003. The Wayback Machine's <a href="https://web.archive.org/web/20030831220121/http://www.mymakeup.com:80/" target="_blank" rel="noopener">first capture</a>, from August 31, 2003, shows a bare placeholder page repeating "Information and resources for my makeup", a common sign of a domain held for its name rather than its content.</p>
+      <p>Captures from 2012 to 2014 show a "Hanbiro Service" holding page from a Korean hosting company. From at least <a href="https://web.archive.org/web/20170218105202/http://www.mymakeup.com/" target="_blank" rel="noopener">February 2017</a>, the page was titled "Must have items for My Makeup" and loaded MustaeV's website inside a frame. A January 2024 capture shows a Korean notice that a MustaeV shop built on the MakeShop platform was no longer operating, with a service expiry date of January 1, 2022. The redirect to themustaev.com is the latest arrangement.</p>
+
+      <h2>Is mymakeup.com Safe to Use?</h2>
+      <p>Mymakeup.com itself does not collect anything; it only forwards visitors. The store it forwards to names its company, registration and permit numbers, which is more than most small online shops publish.</p>
+      <p>Two things are worth knowing. First, when we checked, the store's homepage still showed some unfinished template text, including Korean instructions to the site editor and a placeholder bank account section filled with zeros. That looks like an unedited template rather than anything harmful, but do not use bank details from that block. Second, because mymakeup.com is only a redirect, it is safer to type the brand's own address, themustaev.com, or to buy MustaeV products from a retailer you already trust.</p>
+      <p>If you were looking for beauty tips rather than a shop, you may have meant <a href="https://www.makeup.com/about" target="_blank" rel="noopener">Makeup.com</a>, a separate content site. For other domain checks, see our review of <a href="/reviews/voozon-com-review/">Voozon.com</a>.</p>
+
+      <h2>mymakeup.com: FAQs</h2>
+      <h3>What is mymakeup.com?</h3>
+      <p>An old domain, registered in 2003, that now redirects to themustaev.com, the global store of Korean cosmetics brand MustaeV.</p>
+      <h3>Does mymakeup.com sell makeup?</h3>
+      <p>Not directly. It forwards visitors to the MustaeV Global store, which sells the brand's foundations, primers, concealers and tools in US dollars.</p>
+      <h3>Who runs the store mymakeup.com points to?</h3>
+      <p>The store footer names MTMCO INC. (MustaeV Head Office) in Seoul, with a Korean business registration and e-commerce permit.</p>
+      <h3>Is mymakeup.com the same as Makeup.com?</h3>
+      <p>No. They are unrelated sites.</p>
+
+      <p><em>Checked on December 1, 2026, against the Verisign registry records for mymakeup.com and themustaev.com, the Wayback Machine, and the live redirect and store pages. GBNT has no relationship with mymakeup.com, MustaeV or MTMCO INC.</em></p>
+    `
+  },
+  {
+    id: "thetechyx-com-review",
+    title: "thetechyx.com Review: A New Tech Blog With 13 Posts and a Gambling-Site Past",
+    seoTitle: "thetechyx.com Review: Is TheTechyX Legit?",
+    excerpt: "thetechyx.com review: registered Dec 31, 2025, 13 posts in October 2026, free tools, clear ad rules and a domain once used by a slot site.",
+    category: "Website Reviews",
+    categorySlug: "reviews",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-01T06:10:00Z",
+    readTime: "4 min read",
+    image: "https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Open laptop on a table near a cup",
+    isTrending: false,
+    categoryInUrl: true,
+    views: 0,
+    tags: ["TheTechyX", "Website Review", "Tech Blogs", "Domain History", "Sponsored Content"],
+    content: `
+      <p class="lead">thetechyx.com is TheTechyX, a new plain-English tech blog with free browser tools, but it is very young: the domain was registered on December 31, 2025, it holds only 13 posts, all published between October 17 and October 29, 2026, and earlier owners of the same address ran an Indonesian online slot gambling site on it. We checked the site, its public WordPress data, its domain record and its archive history on December 1, 2026.</p>
+
+      <blockquote>
+        <p><strong>thetechyx.com at a glance:</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> a WordPress site called "TheTechy X" offering tech news, reviews, how-to guides and four free browser tools.</li>
+          <li><strong>Posts:</strong> 13 in its public WordPress data, all by one author account. The oldest is dated October 17, 2026, the newest October 29, 2026.</li>
+          <li><strong>Byline:</strong> Ethan Wilson.</li>
+          <li><strong>Domain:</strong> registered December 31, 2025, through Hosting Concepts B.V. (Registrar.eu). It is paid only until December 31, 2026.</li>
+          <li><strong>Past use:</strong> Wayback Machine captures from 2023 and 2025 show an Indonesian slot gambling site on the domain.</li>
+          <li><strong>Verdict:</strong> a small, tidy new blog with clear policies but no track record. Too new to judge as a source.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is thetechyx.com?</h2>
+      <p>The homepage of <a href="https://thetechyx.com/" target="_blank" rel="nofollow noopener">thetechyx.com</a> describes itself as "Tech News, Reviews &amp; How-Tos Without the Jargon". Its posts so far are explainers: how long a password should be, why a 1TB drive shows 931GB, Mbps versus MB/s, what to do now that Windows 10 support has ended, plus guides to machine learning, generative AI and conversational AI.</p>
+      <p>It also offers four free tools that run in the browser: a strong password generator, a download time calculator, a screen PPI calculator and a data storage converter. The About page says nothing typed into them is sent to the site. The section pages for Tech News, AI, Gadgets, How-To, Apps &amp; Software and Reviews were still marked "Coming soon" when we checked.</p>
+
+      <h2>Who Runs thetechyx.com?</h2>
+      <p>The site does not name a company or owner. The homepage byline is Ethan Wilson, and the <a href="https://thetechyx.com/about-us/" target="_blank" rel="nofollow noopener">About</a>, <a href="https://thetechyx.com/contact-us/" target="_blank" rel="nofollow noopener">Contact</a> and Advertise pages all give a single free webmail address in that writer's name. There is no postal address or company registration.</p>
+      <p>The site's WordPress user list is blocked to the public, but its post data shows every one of the 13 posts comes from the same author account.</p>
+
+      <h2>When Was thetechyx.com Created?</h2>
+      <p>The <a href="https://rdap.verisign.com/com/v1/domain/thetechyx.com" target="_blank" rel="noopener">Verisign registry record</a> shows thetechyx.com was registered on December 31, 2025, through Hosting Concepts B.V., trading as Registrar.eu, and is paid up only to December 31, 2026, one month after our check.</p>
+      <p>The address had earlier lives. The Wayback Machine first saw it on December 27, 2021. A <a href="https://web.archive.org/web/20220219191013/https://thetechyx.com/" target="_blank" rel="noopener">February 2022 capture</a> shows an empty WordPress install with a default "Hello world!" post. Captures from <a href="https://web.archive.org/web/20231203031322/https://thetechyx.com/" target="_blank" rel="noopener">December 2023</a> and February 2025 show "GUDANG138", an Indonesian-language online slot and casino site. The current tech blog first appears in captures from July 2026.</p>
+      <p>Nothing suggests the current owner ran the gambling site. The domain appears to have lapsed and been registered again at the end of 2025. But the history matters for anyone buying links on the site, because search engines may still associate the address with gambling spam.</p>
+
+      <h2>Does thetechyx.com Accept Guest Posts or Sponsored Content?</h2>
+      <p>Yes, on stated terms. The <a href="https://thetechyx.com/write-for-us/" target="_blank" rel="nofollow noopener">Write for Us page</a> asks for original articles of 1,000 to 2,000 words, allows "one relevant author link", and bans links to pirated software, gambling, adult, loan or misleading sites. Writers must disclose if they are paid by a company they mention.</p>
+      <p>The <a href="https://thetechyx.com/advertise/" target="_blank" rel="nofollow noopener">Advertise page</a> offers display ads, "sponsored articles and explainers", newsletter sponsorship and sponsorship of its free tools. It says all sponsored content is labelled "Sponsored" or "Advertisement" and that brands cannot buy a positive review. No prices are published; rates are given by email.</p>
+
+      <h2>Is thetechyx.com Legit?</h2>
+      <table>
+        <thead><tr><th>What a credible site shows</th><th>What we found on thetechyx.com</th></tr></thead>
+        <tbody>
+          <tr><td>A named owner or company</td><td>None; one named writer and a webmail address</td></tr>
+          <tr><td>About, Contact and policy pages</td><td>Present, including editorial, advertising and privacy pages</td></tr>
+          <tr><td>Sponsored-content labelling</td><td>Promised on the Advertise page</td></tr>
+          <tr><td>Track record</td><td>13 posts over 13 days in October 2026</td></tr>
+          <tr><td>Domain history</td><td>Registered December 2025; previously a gambling site</td></tr>
+        </tbody>
+      </table>
+      <p>TheTechyX looks like a genuine attempt at a small tech blog, and its policies on sponsored content and safe links are clearer than most sites we review. We found nothing that asks readers for payment or personal data. But with 13 posts, no new articles since October 29, 2026, and a domain that is due for renewal at the end of December, it has no track record yet. For comparison, see our reviews of <a href="/reviews/deshoptec-com-review/">Deshoptec.com</a> and <a href="/articles/quikconsole-com-review/">QuikConsole.com</a>.</p>
+
+      <h2>thetechyx.com: FAQs</h2>
+      <h3>What is thetechyx.com?</h3>
+      <p>A new WordPress tech blog called TheTechyX with 13 explainer posts and four free browser tools.</p>
+      <h3>Who writes for TheTechyX?</h3>
+      <p>All 13 posts come from one author account, shown on the homepage as Ethan Wilson. No company is named.</p>
+      <h3>Is thetechyx.com a gambling site?</h3>
+      <p>Not now. Archived captures from 2023 and 2025 show an Indonesian slot site on the domain before its current registration on December 31, 2025.</p>
+      <h3>Does thetechyx.com sell sponsored posts?</h3>
+      <p>Its Advertise page offers sponsored articles, newsletter and tool sponsorships, and says they are labelled. Prices are not published.</p>
+
+      <p><em>Checked on December 1, 2026, against the Verisign registry record, the Wayback Machine, and the site's own pages and public WordPress data. GBNT has no relationship with thetechyx.com.</em></p>
+    `
+  },
+  {
+    id: "digitalconnectmag-com-review",
+    title: "digitalconnectmag.com Review: Who Runs Digital Connect Mag and How It Sells Guest Posts",
+    seoTitle: "digitalconnectmag.com Review: Owner, Age and Guest Posts",
+    excerpt: "digitalconnectmag.com review: 1,958 posts, a domain reused since 2006, a Bangkok address and open guest posts sold as backlinks. What we verified.",
+    category: "Website Reviews",
+    categorySlug: "reviews",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-01T06:00:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1499914485622-a88fac536970?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Person working on a laptop computer",
+    isTrending: false,
+    categoryInUrl: true,
+    views: 0,
+    tags: ["Digital Connect Mag", "Website Review", "Guest Posting", "Tech Blogs", "Domain History"],
+    content: `
+      <p class="lead">digitalconnectmag.com is the home of Digital Connect Mag, a WordPress tech and business blog with almost 2,000 posts that openly accepts guest posts and "blog advertising" and tells writers a guest post "will be counted as a natural backlink". It names an editorial team and gives a Bangkok office address, but it publishes no prices and no company registration. We checked the site, its public WordPress data, its domain record and its archive history on December 1, 2026.</p>
+
+      <blockquote>
+        <p><strong>digitalconnectmag.com at a glance:</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> a multi-topic blog titled "Digital Connect Mag: Tech, Biz and IT", covering software, business, fintech, crypto, AI, gaming and social media.</li>
+          <li><strong>Posts:</strong> 1,958 in its public WordPress data. The newest is dated November 30, 2026.</li>
+          <li><strong>Domain:</strong> current registration began November 17, 2013, through NameSilo, and runs to November 17, 2027.</li>
+          <li><strong>Earlier history:</strong> the name was used by a different "Digital Connect" news site in 2006, before the current registration.</li>
+          <li><strong>Guest posts:</strong> accepted. No prices are published; writers and advertisers are asked to email.</li>
+          <li><strong>Verdict:</strong> a long-running, active blog that is partly a guest-post and link marketplace. Read it as a mix of editorial and paid content.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is digitalconnectmag.com?</h2>
+      <p>The homepage of <a href="https://www.digitalconnectmag.com/" target="_blank" rel="nofollow noopener">digitalconnectmag.com</a> runs on WordPress with the Elementor page builder. Its menu covers software, apps, business, crypto, finance, AI, gaming, social media, "how to" guides and IP address explainers. Recent headlines include a guide to down payments on investment property, a piece on smart contract security audits, a list of SEO agencies and a guide to Discord upload limits.</p>
+      <p>The menu also has a "Websites" section with lists of free movie streaming, anime, manga and sports streaming sites and a "Torrents &amp; Proxies" page. Lists like these often point readers to unlicensed streams, so treat that section with care and use licensed services instead.</p>
+      <p>The site's <a href="https://www.digitalconnectmag.com/about/" target="_blank" rel="nofollow noopener">About page</a> says it was designed for "Alpha Geeks" and online streamers, and then describes a mission built around digital privacy and online security, which is a narrower focus than the content mix suggests.</p>
+
+      <h2>Who Runs Digital Connect Mag?</h2>
+      <p>The site does not name a company or legal owner. Its <a href="https://www.digitalconnectmag.com/meet-our-team/" target="_blank" rel="nofollow noopener">Meet Our Team</a> page lists "Shawn" as Chief Editor and "Daniel" as Editor, plus technical and news writers including Aliu Isa, Anshul and Tom, each with a short biography. The About, Contact and Advertise pages all give the same office address in Bangkok, Thailand, and a contact email.</p>
+      <p>The public WordPress user list shows 16 author accounts. Besides the team, they include names such as Anna Odrynska, Andrey Davidov, Anthony Bergs and Artjoms Blazko. Several of these bylines appear on software and agency round-ups, which is typical of contributed or sponsored posts.</p>
+
+      <h2>How Old Is digitalconnectmag.com?</h2>
+      <p>The <a href="https://rdap.verisign.com/com/v1/domain/digitalconnectmag.com" target="_blank" rel="noopener">Verisign registry record</a> shows the current registration started on November 17, 2013, with NameSilo as registrar.</p>
+      <p>The domain is older than that. The <a href="https://web.archive.org/web/20060320011831/http://www.digitalconnectmag.com/" target="_blank" rel="noopener">Wayback Machine's earliest captures</a>, from February and March 2006, show a site called "Digital Connect" carrying trade technology news, and a 2011 capture shows a TechWeb maintenance page. That was a different publication. A <a href="https://web.archive.org/web/20140109103604/http://www.digitalconnectmag.com/" target="_blank" rel="noopener">January 2014 capture</a> shows a fresh WordPress install titled "Digital Connect Mag" with a default "Hello world!" post dated December 6, 2013, which is the start of the current site.</p>
+      <p>The oldest post now in the site's WordPress data is dated April 2, 2021, so older posts from 2014 to 2020 appear to have been removed or are not public.</p>
+
+      <h2>Does digitalconnectmag.com Sell Guest Posts?</h2>
+      <p>It openly invites them. The <a href="https://www.digitalconnectmag.com/write-for-us/" target="_blank" rel="nofollow noopener">Write for Us page</a> says the site "is open to guest posts and blog advertising now" and that it is "here for blog writers who are looking for reliable backlinks". It adds that "a guest post will be counted as a natural backlink" and that published articles stay "on our site forever".</p>
+      <p>The <a href="https://www.digitalconnectmag.com/advertise/" target="_blank" rel="nofollow noopener">Advertise page</a> asks interested advertisers to email and promises a reply within 24 hours. Neither page lists prices, and we did not contact the site to request a rate card.</p>
+      <p>Buyers should know that Google's <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">spam policies</a> treat buying or selling links that pass ranking credit as link spam. A paid post is not "natural" in Google's terms unless the link is marked as sponsored or nofollow.</p>
+
+      <h2>Is digitalconnectmag.com Legit?</h2>
+      <table>
+        <thead><tr><th>What a credible site shows</th><th>What we found on digitalconnectmag.com</th></tr></thead>
+        <tbody>
+          <tr><td>A named owner or company</td><td>No company named; an office address in Bangkok</td></tr>
+          <tr><td>Named editors</td><td>Yes, a team page with first names and short bios</td></tr>
+          <tr><td>About and Contact pages</td><td>Both present</td></tr>
+          <tr><td>Clear line between editorial and paid content</td><td>Guest posts and "blog advertising" offered as backlinks; neither page mentions labelling them</td></tr>
+          <tr><td>Regular publishing</td><td>Yes, 1,958 posts, newest November 30, 2026</td></tr>
+        </tbody>
+      </table>
+      <p>Digital Connect Mag is a real, active website, and we found no sign that it asks readers for payment or personal details. But its business model clearly includes selling posts and links, so some articles are likely to be written for the benefit of the brands they mention. Cross-check any software, finance or crypto advice with an independent source. For similar checks, see our reviews of <a href="/reviews/deshoptec-com-review/">Deshoptec.com</a> and <a href="/articles/magazinepanda-com-review/">MagazinePanda.com</a>.</p>
+
+      <h2>digitalconnectmag.com: FAQs</h2>
+      <h3>What is digitalconnectmag.com?</h3>
+      <p>A WordPress blog called Digital Connect Mag that covers technology, business, finance, crypto and gaming, with 1,958 posts as of December 1, 2026.</p>
+      <h3>Who owns Digital Connect Mag?</h3>
+      <p>No company is named. The site lists an editorial team led by "Shawn" as Chief Editor and an office address in Bangkok, Thailand.</p>
+      <h3>Does digitalconnectmag.com accept guest posts?</h3>
+      <p>Yes. Its Write for Us page invites guest posts and "blog advertising" and describes the result as a backlink. Prices are given only by email.</p>
+      <h3>How old is the site?</h3>
+      <p>The current registration dates from November 17, 2013, and the current blog first appears in the Wayback Machine in January 2014. A different "Digital Connect" site used the name in 2006.</p>
+
+      <p><em>Checked on December 1, 2026, against the Verisign registry record, the Wayback Machine, and the site's own pages and public WordPress data. GBNT has no relationship with digitalconnectmag.com and did not buy or request any placement.</em></p>
+    `
+  },
+  {
     id: "landscape-designer-mercer-island",
     title: "Landscape Designer on Mercer Island: Tree Permits, Shoreline Rules and What to Ask Before You Hire",
     excerpt: "Hiring a landscape designer on Mercer Island? The city's tree permit rules, winter slope ban, shoreline permits and the licenses to check first.",
@@ -9613,7 +10799,7 @@ $collisionmodel "myfirstmodel-phys" { $concave }</code></pre>
   },
   {
     id: "milomagazine-co-uk-review",
-    seoTitle: "MiloMagazine.co.uk Review: Who Runs It and Guest Posts",
+    seoTitle: "MiloMagazine.co.uk USA Review: Who Runs It, Guest Posts",
     title: "MiloMagazine.co.uk Review: 979 Posts in 13 Months and Guest Posts for $75",
     excerpt: "Is milomagazine.co.uk a real magazine? We checked its 2025 UK domain, one-byline output, $75 guest post listing and an FDA-flagged supplement post.",
     category: "Website Reviews",

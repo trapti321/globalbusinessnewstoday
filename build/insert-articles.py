@@ -10,12 +10,13 @@ for a in spec:
         assert bad not in content, (a['file'], bad)
         assert bad not in a['title'] + a['excerpt'] + a['alt'], (a['id'], bad)
     assert len(a['excerpt']) <= 160, a['id']
+    assert len(a.get('seoTitle', '')) <= 60, a['id']
     assert ('id: "%s"' % a['id']) not in s, 'duplicate ' + a['id']
     j = json.dumps
     blocks.append(f'''  {{
     id: {j(a['id'])},
     title: {j(a['title'])},
-    excerpt: {j(a['excerpt'])},
+''' + (f"    seoTitle: {j(a['seoTitle'])},\n" if a.get('seoTitle') else '') + f'''    excerpt: {j(a['excerpt'])},
     category: {j(a['category'])},
     categorySlug: {j(a['slug'])},
     author: {{
