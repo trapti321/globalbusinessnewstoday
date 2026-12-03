@@ -43,6 +43,7 @@ Global Business News Today is an independent business news website. Articles cit
 
 ## Markets & Finance
 
+- [OakNorth Wins US Bank Charter, Becoming First Foreign Digital Bank to Get One](https://globalbusinessnewstoday.com/markets/oaknorth-us-national-bank-charter/): UK lender OakNorth won OCC approval to buy Michigan's Community Unity Bank, giving it a US national bank charter after 20 months. What it means. (Published 2026-12-03)
 - [Binance Aims to Restore All Crypto Withdrawals Next Week After Record $6.3 Billion Hack](https://globalbusinessnewstoday.com/markets/binance-restore-withdrawals-after-hack/): Binance reopened 87 networks and targets full withdrawals by next week after the $6.3 billion October 29 hack, as bitcoin hit a four-month low near $62,000. (Published 2026-11-16)
 - [UK CMA Flags Competition Concerns Over AkzoNobel's $25 Billion Axalta Merger](https://globalbusinessnewstoday.com/articles/cma-akzonobel-axalta-merger-competition-concerns/): The UK CMA says AkzoNobel's merger with Axalta could hurt competition in vehicle refinish paint, threatening a Phase 2 probe unless remedies are offered. (Published 2026-11-11)
 - [Anthropic Floats a $69.3 Billion IPO at $70 to $80 a Share, Then Calls the Pricing Inaccurate](https://globalbusinessnewstoday.com/articles/anthropic-ipo-69-billion-price-range-retracted/): Anthropic sent bankers IPO terms of $70-$80 a share, up to $69.3 billion, then called them inaccurate. What the SEC filing shows and what comes next. (Published 2026-11-10)
@@ -59,6 +60,8 @@ Global Business News Today is an independent business news website. Articles cit
 
 ## Tech & AI
 
+- [Jensen Huang to Testify Publicly as Nvidia Scrutiny Deepens: What Senators Want to Know](https://globalbusinessnewstoday.com/tech/jensen-huang-testify-senate-nvidia-scrutiny/): Nvidia CEO Jensen Huang faces the Senate Banking Committee on Dec. 3 after an 11-hour House interview that left lawmakers frustrated. What to watch. (Published 2026-12-03)
+- [Tech Giants Back US Call to Upgrade Encryption as AI Raises Cybersecurity Fears](https://globalbusinessnewstoday.com/tech/tech-companies-back-us-post-quantum-encryption-upgrade/): Amazon, Apple, Google, Microsoft, OpenAI, Anthropic, Cloudflare and Oracle back an NSA call to move to post-quantum encryption as soon as possible. (Published 2026-12-03)
 - [9.7.4 Leash CodeHS Answers: How the Exercise Works, the Methods You Need and Common Bugs](https://globalbusinessnewstoday.com/tech/9-7-4-leash-codehs-answers/): 9.7.4 Leash CodeHS answers explained: what the exercise asks, mouseMoveMethod, Line and Circle methods, a step-by-step approach and common bugs. (Published 2026-12-01)
 - [icpfit: false Meaning: What the icpFit Field Means in Sales Data and Point Cloud Code](https://globalbusinessnewstoday.com/tech/icpfit-false-meaning/): icpfit: false is not a standard library option. We searched npm, GitHub and docs: what icpFit means in lead scoring and in ICP point cloud matching. (Published 2026-12-01)
 - [TW Meaning: Trigger Warning, Twitter, Taiwan and Other Uses of TW Explained With Examples](https://globalbusinessnewstoday.com/tech/tw-meaning/): TW usually means trigger warning, but it can also mean Twitter, Taiwan, terawatt or total weight. What TW means in texts and posts, with examples. (Published 2026-12-01)

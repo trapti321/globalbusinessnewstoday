@@ -1,6 +1,229 @@
 // Sample Business News Data for Global Business News Today
 const ARTICLES = [
   {
+    id: "jensen-huang-testify-senate-nvidia-scrutiny",
+    title: "Jensen Huang to Testify Publicly as Nvidia Scrutiny Deepens: What Senators Want to Know",
+    seoTitle: "Jensen Huang to Testify Publicly as Nvidia Scrutiny Grows",
+    excerpt: "Nvidia CEO Jensen Huang faces the Senate Banking Committee on Dec. 3 after an 11-hour House interview that left lawmakers frustrated. What to watch.",
+    category: "Tech & AI",
+    categorySlug: "tech",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-03T12:30:00Z",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1591405351990-4726e331f141?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Two high-end graphics cards with large cooling fans lying side by side on a dark surface",
+    isTrending: true,
+    categoryInUrl: true,
+    views: 0,
+    tags: ["Nvidia", "Jensen Huang", "Export Controls", "Congress", "AI Chips"],
+    content: `
+      <p class="lead">Nvidia chief executive Jensen Huang is due to testify in public before the Senate Banking Committee on Thursday, December 3, 2026, his first public appearance before Congress since he was reinstated as CEO. The hearing follows a closed-door House interview on Tuesday that ran beyond 11 hours and left lawmakers from both parties saying his answers were not satisfactory.</p>
+
+      <blockquote>
+        <p><strong>Jensen Huang testimony: key facts</strong></p>
+        <ul>
+          <li><strong>Public hearing:</strong> Senate Banking Committee, Thursday, December 3, 2026.</li>
+          <li><strong>Private interview:</strong> Tuesday, December 1, before the leaders of the House Foreign Affairs Committee and the House Select Committee on China. It ran beyond 11 hours.</li>
+          <li><strong>The focus:</strong> AI chip export controls, and Huang's relationship with Alice Huang, a former Megaspeed executive whom lawmakers and U.S. officials have linked to Chinese intelligence.</li>
+          <li><strong>Huang's position:</strong> he says Nvidia complied with all export control laws and that he did not believe Alice Huang was a spy.</li>
+          <li><strong>Leadership:</strong> Huang resigned in mid-November and was reinstated on November 22.</li>
+          <li><strong>Shares:</strong> Nvidia fell 2.5% on Wednesday, December 2, the AP reported.</li>
+        </ul>
+      </blockquote>
+
+      <h2>Why Jensen Huang Is Testifying</h2>
+      <p>Huang resigned as Nvidia's CEO in mid-November after acknowledging a relationship with Alice Huang, an executive at Singapore-based AI cloud company Megaspeed, which U.S. officials have accused of diverting chips to mainland Chinese firms, <a href="https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061" target="_blank" rel="noopener">NBC News reported</a>. The two are not related. Nvidia's board reinstated him on November 22, after President Donald Trump and White House officials pushed for his return. Trump has said concern about a falling stock market helped prompt his support. "We stopped a market collapse," he told reporters on Tuesday.</p>
+      <p>The episode has put Nvidia, the company whose chips power much of the AI boom, at the center of a debate over national security and exports to China. China is banned from buying Nvidia's most advanced chips, but U.S. officials suspect it has found ways around the restrictions, <a href="https://www.nbcwashington.com/news/national-international/jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill/4190912/" target="_blank" rel="noopener">The Associated Press reported</a>.</p>
+
+      <h2>What Happened in the Closed-Door Interview</h2>
+      <p>On Tuesday Huang was questioned by four members of Congress: the top Republican and Democrat on both the House Foreign Affairs Committee and the House Select Committee on China. Lawmakers who came out of the session were openly frustrated.</p>
+      <ul>
+        <li>"I think there is a very willful blindness based upon all the testimonies today," said Foreign Affairs Committee Chairman Rep. Brian Mast, R-Fla., adding that the phrases heard most often were "I do not recall" and "I don't know."</li>
+        <li>"His national security credibility has taken a serious hit," said Rep. John Moolenaar, the Republican chairman of the China committee, who also called Huang "naive" about the risk posed by China's government.</li>
+        <li>Rep. Gregory Meeks, the top Democrat on Foreign Affairs, said Huang acknowledged for the first time that some chips, not necessarily Nvidia's, had been diverted to China, and that he suggested new compliance measures.</li>
+        <li>Mast said Huang's testimony showed there were times when his phone or computer was left alone with Alice Huang. Lawmakers said Huang told them he had no reason to believe anything was taken from or done to his devices.</li>
+      </ul>
+      <p>Nvidia's general counsel, Tim Teter, whom Huang described as central to the company's export compliance, met lawmakers separately on Wednesday.</p>
+
+      <h2>What Huang Has Said</h2>
+      <p>In a prepared statement released before Tuesday's session, Huang said: "Nvidia has complied with all applicable export control and national security laws," and that the company "has not sold restricted chips to any customer it believed was diverting or would divert chips to China." On Alice Huang, he said: "I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang," and that he did not believe she was a Chinese intelligence asset. He also said he never received a defensive intelligence briefing about her from the U.S. government.</p>
+      <p>A Nvidia spokesperson said his appearance was "part of NVIDIA's ongoing commitment to transparency and open engagement with the government."</p>
+
+      <h2>The Chip Export Debate</h2>
+      <p>The Senate hearing is formally about AI technology restrictions and how the U.S. keeps its lead. Huang has long argued that limiting Nvidia's sales to China opens the door for Chinese rivals such as Huawei. "Our nation is best served when the world's AI infrastructure is built on American technology," he said in his prepared statement.</p>
+      <p>Others disagree. Anthropic CEO Dario Amodei has said not selling chips to China is the "right strategy", and Secretary of State Marco Rubio has backed tighter controls, the AP reported. Bills before Congress that would add chip export controls include the Chip Security Act and the AI Overwatch Act, both with bipartisan support, and lawmakers from both parties want to act before the end of the year.</p>
+      <p>Washington's stance has already been tightening. The Commerce Department has added rules requiring approved overseas data center operators to obtain a U.S. license before giving other countries access to the latest computing power, and on Monday Nvidia said it would require customers to use a new tool to verify the identity and location of its products, NBC News reported.</p>
+
+      <h2>What It Means for Nvidia and Investors</h2>
+      <p>Nvidia has lost more than $1 trillion in market value over the past month, according to NBC News, and its shares fell 2.5% on Wednesday on fears that the testimony would build support for more export oversight. The S&amp;P 500 fell to 11% below its early-October peak after Huang's departure and, although it recovered after his reinstatement, was still about 5% lower, the AP reported. New controls passed by Congress could limit where Nvidia sells its most profitable products.</p>
+
+      <h2>Jensen Huang Testimony: FAQs</h2>
+      <h3>When does Jensen Huang testify publicly?</h3>
+      <p>Thursday, December 3, 2026, before the Senate Banking Committee.</p>
+      <h3>Who is Alice Huang?</h3>
+      <p>A former executive at Singapore-based Megaspeed whom lawmakers and U.S. officials have linked to Chinese intelligence. Jensen Huang says he did not believe she was a spy. The two are not related.</p>
+      <h3>Is Jensen Huang still Nvidia's CEO?</h3>
+      <p>Yes. He resigned in mid-November and was reinstated on November 22, 2026.</p>
+      <h3>Which bills could follow?</h3>
+      <p>The Chip Security Act and the AI Overwatch Act would add controls on chip exports. Both have bipartisan support.</p>
+
+      <p><em>This preview is based on reporting by The Associated Press and NBC News and on Jensen Huang's published prepared statement, as of the morning of December 3, 2026. Allegations about Alice Huang are those of lawmakers and U.S. officials and have not been proven. GBNT will update this story after the hearing.</em></p>
+    `
+  },
+  {
+    id: "tech-companies-back-us-post-quantum-encryption-upgrade",
+    title: "Tech Giants Back US Call to Upgrade Encryption as AI Raises Cybersecurity Fears",
+    seoTitle: "Tech Giants Back US Call to Upgrade Encryption",
+    excerpt: "Amazon, Apple, Google, Microsoft, OpenAI, Anthropic, Cloudflare and Oracle back an NSA call to move to post-quantum encryption as soon as possible.",
+    category: "Tech & AI",
+    categorySlug: "tech",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-03T12:00:00Z",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1633265486064-086b219458ec?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Brass combination padlock resting on a white laptop keyboard beside two gold bank cards",
+    isTrending: true,
+    categoryInUrl: true,
+    views: 0,
+    tags: ["Cybersecurity", "Post-Quantum Cryptography", "NSA", "Encryption", "Big Tech"],
+    content: `
+      <p class="lead">Eight of the biggest U.S. technology companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, have issued a rare joint statement backing a U.S. government call for organizations to move to post-quantum encryption "as soon as possible". The statement, posted late on Wednesday, December 2, 2026, followed a National Security Agency warning that recent discoveries disclosed by AI companies "present a significant threat to cryptographic systems protecting sensitive information."</p>
+
+      <blockquote>
+        <p><strong>Post-quantum encryption warning: key facts</strong></p>
+        <ul>
+          <li><strong>Who signed:</strong> Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle.</li>
+          <li><strong>What they back:</strong> U.S. guidance to adopt the National Institute of Standards and Technology (NIST) post-quantum cryptography standards and accelerate migration.</li>
+          <li><strong>The trigger:</strong> an NSA advisory on December 2 saying AI companies had disclosed "recent discoveries" affecting some cryptographic systems in current use.</li>
+          <li><strong>Official assessment:</strong> the NSA, the Office of the National Cyber Director and CISA said recent AI advances do not yet pose an immediate and widespread threat.</li>
+          <li><strong>Background:</strong> on Monday, November 30, Anthropic said its AI models had found a new theoretical method against math problems used in encryption, with no practical attack possible today.</li>
+          <li><strong>Market reaction:</strong> Cloudflare rose about 10% in premarket trading on Thursday, CNBC reported.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What the Tech Companies Said</h2>
+      <p>"We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible," the companies said, <a href="https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html" target="_blank" rel="noopener">according to CNBC</a>. "We are working to support organizations and governments in implementing this change across the internet."</p>
+      <p>Joint statements of this kind are unusual. The eight signatories run much of the infrastructure behind cloud computing, web traffic, operating systems and AI services, so their support signals that vendors expect customers to start migration work now rather than wait.</p>
+
+      <h2>What the NSA Warned</h2>
+      <p>In an advisory published on Wednesday, the NSA said leading AI companies had disclosed "recent discoveries" that affect the security of some cryptographic systems in current use. "This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information," the agency said, <a href="https://www.ksat.com/business/2026/12/03/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount/" target="_blank" rel="noopener">The Associated Press reported</a>. "Adversaries are already collecting encrypted information to decrypt once the capabilities become available."</p>
+      <p>That last point describes what security researchers call "harvest now, decrypt later": data stolen today in encrypted form could be read in future if the encryption protecting it is broken. It is why agencies want long-lived sensitive data protected with quantum-resistant methods well before a working attack exists.</p>
+      <p>A second statement, signed jointly by the NSA, the Office of the National Cyber Director and the Cybersecurity and Infrastructure Security Agency, struck a calmer note. After consulting tech companies, the agencies said their assessment is that recent AI advances do not yet pose an immediate and widespread threat to cryptographic systems, but that industry and government should work together to upgrade standards quickly, <a href="https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning" target="_blank" rel="noopener">Al Jazeera reported</a>.</p>
+
+      <h2>Why Anthropic's Discovery Matters</h2>
+      <p>The statements came days after Anthropic, the maker of the Claude chatbot, said on Monday that its AI models had identified a new theoretical method for attacking complex mathematical problems used in encryption. The company said the findings could not currently be used to carry out practical attacks and that it used unreleased Claude models to produce them, according to the AP.</p>
+      <p>Cloudflare chief executive Matthew Prince added to the sense of urgency on X. "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet," he wrote. "We're not doomed; the researchers have been responsible, and we have time before any potential techniques are released, but this is no longer a drill." Google chief executive Sundar Pichai said it was "good to see the industry coming together to drive this important transition to post-quantum crypto."</p>
+      <p>Outside experts were more measured. Daniele Micciancio, a cryptography researcher at the University of California, San Diego, told Al Jazeera it was hard to say exactly what sat behind the statements without knowing what nonpublic briefings prompted them, but that the "unusually urgent tone" suggested concerns that AI could "shorten the timeline" before encryption becomes vulnerable. Andrew Rogoyski of the University of Surrey told the AP that officials aim to move to quantum-resistant encryption by 2031, but that the timeline could be disrupted.</p>
+
+      <h2>What Is Post-Quantum Cryptography?</h2>
+      <p>Post-quantum cryptography means encryption algorithms designed to resist attacks from both today's computers and future quantum computers. In 2024, NIST finalized its first three post-quantum standards: <a href="https://csrc.nist.gov/pubs/fips/203/final" target="_blank" rel="noopener">ML-KEM (FIPS 203)</a> for key exchange, and ML-DSA (FIPS 204) and SLH-DSA (FIPS 205) for digital signatures. These are the algorithms the companies and agencies now want organizations to adopt.</p>
+
+      <h2>What Businesses Should Do Now</h2>
+      <p>None of the statements says current encryption has been broken, and experts quoted by the AP said organizations should move faster rather than panic. Practical first steps include:</p>
+      <ul>
+        <li><strong>Inventory cryptography:</strong> list where your systems use RSA and elliptic-curve encryption, including VPNs, TLS certificates, code signing and stored backups.</li>
+        <li><strong>Ask vendors for timelines:</strong> cloud, browser and operating system providers are adding ML-KEM support; ask suppliers when their products will use it by default.</li>
+        <li><strong>Prioritize long-lived data:</strong> records that must stay confidential for years are most exposed to "harvest now, decrypt later".</li>
+        <li><strong>Follow official guidance:</strong> track updates from <a href="https://www.cisa.gov/quantum" target="_blank" rel="noopener">CISA's post-quantum cryptography initiative</a> and NIST.</li>
+      </ul>
+
+      <h2>Market Reaction</h2>
+      <p>Cybersecurity and quantum computing stocks, including CrowdStrike, Palo Alto Networks, IBM and IonQ, climbed between 6% and 10% in premarket trading on Thursday after the statements, with Cloudflare about 10% higher, CNBC reported.</p>
+
+      <h2>Post-Quantum Encryption Warning: FAQs</h2>
+      <h3>Has encryption been broken?</h3>
+      <p>No. The NSA, CISA and the National Cyber Director's office said recent AI advances do not yet pose an immediate and widespread threat, and Anthropic said its findings cannot currently be used in practical attacks.</p>
+      <h3>Which companies signed the statement?</h3>
+      <p>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle.</p>
+      <h3>What are the NIST post-quantum standards?</h3>
+      <p>ML-KEM, ML-DSA and SLH-DSA, finalized by NIST in 2024.</p>
+      <h3>Why is the NSA worried now?</h3>
+      <p>It says AI companies disclosed discoveries affecting some cryptographic systems, and that adversaries are already storing encrypted data to decrypt later.</p>
+
+      <p><em>This report is based on the NSA advisory and joint agency statement as reported by The Associated Press, CNBC and Al Jazeera on December 2 and 3, 2026, and on NIST's published standards. GBNT has not seen the nonpublic briefings referred to by the companies.</em></p>
+    `
+  },
+  {
+    id: "oaknorth-us-national-bank-charter",
+    title: "OakNorth Wins US Bank Charter, Becoming First Foreign Digital Bank to Get One",
+    seoTitle: "OakNorth Wins US Bank Charter as First Foreign Digital Bank",
+    excerpt: "UK lender OakNorth won OCC approval to buy Michigan's Community Unity Bank, giving it a US national bank charter after 20 months. What it means.",
+    category: "Markets & Finance",
+    categorySlug: "markets",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-03T11:30:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1541354329998-f4d9a9f9297f?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Neoclassical bank building with tall stone columns facing a cobbled square",
+    isTrending: false,
+    categoryInUrl: true,
+    views: 0,
+    tags: ["OakNorth", "Banking", "Bank Charter", "Fintech", "OCC"],
+    content: `
+      <p class="lead">British lender OakNorth has won U.S. regulatory approval for a national bank charter, which it says makes it the first foreign digital bank to gain one. The Office of the Comptroller of the Currency approved the deal on November 19, 2026, clearing OakNorth to acquire Michigan-based Community Unity Bank, subject to an $80 million capital injection, and to lend and take deposits across all 50 states once the deal closes.</p>
+
+      <blockquote>
+        <p><strong>OakNorth U.S. bank charter: key facts</strong></p>
+        <ul>
+          <li><strong>Approval:</strong> the OCC approved the merger on November 19, 2026, in <a href="https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1396.pdf" target="_blank" rel="noopener">Corporate Decision 1396</a>. The Federal Reserve also approved the acquisition.</li>
+          <li><strong>Target:</strong> Community Unity Bank of Michigan. The combined bank will be called OakNorth Bank, National Association.</li>
+          <li><strong>Condition:</strong> an $80 million capital injection, CNBC reported.</li>
+          <li><strong>Timing:</strong> expected to close by the end of 2026.</li>
+          <li><strong>Time taken:</strong> 20 months from application.</li>
+          <li><strong>U.S. lending so far:</strong> about $3.5 billion since entering the market in 2023.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What the OakNorth Charter Allows</h2>
+      <p>Until now OakNorth has lent to U.S. businesses without a U.S. bank of its own. With a national charter it will be able to take deposits and make loans directly through its U.S. bank rather than relying on partners, <a href="https://www.bankingdive.com/news/oaknorth-fed-occ-approve-charter-application-michigan-bank-acquisition-digital-uk/875357/" target="_blank" rel="noopener">Banking Dive reported</a>. That could let it repeat its U.K. model in the U.S., adding business checking and savings accounts, payments and accounting integrations alongside loans.</p>
+      <p>Under the OCC decision, Community Unity Bank will merge into an interim national bank set up by OakNorth, with the combined institution named OakNorth Bank, National Association. OakNorth announced the acquisition in March 2025.</p>
+
+      <h2>Why It Took 20 Months</h2>
+      <p>U.S. bank charters are hard to obtain. OakNorth needed 20 months, a restructure of its corporate ownership and a move of its holding company from Jersey to the U.K. to meet Federal Reserve requirements, <a href="https://www.cnbc.com/2026/11/24/oaknorth-us-bank-charter.html" target="_blank" rel="noopener">CNBC reported</a>. Banking Dive noted that the time frame was closer to typical Biden-era reviews than the faster approvals seen recently.</p>
+
+      <h2>Who OakNorth Lends To</h2>
+      <p>OakNorth targets what it calls the lower mid-market: often entrepreneur-led businesses with annual revenue of $5 million to $100 million, with loans of $5 million to $50 million. It specializes in commercial real estate and commercial and industrial lending. The U.S. accounted for about 40% of its $12.4 billion in new loans in 2025.</p>
+      <p>"These are really growth companies which are scaling up, and given that focus, you really haven't had an institution in the last decades that focus on that customer segment, and that's opened up the opportunity for us," chief executive Rishi Khosla told CNBC's "Squawk Box Europe". He said U.S. economic growth, AI investment and infrastructure spending would create opportunities, and singled out commercial real estate lending. "I would say that the level of animal spirits in the U.S. is always higher," he said.</p>
+      <p>OakNorth entered the U.S. in 2023, after the collapse of several U.S. banks that had served this segment. Khosla told Reuters the lender plans to hire tens of employees in the U.S., Banking Dive reported.</p>
+
+      <h2>OakNorth's Backers and Results</h2>
+      <p>Affinity Partners, the private equity firm of Jared Kushner, took an 8% stake in OakNorth in 2025, with backing from Gulf investors including the sovereign wealth funds of Saudi Arabia and Qatar. SoftBank is also an investor. In its 2025 annual report, OakNorth reported pretax profit of $295 million, up from $280 million a year earlier. It said principal losses on £15.1 billion of credit facilities issued over the past 10 years totaled £6.9 million, under 0.05%, CNBC reported.</p>
+
+      <h2>How Other Foreign Digital Banks Have Fared</h2>
+      <p>Other overseas fintechs have struggled to break into U.S. banking:</p>
+      <ul>
+        <li><strong>Monzo and Revolut</strong> withdrew their first applications for a full U.S. banking charter between 2021 and 2023 after regulatory pushback. Monzo closed its U.S. operations in April 2026.</li>
+        <li><strong>Revolut and Nubank</strong> have since received conditional approval for U.S. charters from the OCC.</li>
+        <li><strong>Bunq</strong> reapplied after withdrawing its 2023 application, but the second application was denied in August.</li>
+        <li><strong>Starling</strong> sells its Engine banking software to mid-tier U.S. lenders and is looking to buy a U.S. bank to serve business clients.</li>
+      </ul>
+
+      <h2>OakNorth Bank Charter: FAQs</h2>
+      <h3>What did OakNorth get approval for?</h3>
+      <p>The OCC and Federal Reserve approved its acquisition of Michigan-based Community Unity Bank, giving it a U.S. national bank charter once the deal closes.</p>
+      <h3>When will the deal close?</h3>
+      <p>OakNorth expects it to close by the end of 2026.</p>
+      <h3>Can U.S. consumers open OakNorth accounts?</h3>
+      <p>OakNorth focuses on lending to businesses. It has not announced U.S. consumer accounts.</p>
+      <h3>Who owns OakNorth?</h3>
+      <p>It is a London-based private company. Investors include Jared Kushner's Affinity Partners, with an 8% stake, and SoftBank.</p>
+
+      <p><em>This report is based on the OCC's Corporate Decision 1396 and on reporting by CNBC and Banking Dive. GBNT has no relationship with OakNorth.</em></p>
+    `
+  },
+  {
     id: "9-7-4-leash-codehs-answers",
     title: "9.7.4 Leash CodeHS Answers: How the Exercise Works, the Methods You Need and Common Bugs",
     seoTitle: "9.7.4 Leash CodeHS Answers: Step-by-Step Guide",
