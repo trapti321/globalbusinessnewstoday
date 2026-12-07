@@ -38,8 +38,6 @@ const CATEGORIES = [
   { slug: "smes", name: "SMEs & Startups", title: "SME Intelligence & Startup Growth", description: "Small business finance, cash flow, venture capital and startup funding news." },
   { slug: "health", name: "Health & Wellness", title: "Health, Fitness & Wellness", description: "Evidence-based health, fitness, sleep and wellness guides, including wearables and workplace wellbeing." },
   { slug: "entertainment", name: "Entertainment", title: "Entertainment and Media Business News", description: "Film, TV, gaming and celebrity news with the business story behind it: studios, streaming, box office and deals." },
-  { slug: "sports", name: "Sports", title: "Sports Scores, Player Stats and Business of Sport", description: "Match reports, box-score player stats and the business of sport, checked against official league data." },
-  { slug: "reviews", name: "Website Reviews", title: "Website Reviews: Is It Legit?", description: "Independent checks of websites people search for by name: who runs them, domain history, sponsored posts and safety." },
   { slug: "property", name: "Real Estate", title: "Commercial Real Estate & Property", description: "Office markets, commercial property, conversions and real estate finance." },
   { slug: "press-releases", name: "Press Releases", title: "Corporate Wire & Press Releases", description: "Corporate announcements and press releases distributed by Global Business News Today." }
 ];
@@ -50,7 +48,7 @@ const ABOUT_URL = "/about/";
 const PRIVACY_URL = "/privacy-policy/";
 const TERMS_URL = "/terms/";
 const STANDARDS = [
-  "<strong>Primary sources first.</strong> Figures and claims are taken from regulatory filings, central bank statements, official statistics, court records and company announcements, and linked inline so readers can check them.",
+  "<strong>Linked sources.</strong> We link to the filings, official statistics, company announcements and news reports a story relies on. When facts come from another news organisation, we name it.",
   "<strong>Clear dates.</strong> Every article shows when it was published and, where relevant, when it was last updated or when its facts were last checked.",
   "<strong>Separation of news and promotion.</strong> Press releases are published only in the Press Releases section and are labelled as corporate announcements.",
   `<strong>Corrections.</strong> Errors are corrected promptly. Readers can report a mistake through the <a href="/contact.html">contact page</a> or by emailing <a href="mailto:${SITE.email}">${SITE.email}</a>.`
@@ -64,11 +62,11 @@ const AUTHORS = {
     type: "Organization",
     title: "Editorial Desk",
     avatar: "/assets/logo-512.png",
-    metaDescription: "GBNT Newsroom is the editorial desk of Global Business News Today. Read its bio, reporting standards and latest fact-checked business and tech news.",
-    shortBio: "GBNT Newsroom is the in-house editorial desk of Global Business News Today. It reports and fact-checks stories on markets, SMEs, technology and the global economy using primary sources, and links to every source inline.",
+    metaDescription: "GBNT Newsroom is the editorial desk of Global Business News Today. Read its bio, reporting standards and latest business and technology news.",
+    shortBio: "GBNT Newsroom is the in-house editorial desk of Global Business News Today. It covers markets, SMEs, technology and the global economy, and links to the sources each story relies on.",
     bio: [
-      "GBNT Newsroom is the in-house editorial desk of Global Business News Today. The desk researches, writes and fact-checks business news and explainers for executives, founders, investors and small business owners who need clear answers backed by evidence.",
-      "Stories published under the GBNT Newsroom byline are produced and reviewed by the editorial team as a whole rather than by a single reporter. Each one goes through a source check before publication, and the desk returns to explainers when the facts change, recording the update date on the article."
+      "GBNT Newsroom is the in-house editorial desk of Global Business News Today. The desk publishes business news and explainers for executives, founders, investors and small business owners who need clear answers backed by evidence.",
+      "Stories published under the GBNT Newsroom byline carry a desk byline rather than the name of an individual reporter. They link to the documents and news reports they rely on, and show an update date when they change."
     ],
     standards: STANDARDS
   }
@@ -485,7 +483,7 @@ const ORGANIZATION = {
   logo: { "@type": "ImageObject", url: abs(SITE.logo.url), width: SITE.logo.width, height: SITE.logo.height },
   image: abs(SITE.ogImage.url),
   contactPoint: [{ "@type": "ContactPoint", contactType: "editorial", email: SITE.email, url: `${SITE.url}/contact.html`, availableLanguage: "English" }],
-  knowsAbout: CATEGORIES.filter(c => c.slug !== "press-releases").map(c => c.title),
+  knowsAbout: ACTIVE_CATEGORIES.filter(c => c.slug !== "press-releases").map(c => c.title),
   publishingPrinciples: `${SITE.url}${STANDARDS_URL}`,
   ethicsPolicy: `${SITE.url}${STANDARDS_URL}`,
   correctionsPolicy: `${SITE.url}${STANDARDS_URL}#corrections`,
@@ -545,7 +543,7 @@ function sectionBlock(c) {
 
 function buildHome() {
   // An article marked isFeatured stays in the lead slot; otherwise the newest news story leads.
-  // Website reviews, press releases, sports stats and evergreen guides never take the lead or the three side slots.
+  // Press releases and evergreen guides never take the lead or the three side slots.
   const newsFirst = ARTICLES.filter(a => !NON_NEWS_SECTIONS.has(a.categorySlug) && !a.evergreen);
   const lead = ARTICLES.find(a => a.isFeatured) || newsFirst[0] || ARTICLES[0];
   const side = (newsFirst.length > 3 ? newsFirst : ARTICLES).filter(a => a !== lead).slice(0, 3);
@@ -570,7 +568,7 @@ function buildHome() {
   const main = `
     <section class="home-intro" aria-labelledby="homeIntroTitle">
       <h2 id="homeIntroTitle" class="home-intro-title">Today's Global Business News</h2>
-      <p class="home-intro-text">Global Business News Today reports on world markets, central bank decisions, company filings, SME finance, startups, technology and commercial real estate. Every figure is sourced to filings, regulators or official statistics. <span class="home-intro-updated">Updated <time datetime="${updated}">${formatDate(updated)}</time>.</span></p>
+      <p class="home-intro-text">Global Business News Today reports on world markets, central bank decisions, company filings, SME finance, startups, technology and commercial real estate. Stories link to the filings, official data and news reports they rely on. <span class="home-intro-updated">Updated <time datetime="${updated}">${formatDate(updated)}</time>.</span></p>
     </section>
 
     <div class="category-filter-bar">
@@ -846,7 +844,7 @@ ${a.content.replace(/^\n+|\s+$/g, "")}
     schema: [
       {
         "@context": "https://schema.org",
-        // Reviews, sports stats, press releases and evergreen guides are not time-sensitive news.
+        // Press releases and evergreen guides are not time-sensitive news.
         "@type": NON_NEWS_SECTIONS.has(a.categorySlug) || a.evergreen ? "Article" : "NewsArticle",
         "@id": `${url}#article`,
         url,
@@ -1050,7 +1048,7 @@ function buildStandards() {
       <div class="author-profile-body">
         <section aria-labelledby="whoTitle">
           <h2 id="whoTitle">Who We Are</h2>
-          <p>${esc(SITE.name)} is an independent business news site for executives, founders, investors and small business owners. Our coverage spans ${CATEGORIES.filter(c => c.slug !== "press-releases").map(c => c.name).join(", ")}.${newsroom ? ` Most stories are published by our editorial desk, <a href="${authorUrl(newsroom[1])}">${esc(newsroom[0])}</a>.` : ""}</p>
+          <p>${esc(SITE.name)} is an independent business news site for executives, founders, investors and small business owners. Our coverage spans ${ACTIVE_CATEGORIES.filter(c => c.slug !== "press-releases").map(c => c.name).join(", ")}.${newsroom ? ` Most stories are published by our editorial desk, <a href="${authorUrl(newsroom[1])}">${esc(newsroom[0])}</a>.` : ""}</p>
         </section>
 
         <section aria-labelledby="standardsTitle">
@@ -1067,7 +1065,7 @@ function buildStandards() {
 
         <section id="sponsored" aria-labelledby="sponsoredTitle">
           <h2 id="sponsoredTitle">Sponsored Content and Press Releases</h2>
-          <p>Our news and analysis are written by our editorial desk and are never paid for by the companies or websites we cover. Press releases appear only in our <a href="${categoryUrl("press-releases")}">Press Releases</a> section and are published as supplied by the organisation named in them, without independent verification. We accept both free and paid press releases. Paid releases are labelled "Paid press release" at the top of the page, and free submissions are labelled "Press release". Payment never affects our news coverage or reviews, and we do not present promotional material as independent reporting. Any other sponsored or affiliate content will be clearly labelled as such at the top of the page.</p>
+          <p>Our news and analysis are written by our editorial desk and are never paid for by the companies or websites we cover. Press releases appear only in our <a href="${categoryUrl("press-releases")}">Press Releases</a> section and are published as supplied by the organisation named in them, without independent verification. We accept both free and paid press releases. Paid releases are labelled "Paid press release" at the top of the page, and free submissions are labelled "Press release". Payment never affects our news coverage, and we do not present promotional material as independent reporting. Any other sponsored or affiliate content will be clearly labelled as such at the top of the page.</p>
         </section>
 
         <section aria-labelledby="adviceTitle">
@@ -1134,7 +1132,7 @@ const POLICY_UPDATED = "2026-11-15";
 
 function buildAbout() {
   const newsroom = Object.entries(AUTHORS)[0];
-  const desks = CATEGORIES.filter(c => c.slug !== "press-releases");
+  const desks = ACTIVE_CATEGORIES.filter(c => c.slug !== "press-releases");
   return buildInfoPage({
     path: ABOUT_URL,
     crumb: "About Us",
@@ -1152,19 +1150,18 @@ function buildAbout() {
           <ul class="author-standards">
             ${desks.map(c => `<li><a href="${categoryUrl(c.slug)}"><strong>${esc(c.name)}</strong></a>: ${esc(c.description)}</li>`).join("\n            ")}
           </ul>
-          <p>We also review websites that many people search for by name, checking domain records, archive history and published claims so readers can decide whether a site is trustworthy.</p>
         </section>
 
         <section aria-labelledby="newsroomTitle">
           <h2 id="newsroomTitle">Our Newsroom</h2>
-          <p>${newsroom ? `Stories are researched, written and fact-checked by our editorial desk, <a href="${authorUrl(newsroom[1])}">${esc(newsroom[0])}</a>. ` : ""}Every article shows its byline, publication date and, when it changes, the date it was updated. We link to primary sources such as company filings, government data and official statements next to the facts they support.</p>
+          <p>${newsroom ? `Stories are published by our editorial desk, <a href="${authorUrl(newsroom[1])}">${esc(newsroom[0])}</a>. ` : ""}Every article shows its byline, publication date and, when it changes, the date it was updated. We link to primary sources such as company filings, government data and official statements next to the facts they support.</p>
           <p>Read our full <a href="${STANDARDS_URL}">editorial standards</a>, including our <a href="${STANDARDS_URL}#corrections">corrections policy</a> and our <a href="${STANDARDS_URL}#sponsored">policy on sponsored content and press releases</a>.</p>
         </section>
 
         <section id="ownership" aria-labelledby="ownershipTitle">
           <h2 id="ownershipTitle">Ownership and Funding</h2>
           <p>${esc(SITE.name)} is published by ${esc(SITE.legalName)}, an independent publisher based in the United States. It is not owned by, or affiliated with, any of the companies or websites it reports on.</p>
-          <p>The site is funded by its owners and by press release publishing. Organisations can submit press releases free of charge or pay for publication. Paid releases are labelled "Paid press release", and all releases appear separately in our <a href="${categoryUrl("press-releases")}">Press Releases</a> section. Companies cannot pay to change our news coverage or reviews.</p>
+          <p>The site is funded by its owners and by press release publishing. Organisations can submit press releases free of charge or pay for publication. Paid releases are labelled "Paid press release", and all releases appear separately in our <a href="${categoryUrl("press-releases")}">Press Releases</a> section. Companies cannot pay to change our news coverage.</p>
         </section>
 
         <section aria-labelledby="contactTitle">
@@ -1216,7 +1213,7 @@ function buildPrivacy() {
 
         <section aria-labelledby="pads">
           <h2 id="pads">Advertising</h2>
-          <p>${esc(SITE.name)} may display advertising served by Google AdSense and other third-party ad vendors to fund our reporting. Advertising never influences our news coverage or reviews.</p>
+          <p>${esc(SITE.name)} may display advertising served by Google AdSense and other third-party ad vendors to fund our reporting. Advertising never influences our news coverage.</p>
           <ul class="author-standards">
             <li>Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites.</li>
             <li>Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the internet.</li>
@@ -1303,8 +1300,8 @@ function buildTerms() {
 }
 
 // Google News sitemap: only articles from the last two days are eligible.
-// Sections that are not news (site reviews, press releases) stay in the regular sitemap but out of Google News.
-const NON_NEWS_SECTIONS = new Set(["reviews", "press-releases", "sports"]);
+// Sections that are not news (press releases) stay in the regular sitemap but out of Google News.
+const NON_NEWS_SECTIONS = new Set(["press-releases"]);
 
 function buildNewsSitemap() {
   const cutoff = Date.now() - 2 * 24 * 60 * 60 * 1000;
@@ -1451,7 +1448,7 @@ function write(rel, content) {
 }
 
 // Remove generated directories so deleted articles/categories disappear.
-for (const dir of ["articles", "category", "author", ...CATEGORIES.map(c => c.slug)]) fs.rmSync(path.join(ROOT, dir), { recursive: true, force: true });
+for (const dir of ["articles", "category", "author", "reviews", "sports", ...CATEGORIES.map(c => c.slug)]) fs.rmSync(path.join(ROOT, dir), { recursive: true, force: true });
 
 const sitemapPages = [{ path: "/", lastmod: latest(ARTICLES) }];
 

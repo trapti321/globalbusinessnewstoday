@@ -1,6 +1,7 @@
 Options -MultiViews -Indexes
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
+ErrorDocument 410 /404.html
 AddCharset UTF-8 .txt .xml
 
 # Caching: always revalidate pages and crawler files so updates show immediately;
@@ -30,6 +31,18 @@ RewriteRule ^index\.html$ / [R=301,L]
 RewriteCond %{QUERY_STRING} ^id=([A-Za-z0-9-]+)$
 RewriteRule ^article\.html$ /articles/%1/ [R=301,L,NE,QSD]
 RewriteRule ^article\.html$ / [R=301,L,QSD]
+
+# Removed in the December 2026 content cleanup: tell crawlers these pages are gone for good (410).
+RewriteRule ^(reviews|sports)(/|$) - [G,L]
+RewriteRule ^category/(reviews|sports)(/|$) - [G,L]
+RewriteRule ^[a-z-]+/(21-day-smoothie-challenge|5starsstocks-com-materials|9-7-4-leash-codehs-answers|adstotally-com-review|allysplay-com-review|babeltee-meaning|best-tarta-de-brocoli-near-me|best-vitel-tone-near-me|bills-vs-rams-match-player-stats|brasssmile-com-review|bta-meaning|bumpdots-com-review)/?$ - [G,L]
+RewriteRule ^[a-z-]+/(camocrypt-com-review|celtics-vs-cleveland-cavaliers-match-player-stats|chiefs-vs-broncos-match-player-stats|cnlawblog-review|connectivity-hssgamepad|deshoptec-com-review|detroit-pistons-vs-orlando-magic-match-player-stats|digitalconnectmag-com-review|domikyo-com-review|dreammeaniing-com-review|eagles-vs-chiefs-match-player-stats|etextworld-review)/?$ - [G,L]
+RewriteRule ^[a-z-]+/(ext-asp-intitle-cart|fairid-naparin-name-domain|fortmyerswa-com-review|fundfireinsight-com-review|genboostermark-software|giants-vs-dodgers-match-player-stats|glorvix-seo-agency-usa-review|harouxinn-meaning|helioscheck-com-review|icpfit-false-meaning|importpellet-wood-pellet-imports|incabizgrowth-com-review)/?$ - [G,L]
+RewriteRule ^[a-z-]+/(instapv-instagram-viewer|invisalign-braces-alexandria-va|iykyk-meaning|jelly-bean-brains-content-creator|journalword-com-review|lakers-vs-orlando-magic-match-player-stats|landscape-designer-mercer-island|lightniteone-new-version-for-pc|lions-vs-bengals-match-player-stats|magazinepanda-com-review|methatreams-methstreams|milomagazine-co-uk-review)/?$ - [G,L]
+RewriteRule ^[a-z-]+/(mygreenbucks-net-kenneth-jones|mymakeup-com-review|navy-quicklinks-mynavy-portal|nerwey-com-review|new-software-dh58goh9-7|newsgiga-com-review|patriots-vs-bengals-match-player-stats|peitner-surname-meaning-origin|portar-leisa-meaning|pressvibepulse-com-review|puzutask-com-review|python-bug-54axhg5)/?$ - [G,L]
+RewriteRule ^[a-z-]+/(quikconsole-com-review|quotebless-com-review|rams-vs-seahawks-match-player-stats|raonelide-com-review|revolvertech-gaming-info|safetrode-com-review|seo-by-highsoftware99-com|snapchat-planets-order-meaning|snapjotz-com-review|social-media-ranking-aelftech-com|sparkpressfusion-com-review|spiritualhubz-com-review)/?$ - [G,L]
+RewriteRule ^[a-z-]+/(startup-booted-fundraising-strategy|texans-vs-pittsburgh-steelers-match-player-stats|texans-vs-seahawks-match-player-stats|themodeleats-com-review|thetechyx-com-review|tozymagazine-com-review|ttweakairline-discount-codes-traveltweaks|tw-meaning|uploadblog-com-review-online-posting|uploadwords-com-review|vikings-vs-giants-match-player-stats|viprow-us-com)/?$ - [G,L]
+RewriteRule ^[a-z-]+/(voozon-com-review|washington-nationals-vs-chicago-cubs-match-player-stats|webitbgroup-com|wenrath-com-review|what-does-wtv-mean|what-is-a-yn|yankees-vs-astros-match-player-stats|yonosamachar-com-review)/?$ - [G,L]
 
 # Removed articles: send old URLs to their section.
 RewriteRule ^articles/pr-nexura-global-logistics-expansion/?$ /category/press-releases/ [R=301,L]
