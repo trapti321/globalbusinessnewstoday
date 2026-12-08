@@ -1,6 +1,360 @@
 // Sample Business News Data for Global Business News Today
 const ARTICLES = [
   {
+    id: "fundfireinsight-com-review",
+    evergreen: true,
+    seoTitle: "FundFireInsight.com Review: Can You Trust It?",
+    title: "FundFireInsight.com Review: Who Runs It and Can You Trust Its Finance Content?",
+    excerpt: "What is fundfireinsight.com? We checked its 2023 domain, 2026 relaunch, Adoosylinks byline and sponsored-post offer. Here is what the site really is.",
+    category: "Markets & Finance",
+    categorySlug: "markets",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-11-08T21:15:00Z",
+    updatedAt: "2026-12-08T16:15:20Z",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Laptop on a grey sofa displaying a dashboard of charts, a world map and a blue donut graph",
+    isTrending: false,
+    views: 0,
+    tags: ["FundFireInsight", "Website Review", "Guest Posting", "Personal Finance", "SEO"],
+    content: `
+      <p class="lead">FundFireInsight.com (searched as "fundfireinsight.com" or "fundfireinsight com") is a finance blog that presents itself as an independent "digital finance media publication". It names no owner or editor, its advertising page offers sponsored articles and guest posts, and it has published nothing new since September 9, 2026. We first checked the site on November 8 and checked it again on December 8, 2026.</p>
+
+      <blockquote>
+        <p><strong>FundFireInsight.com at a glance:</strong></p>
+        <ul>
+          <li><strong>What it is:</strong> a WordPress finance blog with 31 posts, dated February 18 to September 9, 2026. The count had not changed when we rechecked on December 8.</li>
+          <li><strong>Domain:</strong> registered August 18, 2023, and online since at least 2024.</li>
+          <li><strong>Authors:</strong> "Adoosylinks" and "mansi", with no bios or financial credentials.</li>
+          <li><strong>Commercial content:</strong> sponsored articles, guest posts and affiliate partnerships are offered, and the site shows a guest post marketplace banner.</li>
+          <li><strong>Verdict:</strong> not a substitute for regulated financial advice or established financial news.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Is FundFireInsight.com?</h2>
+      <p>The site's title is "FundFireInsight | Finance &amp; Market Insights". Its <a href="https://www.fundfireinsight.com/about-fundfireinsight-com/" target="_blank" rel="nofollow noopener">About page</a> calls it "an independent digital publication focused on financial and economic coverage" covering markets, investing, companies, money and the economy. It has published editorial, corrections and disclaimer policies, which is more than many similar blogs offer.</p>
+      <p>But the policies describe standards, not people. The site names no editor, owner, company or qualified finance writers.</p>
+
+      <h2>Domain History</h2>
+      <ul>
+        <li><strong>Registration:</strong> the official Verisign registry record shows fundfireinsight.com was registered on August 18, 2023, through Wild West Domains, and runs to 2031. You can check it with the <a href="https://lookup.icann.org/en/lookup" target="_blank" rel="noopener">ICANN registration lookup</a>.</li>
+        <li><strong>2025:</strong> an August 2025 <a href="https://web.archive.org/web/20250805011428/https://www.fundfireinsight.com/" target="_blank" rel="noopener">Wayback Machine snapshot</a> shows the site titled "Fund Fire Insight – Save what you can afford to lose." Its homepage mixed finance posts with an unrelated celebrity clickbait headline.</li>
+        <li><strong>2026:</strong> the site was relaunched as a more polished finance publication. Its 31 current posts are dated from February 18 to September 9, 2026.</li>
+      </ul>
+
+      <h2>Who Writes for FundFireInsight.com?</h2>
+      <p>The site's WordPress data lists two authors: "Adoosylinks" and "mansi". Neither has a biography or any listed financial qualification. The homepage also carries a banner linking to Adoovy, a guest post marketplace.</p>
+
+      <h2>What Does FundFireInsight.com Publish?</h2>
+      <p>Recent headlines include:</p>
+      <ul>
+        <li>"Where FundFireInsight.com Finds the Biggest Shifts in Institutional Capital" (September 9, 2026)</li>
+        <li>"5 Money Mistakes Travelers Make Before Moving Abroad" (September 9, 2026)</li>
+        <li>"Fintechzoom Car Insurance: Compare, Save, and Drive with Confidence" (August 19, 2026)</li>
+        <li>"Why More Borrowers Are Comparing Payday Loans to Alternatives" (March 4, 2026)</li>
+        <li>"Why Prop Trading Is the Smart Choice for Ambitious Traders in 2024" (dated February 25, 2026)</li>
+      </ul>
+      <p>Not everything is about finance. The Finance section also carries "How to choose between fly fishing, spin fishing, and trolling for your next trip" (July 8, 2026), and the Banking section listed in the site's menu has no posts.</p>
+      <p>Several posts target other websites' names, such as Fintechzoom, or cover high-risk products such as payday loans and proprietary trading, which are common topics for paid placements. A post dated 2026 that calls prop trading "the smart choice" for 2024 suggests recycled content.</p>
+
+      <h2>Does FundFireInsight.com Sell Sponsored Posts?</h2>
+      <p>Yes. Its <a href="https://www.fundfireinsight.com/advertising-partnerships/" target="_blank" rel="nofollow noopener">Advertising &amp; Partnerships page</a> lists "sponsored articles and branded content", "guest and contributed articles", "affiliate partnerships" and "product or service features" among the formats it offers. No prices are published. Google's <a href="https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links" target="_blank" rel="noopener">link guidelines</a> ask sites to mark paid links with <code>rel="sponsored"</code>. Readers should treat finance articles on sites that sell placements as potentially promotional.</p>
+
+      <h2>Is FundFireInsight.com Legit?</h2>
+      <table>
+        <thead><tr><th>Check</th><th>What we found</th></tr></thead>
+        <tbody>
+          <tr><td>Clear ownership</td><td>No named owner, editor or company</td></tr>
+          <tr><td>Qualified writers</td><td>Two bylines with no bios or credentials</td></tr>
+          <tr><td>Policies</td><td>Editorial, corrections and disclaimer pages published</td></tr>
+          <tr><td>Commercial content</td><td>Sponsored posts, guest posts and affiliate deals offered</td></tr>
+          <tr><td>History</td><td>2023 domain, relaunched in 2026 after an earlier, lower-quality version</td></tr>
+          <tr><td>Scam reports</td><td>None found</td></tr>
+        </tbody>
+      </table>
+      <p>FundFireInsight.com does not ask readers for money, and we found no scam warnings. It is best read as a commercial content site. Before acting on any investment, loan or trading information, check the firm with a regulator such as the <a href="https://register.fca.org.uk/" target="_blank" rel="noopener">UK's FCA register</a> or <a href="https://brokercheck.finra.org/" target="_blank" rel="noopener">FINRA BrokerCheck</a> in the US. For reliable market coverage, see our <a href="/category/markets/">Markets &amp; Finance section</a>.</p>
+
+      <h2>FundFireInsight.com FAQs</h2>
+      <h3>What is fundfireinsight.com?</h3>
+      <p>A WordPress finance blog, registered in 2023 and relaunched in 2026, that publishes general finance articles and sells sponsored and guest posts.</p>
+      <h3>Who runs FundFireInsight.com?</h3>
+      <p>The site does not name an owner, editor or company. Its posts are credited to "Adoosylinks" and "mansi", with no biographies.</p>
+      <h3>Is FundFireInsight.com still active?</h3>
+      <p>It is online, but its newest post was dated September 9, 2026, when we checked on December 8.</p>
+      <h3>Can I trust FundFireInsight.com for investment advice?</h3>
+      <p>No. Its writers have no listed credentials, and some content may be sponsored. Use regulated advisers and established financial news.</p>
+
+      <p><em>First checked on November 8 and rechecked on December 8, 2026, using the Verisign registry record, the Wayback Machine and the site's own pages and WordPress data. We will update this review if FundFireInsight.com responds or changes.</em></p>
+    `
+  },
+  {
+    id: "what-does-wtv-mean",
+    seoTitle: "What Does WTV Mean? Text Slang Explained With Examples",
+    evergreen: true,
+    title: "What Does WTV Mean? The Text Slang Explained, With Examples",
+    excerpt: "WTV means \"whatever\" in texts. See the three ways people use it, when it sounds friendly or rude, how to reply, and other meanings of WTV.",
+    category: "Tech & AI",
+    categorySlug: "tech",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-11-08T21:05:00Z",
+    updatedAt: "2026-12-08T16:15:20Z",
+    readTime: "4 min read",
+    image: "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Smartphone with a colourful home screen appearing to float above an outstretched hand beside a river",
+    isTrending: false,
+    views: 0,
+    tags: ["WTV", "Internet Slang", "Texting", "Abbreviations", "Explainer"],
+    content: `
+      <p class="lead">WTV means "whatever." It is a short form people use in texts, chats and social media posts, either to say they don't mind ("pick wtv you want") or to brush something off ("ok wtv"). The exact tone depends on the conversation, so the same three letters can sound relaxed or dismissive.</p>
+
+      <blockquote>
+        <p><strong>What does WTV mean, quick answer:</strong> WTV is internet slang and a text-messaging abbreviation for "whatever." Use it casually with friends. It is too informal for work messages, and in a disagreement it can come across as dismissive.</p>
+      </blockquote>
+
+      <h2>What Does WTV Mean in Text?</h2>
+      <p><a href="https://en.wiktionary.org/wiki/wtv" target="_blank" rel="noopener">Wiktionary</a> lists "wtv" as internet slang and a text-messaging abbreviation of "whatever," used both as an interjection and as a pronoun. A related spelling is "wtvr". Wiktionary's usage example comes from a January 2024 <em>Billboard</em> article quoting a social media post by rapper GloRilla.</p>
+      <p>Because "whatever" itself has several senses, WTV does too. Here are its common uses.</p>
+
+      <h2>The Three Ways People Use WTV</h2>
+      <h3>1. "I don't mind": flexible and friendly</h3>
+      <ul>
+        <li>"What do you want for dinner?" "wtv you feel like"</li>
+        <li>"Wear wtv, it's casual."</li>
+      </ul>
+      <h3>2. "And so on": filling in the rest of a list</h3>
+      <ul>
+        <li>"Bring snacks, drinks, wtv."</li>
+      </ul>
+      <h3>3. "I don't care": dismissive or annoyed</h3>
+      <ul>
+        <li>"You were late again." "ok wtv"</li>
+      </ul>
+      <p>The third use is where misunderstandings happen. In an argument, a reply of only "wtv" can sound like the sender is ending the conversation or doesn't care. Adding context, or an emoji such as 😂 or 🤷, makes a relaxed tone clearer.</p>
+
+      <h2>Other Meanings of WTV</h2>
+      <p>Outside texting, WTV can stand for other things, such as company names, TV stations or file formats. The <a href="https://learn.microsoft.com/en-us/previous-versions/windows/desktop/windows-media-center-sdk/bb188788(v=msdn.10)" target="_blank" rel="noopener">.wtv file extension</a>, for example, is the format Windows Media Center used to save recorded TV shows. If you see WTV in a casual message, it almost always means "whatever."</p>
+
+      <h2>Should You Use WTV?</h2>
+      <table>
+        <thead><tr><th>Situation</th><th>Use WTV?</th></tr></thead>
+        <tbody>
+          <tr><td>Texting friends</td><td>Yes</td></tr>
+          <tr><td>Group chats and social media</td><td>Yes</td></tr>
+          <tr><td>Disagreements or sensitive topics</td><td>Better to write a full reply</td></tr>
+          <tr><td>Work email, Slack with clients, customer service</td><td>No</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Similar Slang</h2>
+      <ul>
+        <li><strong>IDC:</strong> I don't care</li>
+        <li><strong>IDK:</strong> I don't know</li>
+        <li><strong>IYKYK:</strong> if you know, you know</li>
+        <li><strong>NVM:</strong> never mind</li>
+      </ul>
+      <p>For more explainers on apps and online culture, see our <a href="/category/tech/">Tech &amp; AI coverage</a>.</p>
+
+      <h2>WTV FAQs</h2>
+      <h3>What does WTV mean from a girl or a guy?</h3>
+      <p>The meaning is the same for anyone: "whatever." Read the tone from the rest of the conversation, not from who sent it.</p>
+      <h3>Is WTV "whatever"?</h3>
+      <p>Yes. In texts and chats, WTV is short for "whatever". "Wtvr" means the same thing.</p>
+      <h3>Is WTV rude?</h3>
+      <p>Not by itself. "wtv works for me" is friendly. A one-word "wtv" reply during an argument can come across as rude.</p>
+      <h3>How do you reply to WTV?</h3>
+      <p>If it is friendly, just make the choice. If it seems annoyed, ask a direct question such as "Are you upset?" instead of matching the tone.</p>
+
+      <p><em>Checked against Wiktionary and Microsoft documentation on November 8, 2026. The Wiktionary entry was rechecked on December 8, 2026. Slang meanings can shift over time.</em></p>
+    `
+  },
+  {
+    id: "adjectives-to-describe-a-leader",
+    title: "Adjectives to Describe a Leader: Words for Great Leaders, With Examples for Reviews and Resumes",
+    seoTitle: "Adjectives to Describe a Leader, With Work Examples",
+    excerpt: "Adjectives to describe a leader, grouped by quality, with the evidence behind each word and examples for performance reviews, references and resumes.",
+    category: "SMEs & Startups",
+    categorySlug: "smes",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-08T16:30:00Z",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Woman arranging coloured sticky notes on a white wall while four colleagues watch from a meeting table",
+    isTrending: false,
+    categoryInUrl: true,
+    evergreen: true,
+    views: 0,
+    tags: ["Leadership", "Management", "Performance Reviews", "Careers", "Workplace"],
+    content: `
+      <p class="lead">The best adjective to describe a leader is one you can back up with something they did. Useful choices include decisive, fair, calm, honest, encouraging and accountable. This guide groups adjectives for great leaders by the quality they describe, shows what evidence supports each one, and gives examples for performance reviews, references and resumes.</p>
+
+      <blockquote>
+        <p><strong>Adjectives to describe a leader: quick picks</strong></p>
+        <ul>
+          <li><strong>Inspires people:</strong> encouraging, optimistic, visionary, motivating</li>
+          <li><strong>Earns trust:</strong> honest, fair, reliable, accountable</li>
+          <li><strong>Cares about people:</strong> empathetic, patient, supportive, approachable</li>
+          <li><strong>Steady under pressure:</strong> calm, consistent, composed, resilient</li>
+          <li><strong>Gets results:</strong> decisive, organized, focused, resourceful</li>
+        </ul>
+      </blockquote>
+
+      <h2>What People Actually Value in Leaders</h2>
+      <p>Gallup asked people in 52 countries and territories to name the leader with the most positive influence on their daily life, then list three words for what that person contributes. <a href="https://www.gallup.com/workplace/655817/people-need-leaders.aspx" target="_blank" rel="noopener">Gallup grouped the answers into four needs</a>:</p>
+      <table>
+        <thead><tr><th>Need</th><th>Share of attributes named</th><th>Adjectives that fit (our suggestions)</th></tr></thead>
+        <tbody>
+          <tr><td>Hope</td><td>56%</td><td>encouraging, optimistic, visionary</td></tr>
+          <tr><td>Trust</td><td>33%</td><td>honest, fair, reliable</td></tr>
+          <tr><td>Compassion</td><td>7%</td><td>empathetic, patient, supportive</td></tr>
+          <tr><td>Stability</td><td>4%</td><td>calm, consistent, composed</td></tr>
+        </tbody>
+      </table>
+      <p>Words such as "powerful" or "commanding" describe status. Words linked to hope and trust describe what a leader does for other people, which is what Gallup's question asked about.</p>
+
+      <h2>Adjectives for Great Leaders, With Evidence to Look For</h2>
+      <table>
+        <thead><tr><th>Adjective</th><th>Use it when the leader...</th></tr></thead>
+        <tbody>
+          <tr><td>Decisive</td><td>makes a clear call on time, with incomplete information</td></tr>
+          <tr><td>Accountable</td><td>admits a mistake and fixes it without blaming the team</td></tr>
+          <tr><td>Fair</td><td>applies the same standard to everyone and explains the reasons</td></tr>
+          <tr><td>Approachable</td><td>hears bad news early because people feel safe sharing it</td></tr>
+          <tr><td>Strategic</td><td>turns down good ideas that do not serve the main goal</td></tr>
+          <tr><td>Composed</td><td>keeps priorities clear during a crisis</td></tr>
+          <tr><td>Empowering</td><td>hands over real decisions, not only tasks</td></tr>
+        </tbody>
+      </table>
+
+      <h2>How to Use Them at Work</h2>
+      <p>An adjective alone is an opinion. Add an action and a result to make it useful.</p>
+      <h3>In a performance review</h3>
+      <ul>
+        <li><strong>Weak:</strong> "Priya is a strong leader."</li>
+        <li><strong>Better:</strong> "Priya is decisive. When our supplier failed in March, she chose a replacement within two days and no customer orders were missed."</li>
+      </ul>
+      <h3>In a reference</h3>
+      <ul>
+        <li>"Sam is fair and consistent. He published the criteria for promotion and used them for everyone."</li>
+      </ul>
+      <h3>On a resume</h3>
+      <ul>
+        <li>Swap the adjective for proof. Instead of "inspirational leader", write "Led a team of eight and cut staff turnover from five leavers a year to one."</li>
+      </ul>
+      <p>The names and figures above are made-up examples. Use your own real ones.</p>
+
+      <h2>Adjectives to Use With Care</h2>
+      <ul>
+        <li><strong>Vague:</strong> good, great, strong, dynamic. They could describe anyone.</li>
+        <li><strong>Double-edged:</strong> demanding, assertive, perfectionist. Say exactly what you saw.</li>
+        <li><strong>Uneven:</strong> check whether you would use the same word for anyone who behaved the same way. If one person is "confident" and another is "bossy" for the same action, rewrite both.</li>
+      </ul>
+      <p>For critical feedback, describe the behaviour instead of labelling the person: "changed priorities three times this month" is easier to act on than "indecisive".</p>
+
+      <h2>Adjectives to Describe a Leader: FAQs</h2>
+      <h3>What is one adjective to describe a good leader?</h3>
+      <p>"Trustworthy" is a safe choice if you can support it. Pick the word that best matches a real example.</p>
+      <h3>What are three words for a great leader?</h3>
+      <p>Try one each for hope, trust and results, such as encouraging, honest and decisive.</p>
+      <h3>How do I describe my own leadership style in an interview?</h3>
+      <p>Choose one adjective, then tell a short story: the situation, what you did and what changed.</p>
+
+      <p><em>Gallup figures were checked on December 8, 2026. The adjective groupings and examples are GBNT's own.</em></p>
+    `
+  },
+  {
+    id: "what-is-a-theme-sentence",
+    title: "What Is a Theme Sentence? Definition, Examples and How It Differs From a Topic Sentence",
+    seoTitle: "What Is a Theme Sentence? Definition and Examples",
+    excerpt: "A theme sentence states the message of a story in one complete sentence. See examples, a four-step method and how it differs from a topic sentence.",
+    category: "SMEs & Startups",
+    categorySlug: "smes",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-08T16:20:00Z",
+    readTime: "4 min read",
+    image: "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Close-up of a fountain pen nib writing in black ink on lined paper",
+    isTrending: false,
+    categoryInUrl: true,
+    evergreen: true,
+    views: 0,
+    tags: ["Writing", "Theme Statement", "Business Writing", "Education", "Explainer"],
+    content: `
+      <p class="lead">A theme sentence is one complete sentence that states the central message of a story or piece of writing. "Friendship" is a topic. "Friendship is tested most when the truth is costly" is a theme sentence, because it says something about the topic. Teachers more often call it a theme statement or thematic statement.</p>
+
+      <blockquote>
+        <p><strong>What is a theme sentence? Quick answer</strong></p>
+        <ul>
+          <li><strong>Definition:</strong> a full sentence that says what a work suggests about its topic.</li>
+          <li><strong>Simple formula:</strong> topic + what the work says about it.</li>
+          <li><strong>Leave out:</strong> character names and plot details.</li>
+          <li><strong>Not the same as:</strong> a topic sentence, which introduces one paragraph.</li>
+        </ul>
+      </blockquote>
+
+      <h2>What Makes a Good Theme Sentence?</h2>
+      <p><a href="https://delmar.edu/offices/swc/elements-of-literature/theme.html" target="_blank" rel="noopener">Delmar College's writing guide</a> advises putting the theme into one sentence with a subject and a verb, stating it as a generalization, and avoiding familiar sayings such as "You can't judge a book by its cover." It also notes that there is no one right way to state a story's theme.</p>
+      <p><a href="https://www.litcharts.com/literary-devices-and-terms/theme" target="_blank" rel="noopener">LitCharts</a> separates the thematic concept, which is the broad topic, from the thematic statement, which is what the work says about that topic.</p>
+
+      <h2>Theme Sentence vs Topic Sentence vs Thesis</h2>
+      <table>
+        <thead><tr><th>Type</th><th>What it does</th><th>Example</th></tr></thead>
+        <tbody>
+          <tr><td>Theme sentence</td><td>States the message of a story</td><td>Unchecked ambition can destroy the person it drives.</td></tr>
+          <tr><td>Thesis statement</td><td>States the claim your essay will prove</td><td>In <em>Macbeth</em>, Shakespeare uses sleeplessness to show how ambition destroys Macbeth's peace of mind.</td></tr>
+          <tr><td>Topic sentence</td><td>States the main point of one paragraph</td><td>Macbeth first loses his peace of mind right after Duncan's murder.</td></tr>
+        </tbody>
+      </table>
+      <p>Santa Clara University's writing center describes a thesis as <a href="https://www.scu.edu/provost/writingcenter/resources/study-guides/thesis-and-topic-sentences/" target="_blank" rel="noopener">an argumentative claim you prove throughout your writing</a>, and a topic sentence as the central idea of a specific body paragraph. If an assignment asks for a "theme sentence", check which one your teacher means.</p>
+
+      <h2>How to Write a Theme Sentence in Four Steps</h2>
+      <ol>
+        <li><strong>Name the topic</strong> in a word or two, such as ambition, loyalty or grief.</li>
+        <li><strong>Ask what happens because of it.</strong> Who changes, and what does it cost them?</li>
+        <li><strong>Write the lesson as a general sentence,</strong> without names or plot.</li>
+        <li><strong>Test it.</strong> Find two or three moments in the text that support it. If you cannot, change the sentence.</li>
+      </ol>
+
+      <h2>Theme Sentence Examples</h2>
+      <table>
+        <thead><tr><th>Topic</th><th>Too weak</th><th>Theme sentence</th></tr></thead>
+        <tbody>
+          <tr><td>Power</td><td>This story is about power.</td><td>People who gain power without limits often become what they once opposed.</td></tr>
+          <tr><td>Grief</td><td>Grief is sad.</td><td>Grief becomes easier to carry when it is shared.</td></tr>
+          <tr><td>Honesty</td><td>Always tell the truth.</td><td>A lie told to protect someone can hurt them more than the truth.</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Using the Idea in Business Writing</h2>
+      <p>The same test helps with reports and presentations. "Q3 sales" is a topic. "Repeat customers, not new ones, drove Q3 growth" is a message. If you cannot sum up a report in one sentence like that, the reader will struggle to as well.</p>
+
+      <h2>Theme Sentence FAQs</h2>
+      <h3>Can a theme be one word?</h3>
+      <p>One word names a topic. A theme sentence must say something about that topic.</p>
+      <h3>Can a story have more than one theme?</h3>
+      <p>Yes. LitCharts notes that the same work can have multiple themes. Choose the one you can support best.</p>
+      <h3>Where does a theme sentence go in an essay?</h3>
+      <p>It often appears in the introduction, close to the thesis, but follow your assignment's instructions.</p>
+
+      <p><em>Definitions were checked on December 8, 2026, against Delmar College, Santa Clara University and LitCharts. The example sentences are GBNT's own.</em></p>
+    `
+  },
+  {
     id: "jensen-huang-testify-senate-nvidia-scrutiny",
     title: "Jensen Huang Tells Senators Nvidia Chips Are Being Smuggled, Denies Knowing of Megaspeed Red Flags",
     seoTitle: "Jensen Huang Tells Senate Nvidia Chips Are Being Smuggled",
