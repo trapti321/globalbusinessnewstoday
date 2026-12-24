@@ -25,7 +25,7 @@ for a in spec:
       avatar: "/assets/icon-192.png"
     }},
     publishedAt: {j(a['date'])},
-    readTime: {j(a['read'])},
+''' + (f"    updatedAt: {j(a['updatedAt'])},\n" if a.get('updatedAt') else '') + (f"    lang: {j(a['lang'])},\n" if a.get('lang') else '') + f'''    readTime: {j(a['read'])},
     image: "https://images.unsplash.com/{a['img']}?auto=format&fit=crop&w=1200&q=80",
     imageAlt: {j(a['alt'])},
     isTrending: {'true' if a.get('trending') else 'false'},

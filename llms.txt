@@ -16,6 +16,7 @@ Global Business News Today is an independent business news website. Articles cit
 - [Markets & Finance](https://globalbusinessnewstoday.com/category/markets/): Central bank decisions, interest rates, inflation and financial market analysis.
 - [Tech & AI](https://globalbusinessnewstoday.com/category/tech/): Enterprise AI adoption, cybersecurity and business technology news.
 - [SMEs & Startups](https://globalbusinessnewstoday.com/category/smes/): Small business finance, cash flow, venture capital and startup funding news.
+- [Entertainment](https://globalbusinessnewstoday.com/category/entertainment/): Film, TV, gaming and celebrity news with the business story behind it: studios, streaming, box office and deals.
 - [Real Estate](https://globalbusinessnewstoday.com/category/property/): Office markets, commercial property, conversions and real estate finance.
 
 ## World Business
@@ -50,6 +51,7 @@ Global Business News Today is an independent business news website. Articles cit
 
 ## Tech & AI
 
+- [Cómo compartir tu ubicación en WhatsApp, Google Maps, iPhone, Android y Telegram](https://globalbusinessnewstoday.com/tech/compartir-ubicacion/): Cómo compartir tu ubicación actual o en tiempo real en WhatsApp, Google Maps, iPhone, Android y Telegram, y cómo dejar de compartirla, paso a paso. (Published 2026-12-24)
 - [Jensen Huang Tells Senators Nvidia Chips Are Being Smuggled, Denies Knowing of Megaspeed Red Flags](https://globalbusinessnewstoday.com/tech/jensen-huang-testify-senate-nvidia-scrutiny/): Nvidia CEO Jensen Huang told the Senate Banking Committee he believes computers with Nvidia chips are being smuggled. What he said under oath on Dec. 3. (Published 2026-12-03, updated 2026-12-07)
 - [Tech Giants Back US Call to Upgrade Encryption as AI Raises Cybersecurity Fears](https://globalbusinessnewstoday.com/tech/tech-companies-back-us-post-quantum-encryption-upgrade/): Amazon, Apple, Google, Microsoft, OpenAI, Anthropic, Cloudflare and Oracle back an NSA call to move to post-quantum encryption as soon as possible. (Published 2026-12-03)
 - [Top Technology Trends for 2027: 10 Tech Trends Ranked by Hard Evidence](https://globalbusinessnewstoday.com/tech/technology-trends-2027/): The top technology trends for 2027, ranked by hard data: agentic AI, data-center power, AI fraud, robots, AI medical devices, smart glasses and quantum. (Published 2026-11-17)
@@ -82,6 +84,10 @@ Global Business News Today is an independent business news website. Articles cit
 - [UK Outsourcing Examples: 8 British Companies and What They Sent Offshore](https://globalbusinessnewstoday.com/articles/uk-outsourcing-examples/): HSBC, Lloyds, JLR, M&S, Dyson and more: 8 verified UK outsourcing examples, what each company handed off, where the work went and what it cost. (Published 2026-11-04)
 - [Late Payments Squeeze SME Cash Flow as Rates Rise: The New Rules and Tools Helping Firms Get Paid](https://globalbusinessnewstoday.com/articles/sme-cash-flow-fintech-revolution/): US small firms were paid 8.5 days late on average in mid-2026. New UK rules, instant payments and invoice tools aim to help as credit costs rise. (Published 2026-11-01, updated 2026-11-02)
 - [Venture Debt Hits Record $82 Billion in 2026, but Fewer Startups Are Getting Loans](https://globalbusinessnewstoday.com/articles/venture-debt-startup-funding-shift/): US venture debt reached a record $81.7B through September, yet deal count fell sharply as lenders favor large AI borrowers. What founders should know. (Published 2026-10-30, updated 2026-11-02)
+
+## Entertainment
+
+- [Fmovies Alternative: What Happened to Fmovies and the Best Legal Free Streaming Sites in 2026](https://globalbusinessnewstoday.com/entertainment/fmovies-alternatives-legal/): Fmovies was shut down in 2024 and its clones are risky. Here are legal free alternatives we checked: Tubi, Pluto TV, Roku Channel, Plex, Kanopy and more. (Published 2026-12-24)
 
 ## Real Estate
 

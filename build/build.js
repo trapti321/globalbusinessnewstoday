@@ -190,7 +190,7 @@ const VERSION = crypto.createHash("sha1")
 /* --------------------------------------------------------------------------
    Shared partials
    -------------------------------------------------------------------------- */
-function head({ title, description, canonical, robots, og, articleMeta, schema }) {
+function head({ title, description, canonical, robots, og, articleMeta, schema, lang }) {
   const image = og.image;
   return `<head>
   <meta charset="UTF-8">
@@ -209,7 +209,7 @@ function head({ title, description, canonical, robots, og, articleMeta, schema }
   <link rel="preconnect" href="https://images.unsplash.com">
 
   <meta property="og:site_name" content="${esc(SITE.name)}">
-  <meta property="og:locale" content="en_US">
+  <meta property="og:locale" content="${lang === "es" ? "es_LA" : "en_US"}">
   <meta property="og:type" content="${og.type}">
   <meta property="og:title" content="${esc(og.title)}">
   <meta property="og:description" content="${esc(description)}">
@@ -452,7 +452,7 @@ function sideCard(a, headingTag = "h3") {
 
 function render(opts) {
   return `<!DOCTYPE html>
-<html lang="en">
+<html lang="${opts.lang || "en"}">
 ${head(opts)}
 <body${opts.bodyClass ? ` class="${opts.bodyClass}"` : ""}>
   ${header({ active: opts.active, isHome: opts.isHome })}
@@ -826,6 +826,7 @@ ${a.content.replace(/^\n+|\s+$/g, "")}
     </article>`;
 
   return render({
+    lang: a.lang || "en",
     // seoTitle is a shorter, keyword-first title for search results; the on-page H1 keeps the full headline.
     // Long titles already exceed what search results display, so only short ones carry the site name.
     title: ((t) => `${t} | ${SITE.name}`.length <= 70 ? `${t} | ${SITE.name}` : t)(a.seoTitle || a.title),
@@ -852,7 +853,7 @@ ${a.content.replace(/^\n+|\s+$/g, "")}
         isPartOf: WEBSITE_REF,
         headline: a.title,
         description: a.excerpt,
-        inLanguage: "en",
+        inLanguage: a.lang || "en",
         wordCount: a.content.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length,
         thumbnailUrl: heroImage.url,
         image: isUnsplash(a.image)

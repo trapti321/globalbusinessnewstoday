@@ -1,6 +1,223 @@
 // Sample Business News Data for Global Business News Today
 const ARTICLES = [
   {
+    id: "fmovies-alternatives-legal",
+    title: "Fmovies Alternative: What Happened to Fmovies and the Best Legal Free Streaming Sites in 2026",
+    seoTitle: "Fmovies Alternative: Best Legal Free Streaming Sites 2026",
+    excerpt: "Fmovies was shut down in 2024 and its clones are risky. Here are legal free alternatives we checked: Tubi, Pluto TV, Roku Channel, Plex, Kanopy and more.",
+    category: "Entertainment",
+    categorySlug: "entertainment",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-24T16:00:00Z",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Smart TV glowing purple in a dark room, showing a grid of streaming app tiles including Netflix, Prime Video and Spotify",
+    isTrending: false,
+    categoryInUrl: true,
+    evergreen: true,
+    views: 0,
+    tags: ["Fmovies", "Free Streaming", "Tubi", "Pluto TV", "Online Safety", "Piracy"],
+    content: `
+<p class="lead">The best Fmovies alternative in 2026 is a legal free service such as Tubi, Pluto TV, The Roku Channel, Plex or the free, ad-supported titles inside Prime Video, plus Kanopy and Hoopla if you have a library card. Fmovies itself was shut down in 2024 after an investigation by Hanoi police and the Alliance for Creativity and Entertainment (ACE), so any site using the name today is a copy. We checked each service below on December 24, 2026.</p>
+
+<blockquote>
+<p><strong>At a glance</strong></p>
+<ul>
+<li>ACE announced on August 29, 2024 that Fmovies, which it called the world's largest pirate streaming operation, had been taken down.</li>
+<li>Sites that still use the Fmovies name are not the original and carry real malware and scam risks.</li>
+<li>Tubi, Pluto TV, The Roku Channel and Plex are free to watch, and Plex and Pluto TV state that no payment is needed.</li>
+<li>Kanopy and Hoopla are free through participating public libraries.</li>
+<li>Amazon closed the Freevee app in 2025, but free titles still play in Prime Video without a subscription. Crackle is no longer working.</li>
+</ul>
+</blockquote>
+
+<h2>What happened to Fmovies?</h2>
+<p>According to the <a href="https://en.prnasia.com/releases/apac/vietnamese-authorities-with-support-from-ace-take-down-world-s-largest-piracy-ring-458906.shtml" target="_blank" rel="noopener">ACE press release dated August 29, 2024</a>, the Hanoi police, working with ACE, shut down Fmovies and a group of associated domains, along with a video hosting service that ACE said was run by the same people and supplied hundreds of other piracy sites.</p>
+<p>ACE said the operation launched in 2016 and drew more than 6.7 billion visits between January 2023 and June 2024. It also noted that Fmovies had appeared on the US Trade Representative's "notorious markets" list from 2017 to 2023. Charles Rivkin, chairman of ACE and chief executive of the Motion Picture Association, called the takedown "a stunning victory for casts, crews, writers, directors, studios, and the creative community."</p>
+<p>In short, the original service is gone. Anything you find today under the same name was put up by someone else.</p>
+
+<h2>Why are Fmovies clones risky?</h2>
+<p>Copycat sites live on pop-up ads, fake "update your player" buttons and redirects, and they have no reason to protect visitors. Three sources make the risk concrete:</p>
+<ul>
+<li><strong>Malware.</strong> The US Federal Trade Commission warns in a <a href="https://consumer.ftc.gov/consumer-alerts/2019/05/malware-illegal-video-streaming-apps-what-know" target="_blank" rel="noopener">consumer alert on illegal streaming apps</a> that if you download pirate apps or add-ons, "the chances are good that you'll also download malware," and that it may try to infect other devices on your network. Its advice: "don't watch pirated content. Period."</li>
+<li><strong>Malicious content on every site tested.</strong> <a href="https://www.malwarebytes.com/blog/news/2025/11/illegal-streaming-is-costing-people-real-money-research-finds" target="_blank" rel="noopener">Malwarebytes reported in November 2025</a> on research by Webroot for the UK anti-piracy group FACT, which found that every one of 50 illegal streaming sites analyzed contained some form of malicious content.</li>
+<li><strong>Fraud.</strong> The same Malwarebytes report cites UK research in which 32% of people who stream illegally said they, or someone they know, had been a victim of fraud, scams or identity theft.</li>
+</ul>
+<p>There is a legal side too. Most enforcement targets operators and sellers rather than viewers, but streaming copyrighted films from an unlicensed source is not a gray area, and clone sites can vanish overnight with whatever account details you gave them.</p>
+
+<h2>Which legal free services can replace Fmovies?</h2>
+
+<h3>Tubi</h3>
+<p>Tubi is a free, ad-supported streaming service owned by Fox Corporation, according to its <a href="https://corporate.tubitv.com/press/" target="_blank" rel="noopener">corporate press page</a>, which was still posting updates in November 2026, including a list of what is coming to Tubi in December. It is a good fit if you mainly want on-demand movies.</p>
+
+<h3>Pluto TV</h3>
+<p>Pluto TV works more like cable: scheduled live channels plus an on-demand library. <a href="https://cordcuttersnews.com/pluto-tv-now-has-over-400-free-live-channels-a-great-way-to-save-money-after-disneys-recent-price-hike/" target="_blank" rel="noopener">Cord Cutters News reported in October 2026</a> that it offers more than 400 free live channels, requires no subscription payment, and can be watched without an account. It is supported by ads.</p>
+
+<h3>The Roku Channel</h3>
+<p><a href="https://support.roku.com/article/208756428" target="_blank" rel="noopener">Roku's support page</a> says The Roku Channel has "thousands of free TV shows and hit movies" and more than 350 live TV channels. You can watch on a Roku device, on The Roku Channel website or in the Roku mobile app, so you do not need Roku hardware.</p>
+
+<h3>Plex</h3>
+<p><a href="https://www.plex.tv/watch-free/" target="_blank" rel="noopener">Plex's free streaming page</a> says it is "Always 100% Free," that you can watch "without any payment or subscription," and that no credit card is required. It lists more than 600 free live channels alongside free on-demand movies and shows. A free account lets you resume across devices.</p>
+
+<h3>Prime Video (formerly Freevee)</h3>
+<p>Amazon shut down its separate Freevee app in 2025. <a href="https://techcrunch.com/2025/07/02/amazon-is-shutting-down-its-freevee-app-in-august" target="_blank" rel="noopener">TechCrunch reported</a> that Amazon said a "vast offering of free streaming content" would remain available to non-Prime members inside Prime Video, including some Amazon MGM originals, licensed films and free live channels, with "no subscription needed."</p>
+
+<h3>Kanopy and Hoopla (free with a library card)</h3>
+<p>These two are the best-kept secret for film lovers. <a href="https://www.hoopladigital.com/" target="_blank" rel="noopener">Hoopla</a> says its movies, TV, ebooks and music are free "thanks to your public library," and that titles vary by library. Kanopy is also offered through libraries and universities, and its <a href="https://help.kanopy.com/en-us/home.htm" target="_blank" rel="noopener">help center</a> lists apps for iPhone, Android, Roku, Fire TV, Apple TV and more. How many titles you can watch each month is set by your library, so check its page.</p>
+
+<h3>What about Crackle and YouTube?</h3>
+<p>Crackle is not a working option. <a href="https://cordcuttersnews.com/crackle-streaming-service-goes-dark-again-after-brief-ad-free-revival/" target="_blank" rel="noopener">Cord Cutters News reported in April 2025</a> that it went dark after its parent company, Chicken Soup for the Soul Entertainment, moved into Chapter 7 liquidation, and that a brief return in March 2025 appeared to be a glitch. YouTube mostly rents and sells films and has offered some free titles with ads, but we could not confirm its current free US selection.</p>
+
+<h2>How do the free options compare?</h2>
+<table>
+<thead>
+<tr><th>Service</th><th>Cost</th><th>Account needed?</th><th>Best for</th></tr>
+</thead>
+<tbody>
+<tr><td>Tubi</td><td>Free with ads</td><td>Not stated in pages we checked</td><td>On-demand movies</td></tr>
+<tr><td>Pluto TV</td><td>Free with ads</td><td>Optional</td><td>Live channels, cable-style browsing</td></tr>
+<tr><td>The Roku Channel</td><td>Free</td><td>Not stated by Roku</td><td>Mix of movies and live TV</td></tr>
+<tr><td>Plex</td><td>Free</td><td>Free account recommended</td><td>Live channels plus on-demand</td></tr>
+<tr><td>Prime Video free titles</td><td>Free</td><td>No subscription needed</td><td>Former Freevee shows and films</td></tr>
+<tr><td>Kanopy</td><td>Free via library</td><td>Library card</td><td>Classic, indie and documentary film</td></tr>
+<tr><td>Hoopla</td><td>Free via library</td><td>Library card</td><td>Movies, TV and audiobooks in one app</td></tr>
+</tbody>
+</table>
+<p>Catalogs change monthly and differ by region, so if one service does not have a film, search the others before you give up.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>Is Fmovies still working in 2026?</h3>
+<p>No. ACE announced that Fmovies was shut down by Hanoi police in August 2024. Sites using the name now are copies run by other people.</p>
+<h3>Are Fmovies clone sites safe to use?</h3>
+<p>No. The FTC warns that pirate streaming apps commonly carry malware, and research reported by Malwarebytes found malicious content on all 50 illegal streaming sites tested.</p>
+<h3>What is the closest free legal alternative to Fmovies?</h3>
+<p>For on-demand movies, Tubi, Plex and the free titles in Prime Video are the closest match. For a channel-surfing feel, try Pluto TV or The Roku Channel.</p>
+<h3>Do I need a credit card for these services?</h3>
+<p>No. Plex says no credit card is required, Pluto TV requires no subscription payment, and Kanopy and Hoopla only need a library card from a participating library.</p>
+<h3>Is Freevee still available?</h3>
+<p>Not as a separate app. Amazon folded Freevee into Prime Video in 2025, where free titles remain watchable without a Prime subscription.</p>
+
+<p><em>Note: On December 24, 2026 we checked ACE's August 2024 press release, the FTC's consumer alert, Malwarebytes' November 2025 report, and the official pages of Tubi, Roku, Plex, Hoopla and Kanopy, plus news reports on Pluto TV, Freevee and Crackle. Several services redirected or blocked us from our test location, so we relied on their support pages and recent reporting for those. We could not verify YouTube's current free movie selection in the US, and catalogs change often. We do not link to any piracy or clone site.</em></p>
+    `
+  },
+  {
+    id: "compartir-ubicacion",
+    title: "C\u00f3mo compartir tu ubicaci\u00f3n en WhatsApp, Google Maps, iPhone, Android y Telegram",
+    seoTitle: "Compartir ubicaci\u00f3n: WhatsApp, Google Maps, iPhone y Android",
+    excerpt: "C\u00f3mo compartir tu ubicaci\u00f3n actual o en tiempo real en WhatsApp, Google Maps, iPhone, Android y Telegram, y c\u00f3mo dejar de compartirla, paso a paso.",
+    category: "Tech & AI",
+    categorySlug: "tech",
+    author: {
+      name: "GBNT Newsroom",
+      type: "Organization",
+      avatar: "/assets/icon-192.png"
+    },
+    publishedAt: "2026-12-24T16:30:00Z",
+    lang: "es",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1586449480537-3a22cf98b04c?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Mapa digital oscuro de Nueva York y sus alrededores con l\u00edneas azules de carreteras y marcadores rojos de ubicaci\u00f3n",
+    isTrending: false,
+    categoryInUrl: true,
+    evergreen: true,
+    views: 0,
+    tags: ["Compartir ubicaci\u00f3n", "WhatsApp", "Google Maps", "iPhone", "Android", "Telegram"],
+    content: `
+<p class="lead">Para compartir tu ubicación, abre un chat de WhatsApp o Telegram y toca Adjuntar y luego Ubicación, o usa Compartir ubicación en Google Maps, Encontrar en iPhone o la app Localizador en Android. Todas permiten enviar un punto fijo una sola vez o compartir tu ubicación en tiempo real durante un plazo que tú eliges, y todas permiten detenerla cuando quieras. Revisamos los pasos en los centros de ayuda oficiales el 24 de diciembre de 2026.</p>
+
+<blockquote>
+<p><strong>En resumen</strong></p>
+<ul>
+<li><strong>WhatsApp:</strong> Adjuntar, Ubicación, Compartir ubicación en tiempo real. Está cifrada de extremo a extremo.</li>
+<li><strong>Google Maps:</strong> tu foto de perfil, Compartir ubicación, Compartir con alguien más. Un vínculo dura un máximo de 24 horas.</li>
+<li><strong>iPhone:</strong> Encontrar o Mensajes, por una hora, hasta el final del día o de forma indefinida.</li>
+<li><strong>Android:</strong> app Localizador o Configuración, Ubicación, Compartir ubicación de Google.</li>
+<li><strong>Telegram:</strong> 15 minutos, 1 hora, 8 horas o hasta que la apagues.</li>
+</ul>
+</blockquote>
+
+<h2>¿Qué diferencia hay entre ubicación actual y ubicación en tiempo real?</h2>
+<p>La <strong>ubicación actual</strong> es una foto del momento: un marcador que no se mueve aunque tú sigas caminando. WhatsApp lo explica así en su <a href="https://faq.whatsapp.com/453914586839706/?locale=es_LA&amp;cms_platform=android" target="_blank" rel="noopener">ayuda sobre cómo enviar ubicaciones</a>. La <strong>ubicación en tiempo real</strong> (o "en vivo") se actualiza mientras te desplazas, hasta que termina el plazo o la detienes. Usa la primera para indicar dónde es una reunión y la segunda para que alguien siga tu trayecto de regreso a casa.</p>
+
+<h2>¿Cómo compartir la ubicación en WhatsApp?</h2>
+<p>Según el <a href="https://faq.whatsapp.com/480865177351335/?locale=es_LA&amp;cms_platform=android" target="_blank" rel="noopener">servicio de ayuda de WhatsApp</a>:</p>
+<ol>
+<li>Abre un chat individual o de grupo.</li>
+<li>Toca Adjuntar (el clip en Android, el signo más en iPhone) y luego <strong>Ubicación</strong>.</li>
+<li>Para un punto fijo, toca <strong>Enviar tu ubicación actual</strong>. Para seguimiento, toca <strong>Compartir ubicación en tiempo real</strong>.</li>
+<li>Elige durante cuánto tiempo quieres compartirla. Al terminar el plazo se detiene sola.</li>
+<li>Si quieres, añade un comentario y toca Enviar.</li>
+</ol>
+<p><strong>Para dejar de compartir:</strong> en el chat, toca Dejar de compartir. Para todos los chats a la vez, en Android ve a Más opciones (tres puntos), Ajustes, Privacidad, Ubicación en tiempo real; en iPhone, Tú, Privacidad, Ubicación en tiempo real. WhatsApp indica que esta función "está cifrada de extremo a extremo", así que solo la ven las personas con quienes la compartes.</p>
+
+<h2>¿Cómo compartir la ubicación en Google Maps?</h2>
+<p>La <a href="https://support.google.com/maps/answer/15437054?hl=es-419&amp;co=GENIE.Platform%3DAndroid" target="_blank" rel="noopener">Ayuda de Google Maps</a> indica estos pasos en Android (en iPhone son casi idénticos):</p>
+<ol>
+<li>Abre Google Maps y asegúrate de haber accedido a tu Cuenta de Google.</li>
+<li>Presiona tu inicial o foto de perfil, luego <strong>Compartir ubicación</strong> y <strong>Compartir con alguien más</strong>.</li>
+<li>Elige durante cuánto tiempo quieres compartirla.</li>
+<li>Elige a la persona (debe estar en tus Contactos de Google con su Gmail) y presiona <strong>Compartir</strong>.</li>
+</ol>
+<p>Si la otra persona no tiene Cuenta de Google, presiona <strong>Copiar en el portapapeles</strong> y pega el vínculo en un mensaje. Google aclara que ese vínculo comparte tu ubicación "durante un máximo de 24 horas". También puedes tocar <strong>Compartir progreso del viaje</strong> durante la navegación; se detiene al llegar.</p>
+<p><strong>Para dejar de compartir:</strong> foto de perfil, Compartir ubicación, toca a la persona y presiona <strong>Detener</strong>.</p>
+
+<h2>¿Cómo compartir la ubicación en iPhone?</h2>
+<p>El <a href="https://support.apple.com/es-la/105104" target="_blank" rel="noopener">Soporte técnico de Apple</a> describe tres formas: una vez, mientras vas a tu destino o en vivo. Para la ubicación en vivo, ambas personas necesitan un iPhone con iOS 15 o posterior.</p>
+<p><strong>Con Encontrar:</strong></p>
+<ol>
+<li>En la pestaña <strong>Yo</strong>, activa Compartir mi ubicación.</li>
+<li>En la pestaña <strong>Personas</strong>, toca Agregar y luego Compartir mi ubicación.</li>
+<li>Elige una hora, hasta el final del día, de forma indefinida o un periodo personalizado.</li>
+</ol>
+<p><strong>Con Mensajes:</strong> abre la conversación, toca el botón Más, luego <strong>Ubicación</strong> y elige la duración. Para un punto fijo, toca el botón Marcador y Enviar marcador.</p>
+<p><strong>Para dejar de compartir:</strong> en Encontrar, pestaña Personas, elige a la persona y toca Dejar de compartir. En Mensajes, toca el nombre arriba de la conversación y Dejar de compartir mi ubicación. Apple aclara que la persona no recibe aviso y que, si borras la app Encontrar, tus contactos pueden seguir viendo tu ubicación.</p>
+
+<h2>¿Cómo compartir la ubicación en Android?</h2>
+<p>Además de Google Maps, Android tiene la app <strong>Localizador</strong>. Según la <a href="https://support.google.com/android/answer/15992026?hl=es-419" target="_blank" rel="noopener">Ayuda de Android</a>:</p>
+<ol>
+<li>Abre Localizador y otorga permisos de ubicación.</li>
+<li>Presiona <strong>Comenzar a compartir</strong>.</li>
+<li>Elige una hora, hasta el final del día, hasta que dejes de compartirla o una duración personalizada.</li>
+<li>Elige a las personas de la lista o presiona <strong>Obtener vínculo para compartir</strong>. Ojo: cualquier persona que tenga el vínculo puede ver tu ubicación.</li>
+</ol>
+<p><strong>Para dejar de compartir:</strong> toca al usuario y presiona Dejar de compartir. Para revisar todo, abre Configuración, Ubicación, Servicios de ubicación, <strong>Compartir ubicación de Google</strong>. Google advierte en su <a href="https://support.google.com/maps/answer/7326816?hl=es-419" target="_blank" rel="noopener">página de configuración</a> que quitar permisos a Maps o usar el modo Incógnito no detiene la función: hay que desactivar Usar Compartir ubicación o presionar Detener.</p>
+
+<h2>¿Cómo compartir la ubicación en Telegram?</h2>
+<p>Las <a href="https://telegram.org/faq/es" target="_blank" rel="noopener">preguntas frecuentes de Telegram</a> lo resumen así:</p>
+<ol>
+<li>Abre el chat individual o de grupo.</li>
+<li>Toca el ícono de archivo adjunto y selecciona <strong>Ubicación</strong>.</li>
+<li>Envía tu ubicación actual una vez o comparte tu ubicación en tiempo real durante 15 minutos, 1 hora, 8 horas o hasta que la apagues.</li>
+</ol>
+<p>Puedes agregar más tiempo mientras compartes, y quienes la reciben pueden configurar una alerta para saber cuando estés cerca. Para detenerla, apágala desde el mensaje de ubicación en el chat.</p>
+
+<h2>¿Qué precauciones de privacidad conviene tomar?</h2>
+<ul>
+<li><strong>Elige siempre un plazo.</strong> Evita "indefinido" salvo con tu familia cercana.</li>
+<li><strong>Cuidado con los vínculos.</strong> En Google Maps y Localizador, quien tenga el enlace puede ver dónde estás.</li>
+<li><strong>Revisa con quién compartes.</strong> Google indica que tus contactos ven tu nombre, foto, ubicación reciente y nivel de batería.</li>
+<li><strong>Si te sientes en riesgo</strong>, en iPhone usa Revisión de seguridad para dejar de compartir todo rápidamente.</li>
+<li><strong>Desactivar un permiso no siempre basta.</strong> Detén el uso compartido desde la propia función.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿La otra persona sabe si dejo de compartir mi ubicación?</h3>
+<p>En iPhone, Apple indica que no se notifica a la persona. En las demás apps, simplemente deja de ver tu ubicación actualizada.</p>
+<h3>¿Puedo compartir mi ubicación con alguien que no tiene cuenta de Google?</h3>
+<p>Sí. En Google Maps, copia el vínculo de Compartir ubicación y envíalo por mensaje. Funciona durante un máximo de 24 horas.</p>
+<h3>¿Se necesita internet para compartir la ubicación en tiempo real?</h3>
+<p>Sí. Google pide una conexión a internet activa. Apple ofrece compartir la ubicación vía satélite en algunos iPhone cuando no hay cobertura.</p>
+<h3>¿Es seguro compartir la ubicación por WhatsApp?</h3>
+<p>WhatsApp afirma que la ubicación en tiempo real está cifrada de extremo a extremo y que puedes detenerla en cualquier momento.</p>
+
+<p><em>Nota: El 24 de diciembre de 2026 revisamos los centros de ayuda oficiales de WhatsApp, Google Maps, Cuenta de Google, Android, Apple y Telegram en español. Los nombres de los menús pueden variar según la versión de la app, el modelo del teléfono y el país. No pudimos verificar en la ayuda de Telegram los pasos exactos para detener la ubicación, por lo que los describimos de forma general.</em></p>
+    `
+  },
+  {
     id: "fundfireinsight-com-review",
     evergreen: true,
     seoTitle: "FundFireInsight.com Review: Can You Trust It?",

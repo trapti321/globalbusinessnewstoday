@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Entertainment | Global Business News Today</title>
+    <link>https://globalbusinessnewstoday.com/category/entertainment/</link>
+    <atom:link href="https://globalbusinessnewstoday.com/category/entertainment/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+    <description>Film, TV, gaming and celebrity news with the business story behind it: studios, streaming, box office and deals.</description>
+    <language>en-us</language>
+    <item>
+      <title>Fmovies Alternative: What Happened to Fmovies and the Best Legal Free Streaming Sites in 2026</title>
+      <link>https://globalbusinessnewstoday.com/entertainment/fmovies-alternatives-legal/</link>
+      <guid isPermaLink="true">https://globalbusinessnewstoday.com/entertainment/fmovies-alternatives-legal/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <category>Entertainment</category>
+      <description>Fmovies was shut down in 2024 and its clones are risky. Here are legal free alternatives we checked: Tubi, Pluto TV, Roku Channel, Plex, Kanopy and more.</description>
+      <media:content url="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&amp;fit=crop&amp;w=1200&amp;h=675&amp;q=80" medium="image" width="1200" height="675"/>
+    </item>
+  </channel>
+</rss>
