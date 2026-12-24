@@ -36,7 +36,7 @@ jobs:
           dangerous-clean-slate: false
           # Renamed after a failed partial upload left the old state out of sync with the
           # server; a new name forces one full re-upload, then diffs resume as normal.
-          state-name: .ftp-deploy-sync-state-v3.json
+          state-name: .ftp-deploy-sync-state-v4.json
           exclude: |
             **/.git*
             **/.git*/**
