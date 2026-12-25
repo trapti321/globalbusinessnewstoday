@@ -542,11 +542,12 @@ function sectionBlock(c) {
 }
 
 function buildHome() {
-  // An article marked isFeatured stays in the lead slot; otherwise the newest news story leads.
-  // Press releases and evergreen guides never take the lead or the three side slots.
-  const newsFirst = ARTICLES.filter(a => !NON_NEWS_SECTIONS.has(a.categorySlug) && !a.evergreen);
-  const lead = ARTICLES.find(a => a.isFeatured) || newsFirst[0] || ARTICLES[0];
-  const side = (newsFirst.length > 3 ? newsFirst : ARTICLES).filter(a => a !== lead).slice(0, 3);
+  // The owner wants the most recently published or updated articles first on the homepage, guides
+  // included. An article marked isFeatured still takes the lead; press releases never lead.
+  const freshness = (a) => Date.parse(a.updatedAt || a.publishedAt);
+  const recentFirst = ARTICLES.filter(a => !NON_NEWS_SECTIONS.has(a.categorySlug)).sort((a, b) => freshness(b) - freshness(a));
+  const lead = ARTICLES.find(a => a.isFeatured) || recentFirst[0] || ARTICLES[0];
+  const side = recentFirst.filter(a => a !== lead).slice(0, 3);
   const trending = [...ARTICLES].sort((a, b) => (b.isTrending ? 1 : 0) - (a.isTrending ? 1 : 0)).slice(0, 4);
   const today = new Date().toISOString().slice(0, 10);
   const calendar = CALENDAR.filter(e => e.date >= today);
@@ -555,7 +556,7 @@ function buildHome() {
   // The homepage shows a curated slice, not the whole archive: the 6 newest stories after the lead
   // and Editor's Picks, then up to 7 stories per section. Full lists live on the category pages.
   const shown = new Set([lead, ...side]);
-  const latestStories = ARTICLES.filter(a => !shown.has(a)).slice(0, 6);
+  const latestStories = recentFirst.filter(a => !shown.has(a)).slice(0, 6);
   latestStories.forEach(a => shown.add(a));
   const PER_SECTION = 7;
   const sectionBlocks = CATEGORIES.map(c => {
