@@ -33,6 +33,7 @@ RewriteRule ^article\.html$ /articles/%1/ [R=301,L,NE,QSD]
 RewriteRule ^article\.html$ / [R=301,L,QSD]
 
 # Removed in the December 2026 content cleanup: tell crawlers these pages are gone for good (410).
+RewriteRule ^reviews/voozon-com-review/?$ /tech/voozon-com-review/ [R=301,L]
 RewriteRule ^(reviews|sports)(/|$) - [G,L]
 RewriteRule ^category/(reviews|sports)(/|$) - [G,L]
 RewriteRule ^[a-z-]+/(21-day-smoothie-challenge|5starsstocks-com-materials|9-7-4-leash-codehs-answers|adstotally-com-review|allysplay-com-review|babeltee-meaning|best-tarta-de-brocoli-near-me|best-vitel-tone-near-me|bills-vs-rams-match-player-stats|brasssmile-com-review|bta-meaning|bumpdots-com-review)/?$ - [G,L]
@@ -42,7 +43,7 @@ RewriteRule ^[a-z-]+/(instapv-instagram-viewer|invisalign-braces-alexandria-va|i
 RewriteRule ^[a-z-]+/(mygreenbucks-net-kenneth-jones|mymakeup-com-review|navy-quicklinks-mynavy-portal|nerwey-com-review|new-software-dh58goh9-7|newsgiga-com-review|patriots-vs-bengals-match-player-stats|peitner-surname-meaning-origin|portar-leisa-meaning|pressvibepulse-com-review|puzutask-com-review|python-bug-54axhg5)/?$ - [G,L]
 RewriteRule ^[a-z-]+/(quikconsole-com-review|quotebless-com-review|rams-vs-seahawks-match-player-stats|raonelide-com-review|revolvertech-gaming-info|safetrode-com-review|seo-by-highsoftware99-com|snapchat-planets-order-meaning|snapjotz-com-review|social-media-ranking-aelftech-com|sparkpressfusion-com-review|spiritualhubz-com-review)/?$ - [G,L]
 RewriteRule ^[a-z-]+/(startup-booted-fundraising-strategy|texans-vs-pittsburgh-steelers-match-player-stats|texans-vs-seahawks-match-player-stats|themodeleats-com-review|thetechyx-com-review|tozymagazine-com-review|ttweakairline-discount-codes-traveltweaks|tw-meaning|uploadblog-com-review-online-posting|uploadwords-com-review|vikings-vs-giants-match-player-stats|viprow-us-com)/?$ - [G,L]
-RewriteRule ^[a-z-]+/(voozon-com-review|washington-nationals-vs-chicago-cubs-match-player-stats|webitbgroup-com|wenrath-com-review|what-is-a-yn|yankees-vs-astros-match-player-stats|yonosamachar-com-review)/?$ - [G,L]
+RewriteRule ^[a-z-]+/(washington-nationals-vs-chicago-cubs-match-player-stats|webitbgroup-com|wenrath-com-review|what-is-a-yn|yankees-vs-astros-match-player-stats|yonosamachar-com-review)/?$ - [G,L]
 
 # Removed articles: send old URLs to their section.
 RewriteRule ^articles/pr-nexura-global-logistics-expansion/?$ /category/press-releases/ [R=301,L]
